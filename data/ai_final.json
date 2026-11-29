@@ -27103,76 +27103,71 @@
   "ts": "2026-11-22T03:46:52Z"
  },
  "ml-MLA2310464747": {
-  "score": 64,
-  "brief": "PH al frente de 147 m² totales (100 cubiertos) a USD 175.000 (USD 1.190/m²). Tiene 6 amb, patio chico (12 m²) y terraza. A 5,4 cdas del subte B. Apto crédito y sin expensas. La reforma de USD 15.000 entra en tu presupuesto.",
+  "score": 58,
+  "brief": "PH de 147 m² (100 cub) a USD 175.000 (USD 1.190/m² total) en Villa Crespo. A 5,4 cuadras del Subte B. Tiene patio de 12 m² en PB, terraza con parrilla y es apto crédito. Requiere ~USD 15.000 de reformas por humedad e instalaciones.",
   "reasons": [
-   "El algoritmo subestimó la relación espacio/precio: USD 1.190/m² en Villa Crespo para un PH de 6 amb es un valor de entrada excelente.",
-   "Ser apto crédito, sin expensas y sin pasillo compartido eleva fuertemente la liquidez y potencial de reventa.",
-   "El costo total con reforma (USD 190.000) queda por debajo de tu límite de USD 210.000."
+   "Precio atractivo (USD 175.000, USD 1.190/m² total) para la zona y apto crédito (+5 pts)",
+   "Buena tipología tipo casa: patio propio en PB y suite con terraza arriba (+4 pts)",
+   "Ubicación muy conveniente a 5,4 cuadras de la estación Dorrego del Subte B (+3 pts)"
   ],
   "investment": {
    "score": 6,
-   "why": "Comprar a USD 1.190/m² total en Villa Crespo con apto crédito y sin expensas ofrece un piso de valor firme. Con una reforma de USD 15.000-20.000, el inmueble reacondicionado puede valuarse en torno a USD 210.000-220.000.",
-   "value_10y_pct": 95,
+   "why": "Al ser un PH en Villa Crespo a USD 1.190/m² total, el precio de entrada es competitivo. El costo del terreno implícito es algo elevado para la antigüedad de la propiedad, pero la demanda constante en la zona y la posibilidad de reciclarlo por USD 15.000-20.000 defienden bien el valor a futuro.",
+   "value_10y_pct": 82,
    "upside": [
-    "Precio de entrada por m² muy competitivo en barrio de alta demanda comercial y residencial",
-    "Apto crédito y cero expensas, combinación de altísima liquidez de reventa",
-    "Margen para revalorizar mediante reciclado dentro de tu presupuesto disponible"
+    "Ubicación con alta demanda en Villa Crespo cerca del subte B",
+    "Margen para revalorizar reciclando cocina, baños y terraza",
+    "Unidad apta crédito, lo que facilita su reventa"
    ],
    "risks": [
-    "Posible humedad de cimientos en planta baja que requiera solución estructural",
-    "Patio en planta baja de tamaño acotado (12 m²)",
-    "Antigüedad de 60 años con cañerías que pueden requerir recambio completo"
+    "Depreciación por antigüedad de 60 años si no se renuevan cañerías e instalaciones",
+    "Humedad de cimientos que puede requerir presupuesto extra si está muy avanzada"
    ]
   },
   "questions": [
    {
-    "q": "¿Los 147 m² totales y las construcciones del primer piso están 100% volcados en el plano aprobado?",
-    "impact": "Si hay metros sin declarar el banco no lo tasa completo o rechaza el crédito (-12 puntos); si los planos están al día (+3 puntos)."
+    "q": "¿Está realmente al día con el reglamento y el plano aprobado para crédito bancario?",
+    "impact": "Si no es apto crédito real o faltan planos de la suite en PA, -10 puntos"
    },
    {
-    "q": "¿Cuál es la causa de la humedad en muros bajos y cuál es el presupuesto de reparación?",
-    "impact": "Si es humedad de cimientos grave -8 puntos; si es solo falta de pintura o filtración menor -2 puntos."
+    "q": "¿Qué origen tiene la humedad en los muros bajos y qué presupuesto estiman para solucionarla?",
+    "impact": "Si requiere más de USD 20.000 de arreglo estructural de humedad, -8 puntos"
    },
    {
-    "q": "¿La entrada al PH es totalmente independiente y directa desde la calle?",
-    "impact": "Si confirma entrada directa sin áreas comunes +4 puntos; si hay pasillo o espacio compartido -10 puntos."
+    "q": "¿Es entrada independiente o se comparte algún acceso o espacio común?",
+    "impact": "Si tiene pasillo compartido largo o ruidoso, -6 puntos"
    },
    {
-    "q": "¿En qué estado se encuentran las cañerías de agua, gas y la instalación eléctrica?",
-    "impact": "Si hay que cambiar cañerías completas la reforma sube USD 5.000 (-5 puntos); si están renovadas +4 puntos."
+    "q": "¿Cuál es el estado de los techos de la planta alta y la impermeabilización de la terraza?",
+    "impact": "Si hay filtraciones graves hacia la planta baja, -5 puntos"
    },
    {
-    "q": "¿El reglamento de copropiedad permite ampliar o techar en la terraza?",
-    "impact": "Si habilita mayor superficie construible +4 puntos; si lo prohíbe 0 puntos."
+    "q": "¿Cómo es la luz natural en el living y patio durante el día?",
+    "impact": "Si es muy oscuro por construcciones linderas, -4 puntos; si entra buena luz, +2 puntos"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Tienen la escritura, reglamento y planos listos para presentar al banco?",
+    "q": "¿Paga expensas o algún gasto común extraordinario?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto pagan de ABL y AySA por mes?",
+    "q": "¿Tienen los planos actualizados con la habitación en suite del primer piso?",
     "impact": ""
    },
    {
-    "q": "¿Cuáles son los plazos de escritura y entrega del inmueble?",
+    "q": "¿Qué plazos de escritura y entrega manejan los vendedores?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta condicionada a la aprobación del crédito hipotecario?",
-    "impact": ""
-   },
-   {
-    "q": "¿Qué queda en la propiedad (aires acondicionados, estufas, muebles fijados)?",
+    "q": "¿Aceptan ofertas concretas o el precio es firme?",
     "impact": ""
    }
   ],
-  "input_key": "96d11145a3a3",
+  "input_key": "9410ce24ece3",
   "model": "gemini-3.6-flash",
-  "at": "2026-11-23",
-  "ts": "2026-11-23T04:03:21Z"
+  "at": "2026-11-29",
+  "ts": "2026-11-29T01:01:41Z"
  },
  "zp-60420487": {
   "score": 30,
