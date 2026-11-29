@@ -6,5 +6,7 @@ argenprop VL  page 1/1: 0 listings
 argenprop CABA  page 1/1: 0 listings
 argenprop deptos  page 1/1: 0 listings
 AI failed for zp-60824223: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+AI failed for zp-60831007: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
 final verdict failed for zp-58912051: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-11391 listings, 220 on the shortlist (64 apartments), 2 waiting for AI
+AI time cap reached (10 min): the rest waits for the next run
+11406 listings, 221 on the shortlist (64 apartments), 3 waiting for AI
