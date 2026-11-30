@@ -36819,11 +36819,11 @@
  },
  "zp-60830055": {
   "condition": 2,
-  "reform_usd": 40000,
-  "reform_notes": "Reciclaje total: cañerías de agua y gas, instalación eléctrica a nuevo, cocina y baños desde cero, y tratamiento severo de humedad ascendente y revoques.",
-  "patio": "none",
-  "patio_m2_est": null,
-  "patio_seen": false,
+  "reform_usd": 50000,
+  "reform_notes": "Reciclaje integral desde cero: rehacer todas las instalaciones (agua, gas, electricidad), construir cocina y baños completos, tratar humedad masiva y cambiar aberturas.",
+  "patio": "medium",
+  "patio_m2_est": 25,
+  "patio_seen": true,
   "terrace": true,
   "corner": false,
   "ph_stacked": false,
@@ -36833,21 +36833,21 @@
   "vertical_potential": 0,
   "apto_credito": false,
   "highlights": [
-   "Entorno residencial muy tranquilo en Florida",
-   "Metraje cubierto amplio para redistribuir",
-   "Terraza propia con vista abierta"
+   "Ubicación residencial muy tranquila en Florida",
+   "Mucho metraje y versatilidad de planta",
+   "Terraza propia y patio en planta baja"
   ],
   "red_flags": [
-   "Humedad ascendente y desprendimiento generalizado de revoques",
-   "Costo de obra supera ampliamente el presupuesto de USD 20.000",
-   "No tiene patio en planta baja (solo terraza arriba)"
+   "Costo de obra que triplica el presupuesto disponible",
+   "Estado completamente inhabitable (ex taller/depósito)",
+   "Diferencias importantes de metros en la documentación"
   ],
-  "summary": "Es un cascarón a reciclar por completo que excede por lejos los 20.000 dólares de obra y los deja sin el patio en planta baja que necesitan.",
-  "photos_key": "bef5ddeca0b3",
+  "summary": "Descartalo por completo: aunque tiene patio y potencial, está totalmente detonado y con 20.000 dólares no les alcanza ni para empezar la obra.",
+  "photos_key": "c5aa3dccf896",
   "analyst": "gemini:gemini-flash-latest",
   "analysed_at": "2026-11-30",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-11-30T01:46:23Z"
+  "ts": "2026-11-30T10:45:08Z"
  }
 }
