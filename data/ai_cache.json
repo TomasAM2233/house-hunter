@@ -36849,5 +36849,81 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-11-30T10:45:08Z"
+ },
+ "ml-MLA4235090178": {
+  "condition": 3,
+  "reform_usd": 7000,
+  "reform_notes": "Pintura general, modernización estética de cocina y baños, y actualización de artefactos de iluminación y enchufes.",
+  "patio": "medium",
+  "patio_m2_est": 22.5,
+  "patio_seen": true,
+  "terrace": false,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 4,
+  "quiet": 4,
+  "vertical_potential": 0,
+  "apto_credito": true,
+  "highlights": [
+   "Patio propio en PB de 22 m2 con parrilla",
+   "Cochera cubierta con portón y entrada independiente",
+   "Se vive como casa, sin vecinos arriba ni expensas"
+  ],
+  "red_flags": [
+   "Estética y sanitarios de época que requieren modernización",
+   "Detalles menores de humedad de cimiento visibles en zócalos del living",
+   "Techo de madera en cochera/planta alta a revisar filtraciones"
+  ],
+  "summary": "Una opción Bárbara para mudarse ya: cumple perfecto el requisito del patio propio con parrilla, no paga expensas y el presupuesto alcanza de sobra para dejarlo joya.",
+  "photos_key": "41063f3c8be8",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-01",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-01T12:29:38Z"
+ },
+ "ml-MLA2336490291": {
+  "condition": 3,
+  "reform_usd": 30000,
+  "reform_notes": "No publicaron fotos de cocina, baños ni dormitorios; asumir reciclado completo de 93 m² cubiertos para dejarlo moderno.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 3,
+  "quiet": 4,
+  "vertical_potential": null,
+  "apto_credito": true,
+  "highlights": [
+   "Excelente metraje descubierto (26 m² de balcón aterrazado)",
+   "Ubicación céntrica con orientación contrafrente (más silencioso)",
+   "Apto crédito bancario"
+  ],
+  "red_flags": [
+   "No tiene cochera (requisito excluyente para la pareja)",
+   "Ocultan fotos del interior (cocina, baños, dormitorios, balcón y vista)",
+   "Expensas altas ($320.000 ARS) para un edificio sin amenities"
+  ],
+  "summary": "Descartalo de una: no tiene cochera (que es un filtro obligatorio) y no muestran ni una sola foto del departamento por dentro, lo que huele a que está de época y hay que ponerle una fortuna arriba.",
+  "modern": 2,
+  "balcony": "large",
+  "balcony_m2_est": 26,
+  "view": 3,
+  "view_notes": "Contrafrente con orientación oeste; la publicación promete vista abierta pero no adjuntan fotos.",
+  "floor_est": null,
+  "front": "contrafrente",
+  "garage": false,
+  "amenities": [],
+  "expensas_ars": 320000,
+  "photos_key": "325182d9dd58",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-01",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-01T12:30:01Z"
  }
 }
