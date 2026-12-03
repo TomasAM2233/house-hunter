@@ -36968,5 +36968,71 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-02T11:29:11Z"
+ },
+ "zp-60042366": {
+  "condition": 3,
+  "reform_usd": 15000,
+  "reform_notes": "Reparar humedad de revoques en living, modernizar cocina y baño de época, pintura general y actualización eléctrica.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": true,
+  "pasillo_ph": false,
+  "natural_light": 4,
+  "quiet": 3,
+  "vertical_potential": 0.0,
+  "apto_credito": null,
+  "highlights": [
+   "Terraza y azotea propia de gran tamaño",
+   "Buena luminosidad en exteriores",
+   "Ubicación residencial en Olivos cerca de Villate"
+  ],
+  "red_flags": [
+   "Es en primer piso por escalera, no tiene patio a nivel del suelo",
+   "Humedad visible y revoque descascarado en pared del living",
+   "Instalaciones y cocina originales de 60 años"
+  ],
+  "summary": "Es un PH en primer piso por escalera con excelente terraza, pero queda descartado de lleno porque no tiene patio en planta baja.",
+  "photos_key": "f877ea593f7f",
+  "analyst": "gemini:gemini-3.7-flash",
+  "analysed_at": "2026-12-03",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-03T14:00:05Z"
+ },
+ "zp-60867307": {
+  "condition": 3,
+  "reform_usd": 14000,
+  "reform_notes": "Reciclado completo de baño de época, pintura general, pulido de pisos de madera y actualización de instalación eléctrica.",
+  "patio": "medium",
+  "patio_m2_est": 25,
+  "patio_seen": true,
+  "terrace": false,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 3,
+  "quiet": 2,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Entrada independiente al frente con cochera propia",
+   "Patio descubierto a nivel en planta baja",
+   "Pisos de madera en buen estado aparente"
+  ],
+  "red_flags": [
+   "Tránsito constante y ruidos sobre calle Pelliza",
+   "Baño original a reciclar por completo",
+   "Humedad visible en sectores de muros y carpinterías antiguas"
+  ],
+  "summary": "Es un PH al frente con patio propio y cochera que entra perfecto en el presupuesto de obra, aunque penaliza por el ruido de la avenida Pelliza.",
+  "photos_key": "106e03e5e6f3",
+  "analyst": "gemini:gemini-3.7-flash",
+  "analysed_at": "2026-12-03",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-03T14:00:36Z"
  }
 }
