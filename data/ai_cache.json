@@ -38183,36 +38183,36 @@
  },
  "zp-60844300": {
   "condition": 3,
-  "reform_usd": 18000,
-  "reform_notes": "Pulido y plastificado de pisos de pinotea, pintura integral, adecuación de instalación eléctrica a normas vigentes y modernización estética de cocina.",
+  "reform_usd": 12000,
+  "reform_notes": "Pintura general, actualización estética de cocina, chequeo de instalación eléctrica y mantenimiento de maderas y aberturas.",
   "patio": "small",
-  "patio_m2_est": 12,
+  "patio_m2_est": 14,
   "patio_seen": true,
   "terrace": true,
   "corner": false,
   "ph_stacked": false,
   "pasillo_ph": false,
   "natural_light": 3,
-  "quiet": 4,
+  "quiet": 3,
   "vertical_potential": 1,
   "apto_credito": null,
   "highlights": [
-   "Lote propio en excelente ubicación de Florida",
-   "Estructura sólida con techos de madera y pinotea",
-   "Gran terraza con capacidad constructiva real"
+   "Lote propio con gran terraza y potencial constructivo",
+   "Excelente ubicación en Florida a metros de Laprida",
+   "Estructura sólida y habitable de inmediato sin reformas urgentes"
   ],
   "red_flags": [
-   "El patio es en realidad un pasillo lateral ancho, no un jardín",
-   "Cielorrasos de madera machimbrada que pueden ocultar filtraciones de la terraza",
-   "Distribución interna con ambientes dependientes de la luz del pasillo"
+   "El patio en planta baja es solo un pasillo angosto sin césped",
+   "Cocina y artefactos de gas de época para modernizar",
+   "Distribución alargada con ambientes que ventilan a espacio estrecho"
   ],
-  "summary": "Es una casa sólida y bien ubicada, pero el patio es más un pasillo exterior que un jardín; les rinde más por la terraza y el potencial de ampliar arriba.",
-  "photos_key": "2df405d1eb0c",
-  "analyst": "gemini:gemini-3-flash-preview",
+  "summary": "Es una casa sólida en lote propio con muy buena terraza para ampliar, pero el patio de planta baja es apenas un pasillo angosto de aire y luz que difícilmente cumpla el sueño de tener jardín propio.",
+  "photos_key": "99bb7be832cc",
+  "analyst": "gemini:gemini-flash-latest",
   "analysed_at": "2026-12-05",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-05T04:51:50Z"
+  "ts": "2026-12-05T11:19:49Z"
  },
  "ml-MLA2342927827": {
   "condition": 3,
@@ -38411,5 +38411,153 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-05T04:55:56Z"
+ },
+ "zp-60880183": {
+  "condition": 4,
+  "reform_usd": 4000,
+  "reform_notes": "Colocar baranda de seguridad indispensable en la escalera, interiores de placard, artefactos de iluminación y equipos de aire acondicionado.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 5,
+  "quiet": 3,
+  "vertical_potential": null,
+  "apto_credito": null,
+  "highlights": [
+   "Terraza propia con parrilla individual y balcón aterrazado",
+   "Edificio a estrenar de diseño moderno con amenities",
+   "Gran luminosidad y vistas abiertas en piso alto"
+  ],
+  "red_flags": [
+   "La cochera no está incluida en el precio de publicación (se paga aparte)",
+   "Está ubicado en Villa Crespo (zona outlets), fuera de Palermo o Recoleta",
+   "Escalera de hormigón sin baranda y metros cubiertos algo justos (66 m2)"
+  ],
+  "summary": "Es un dúplex a estrenar divino con tremenda terraza y parrilla propia, pero ojo que la cochera se garpa aparte, la superficie cubierta es chica y está en Villa Crespo, no en Palermo.",
+  "modern": 4,
+  "balcony": "large",
+  "balcony_m2_est": 36,
+  "view": 4,
+  "view_notes": "Vista abierta y despejada a la ciudad en piso alto, con muy buena entrada de aire y luz.",
+  "floor_est": 7,
+  "front": "frente",
+  "garage": "optional",
+  "amenities": [
+   "pileta",
+   "SUM",
+   "parrilla",
+   "solarium",
+   "laundry"
+  ],
+  "expensas_ars": null,
+  "photos_key": "1b0b71790a90",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-05",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-05T11:18:44Z"
+ },
+ "zp-60880826": {
+  "condition": 3,
+  "reform_usd": 18000,
+  "reform_notes": "Reciclado completo de cocina y baño (ocultos en fotos), pulido e hidrolaqueado de parquet, pintura general y actualización eléctrica.",
+  "patio": "large",
+  "patio_m2_est": 55,
+  "patio_seen": true,
+  "terrace": false,
+  "corner": false,
+  "ph_stacked": true,
+  "pasillo_ph": true,
+  "natural_light": 3,
+  "quiet": 4,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Patio generoso con verde y privacidad en PB",
+   "Ubicación cotizada en Belgrano residencial",
+   "Muy silencioso por disposición contrafrente"
+  ],
+  "red_flags": [
+   "Omisión total de fotos de baño y cocina",
+   "Cañerías e instalaciones eléctricas originales de 60 años",
+   "Medianeras altas que acotan las horas de sol directo"
+  ],
+  "summary": "Tiene el patio amplio que buscan en pleno Belgrano, pero van a tener que meter los 20 mil dólares enteros en cocina y baño que no se dignaron a mostrar.",
+  "photos_key": "47166188e099",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-05",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-05T11:19:18Z"
+ },
+ "zp-60878911": {
+  "condition": 4,
+  "reform_usd": 3000,
+  "reform_notes": "Pintura general y eventual mantenimiento o ajuste del cerramiento vidriado corredizo; la propiedad está reciclada y lista para habitar.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": true,
+  "natural_light": 3,
+  "quiet": 4,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Reciclado con buen gusto y pisos de madera en dormitorios",
+   "Terraza propia con lavadero en planta alta",
+   "Ubicación cotizada en el polo gastronómico de Chacarita"
+  ],
+  "red_flags": [
+   "El patio de PB está totalmente cubierto y convertido en comedor interno",
+   "Los dormitorios ventilan e iluminan al espacio central techado",
+   "Cocina angosta y alargada con poco espacio de guardado"
+  ],
+  "summary": "El PH está muy lindo y listo para entrar sin obras grandes, pero para ustedes es descarte porque el patio de abajo está cerrado y techado como comedor, teniendo solo terraza arriba.",
+  "photos_key": "fc89d9a2726c",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-05",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-05T11:20:34Z"
+ },
+ "zp-60886738": {
+  "condition": 4,
+  "reform_usd": 1500,
+  "reform_notes": "Pintura general y ajustes estéticos menores; las instalaciones y terminaciones del reciclado 2021 están impecables.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": true,
+  "natural_light": 3,
+  "quiet": 4,
+  "vertical_potential": 0.2,
+  "apto_credito": null,
+  "highlights": [
+   "Terraza propia de 29 m² con parrilla y pérgola",
+   "Reciclado integral reciente de cañerías y electricidad",
+   "Ubicación cotizada en Villa Crespo y bajas expensas"
+  ],
+  "red_flags": [
+   "No tiene patio en planta baja (el patio original fue techado para ganar metros)",
+   "La publicación indica insólitamente posesión a partir de febrero 2027",
+   "Dormitorios sin ventanas exteriores que ventilan únicamente por claraboya"
+  ],
+  "summary": "Totalmente descartable para ustedes: no cuenta con patio en planta baja y encima la publicación aclara que se entrega recién en 2027.",
+  "photos_key": "779a0e906598",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-05",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-05T11:21:12Z"
  }
 }

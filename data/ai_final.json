@@ -29097,80 +29097,68 @@
   "ts": "2026-11-28T19:20:59Z"
  },
  "ml-MLA2138066399": {
-  "score": 48,
-  "brief": "Es un proyecto de pozo para 2028, lo que choca con tu idea de mudarte pronto. El precio de USD 160k es por el 2 ambientes de 49 m²; el de 3 ambientes con cochera va a estar en el límite de tus USD 240k. Gran inversión, pero no para vivir ya.",
+  "score": 35,
+  "brief": "Aviso gancho de pozo: USD 160.000 es desde 49 m²; un 3 amb de 80 m² superará tu presupuesto. Cochera no incluida y entrega recién a fines de 2028, incompatible con tu necesidad de mudarte pronto.",
   "reasons": [
-   "Entrega pactada para 2028: incompatible con tu necesidad de mudanza inmediata",
-   "El precio publicitado es por la unidad mínima (49 m²), no por el 3 ambientes de 80 m² que buscás",
-   "Al ser de pozo, no es apto crédito y requiere flujo de fondos durante la obra"
+   "Aviso engañoso: los USD 160.000 y USD 1.356/m² corresponden a la unidad mínima de 2 amb (49 m²), no al 3 amb de 80+ m²",
+   "Entrega a fines de 2028, lo que contradice el requisito de mudarse en el corto plazo",
+   "La cochera no está incluida en el precio base y la obra en pozo no es apto crédito"
   ],
   "investment": {
-   "score": 8,
-   "why": "El valor de USD 1.356/m² es bajísimo para Palermo (promedio USD 2.700). Si la constructora cumple, la capitalización al terminar la obra es masiva, aunque el costo de oportunidad por 4 años de espera es alto.",
-   "value_10y_pct": 190,
+   "score": 5,
+   "why": "El valor real de pozo para una tipología grande rondará los USD 2.300-2.500/m², dejando poco margen contra el metro cuadrado usado de Palermo (USD 2.688/m²). Además, tener el capital inmovilizado 4 años sin renta deteriora el rendimiento frente a comprar terminado.",
+   "value_10y_pct": 120,
    "upside": [
-    "Precio de entrada muy por debajo del mercado",
-    "Zona en constante revalorización (Palermo)",
-    "Edificio con cargador eléctrico y amenities modernos"
+    "Edificio moderno con excelentes amenities en zona de alta demanda",
+    "Aberturas con DVH y diseño contemporáneo que envejecerán bien",
+    "Potencial de alquiler tradicional o temporario premium al entregarse"
    ],
    "risks": [
-    "Riesgo de finalización de obra (4 años es mucho tiempo)",
-    "Costo de oportunidad del capital inmovilizado",
-    "Incertidumbre sobre las expensas finales por amenities"
+    "Plazo de entrega muy lejano (segundo semestre 2028) con riesgo de atrasos",
+    "Costo final de 3 amb con cochera probablemente fuera de presupuesto",
+    "Expensas elevadas al ser solo 25 unidades con muchos amenities"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuál es el precio total de una unidad de 3 ambientes de +80 m² con cochera incluida?",
-    "impact": "Si supera los USD 240.000, queda fuera de presupuesto. -15 puntos"
+    "q": "¿Cuál es el valor real y metraje total exacto de las unidades de 3 ambientes disponibles?",
+    "impact": "Si el 3 amb supera los USD 240.000 queda descartado (-20 puntos)"
    },
    {
-    "q": "¿Cuál es el plan de pagos: anticipo y cuántas cuotas en qué moneda?",
-    "impact": "Si exige mucho efectivo inicial sin financiación, pierde atractivo. -5 puntos"
+    "q": "¿Cuál es el precio adicional de una cochera fija cubierta?",
+    "impact": "Si supera los USD 25.000 o no quedan disponibles, resta 10 puntos"
    },
    {
-    "q": "¿La cochera es fija, cubierta y está incluida en el precio de lista?",
-    "impact": "Si es móvil o descubierta, resta valor de reventa. -5 puntos"
+    "q": "¿En qué piso y orientación se ubican los 3 ambientes para garantizar luz y vista abierta?",
+    "impact": "Piso bajo o a pulmón cerrado resta 8 puntos"
    },
    {
-    "q": "¿Qué orientación tienen las unidades de 3 ambientes (frente a Gorriti o contrafrente)?",
-    "impact": "El sol de tarde en el frente puede ser muy fuerte; el contrafrente suele ser más silencioso. +/- 5 puntos"
-   },
-   {
-    "q": "¿Tienen unidades de 3 ambientes que se entreguen antes en otros proyectos?",
-    "impact": "Resolvería el problema del tiempo de espera. +20 puntos"
+    "q": "¿Cuál es el plan de pagos (anticipo y ajuste de cuotas por CAC o dólares fijos)?",
+    "impact": "Condiciones financieras rígidas o cuotas imposibles restan 7 puntos"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Quién es la constructora y qué edificios terminados se pueden visitar para ver la calidad?",
+    "q": "¿Tienen los planos aprobados y permiso de obra vigente en el GCBA?",
     "impact": ""
    },
    {
-    "q": "¿El contrato es por fideicomiso al costo o precio cerrado?",
+    "q": "¿Qué obras previas terminadas tiene la desarrolladora para constatar calidad constructiva?",
     "impact": ""
    },
    {
-    "q": "¿Cómo se ajustan las cuotas (CAC, USD, etc.)?",
+    "q": "¿La operación se estructura mediante fideicomiso al costo o boleto en dólares?",
     "impact": ""
    },
    {
-    "q": "¿Tienen permiso de edificación aprobado y fecha de inicio de obra confirmada?",
-    "impact": ""
-   },
-   {
-    "q": "¿Qué porcentaje del edificio ya está vendido?",
-    "impact": ""
-   },
-   {
-    "q": "¿Se pueden personalizar las terminaciones o plantas durante la obra?",
+    "q": "¿Qué porcentaje del edificio ya está suscripto o vendido?",
     "impact": ""
    }
   ],
-  "input_key": "7d46c609c59d",
-  "model": "gemini-3-flash-preview",
+  "input_key": "d68bdc176267",
+  "model": "gemini-flash-latest",
   "at": "2026-12-05",
-  "ts": "2026-12-05T04:56:31Z"
+  "ts": "2026-12-05T11:22:30Z"
  },
  "zp-60606874": {
   "score": 62,
@@ -30235,5 +30223,69 @@
   "model": "gemini-flash-lite-latest",
   "at": "2026-12-05",
   "ts": "2026-12-05T05:05:17Z"
+ },
+ "zp-60880183": {
+  "score": 36,
+  "brief": "Dúplex lindo con terraza propia y luz, pero en Villa Crespo (no Palermo), solo 66 m² cubiertos y la cochera se paga aparte: sumándola supera tus USD 240.000 de tope. Además pagás USD 3.455/m² cubierto, caro para la zona.",
+  "reasons": [
+   "La cochera no está incluida en los USD 228.000: sumarla te deja por encima del techo de USD 240.000.",
+   "No está en Palermo ni Recoleta (es Villa Crespo) y tiene 66 m² cubiertos, lejos de los 80 m² mínimos que buscás.",
+   "El algoritmo computó cochera incluida; al restar ese beneficio y sumarle sobreprecio de zona, el atractivo cae."
+  ],
+  "investment": {
+   "score": 4,
+   "why": "A USD 3.455/m² cubierto está 14% arriba del promedio zonal de Villa Crespo (~USD 3.034) pagando sobreprecio de estreno. Sin cochera incluida en el valor de lista, la rentabilidad y la reventa se vuelven desfavorables.",
+   "value_10y_pct": 105,
+   "upside": [
+    "Terraza propia de 36 m² con parrilla muy valorada para alquiler temporario o gente joven",
+    "Edificio a estrenar con amenities completos que defienden el valor locativo",
+    "A 5 cuadras del subte B en un polo gastronómico y comercial en expansión"
+   ],
+   "risks": [
+    "Pérdida del sobreprecio a estrenar en los primeros años",
+    "Costos ocultos si se suma el valor de compra de la cochera",
+    "Dificultad de reventa por tener solo 66 m² cubiertos en formato dúplex con escaleras"
+   ]
+  },
+  "questions": [
+   {
+    "q": "¿Cuál es el precio exacto de la cochera fija semicubierta y si es obligatoria su compra?",
+    "impact": "Si sale más de USD 15.000 queda fuera de presupuesto definitivo (-8 puntos); si está bonificada o barata suma (+6 puntos)."
+   },
+   {
+    "q": "¿A cuánto ascenderán las expensas ordinarias proyectadas con todos los amenities en funcionamiento?",
+    "impact": "Si superan los $200.000/mes para 66 m² cubiertos resta (-4 puntos); si son razonables mantiene."
+   },
+   {
+    "q": "¿La unidad ya cuenta con final de obra y es apta crédito hipotecario inmediato?",
+    "impact": "Si no es apto crédito ni primera escritura inmediata resta (-5 puntos)."
+   },
+   {
+    "q": "¿Cuáles son los metros cubiertos reales por plano en cada planta excluyendo muros y escalera?",
+    "impact": "Si la superficie habitable real es menor a 60 m² resta (-5 puntos) por ser inviable como 3 ambientes funcional."
+   }
+  ],
+  "general_questions": [
+   {
+    "q": "¿Está ya constituido el reglamento de copropiedad o aún es compra por cesión/fideicomiso?",
+    "impact": ""
+   },
+   {
+    "q": "¿Qué margen real de negociación tienen sobre el precio de lista de USD 228.000 considerando que no incluye cochera?",
+    "impact": ""
+   },
+   {
+    "q": "¿El edificio permite uso profesional o alquileres temporarios tipo Airbnb?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuándo entregan la posesión efectiva y cuándo se firma la escritura traslativa de dominio?",
+    "impact": ""
+   }
+  ],
+  "input_key": "5c2e195dde83",
+  "model": "gemini-flash-latest",
+  "at": "2026-12-05",
+  "ts": "2026-12-05T11:25:31Z"
  }
 }
