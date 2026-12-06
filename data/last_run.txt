@@ -5,8 +5,6 @@ zonaprop palermo-recoleta (None, None) page 1/60: 29 listings
 argenprop VL  page 1/1: 0 listings
 argenprop CABA  page 1/1: 0 listings
 argenprop deptos  page 1/1: 0 listings
-AI read zp-60892829: ok in 56s (gemini-flash-latest)
-AI failed for zp-60893143: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+AI read zp-60893143: ok in 79s (gemini-flash-latest)
 final verdict failed for zp-60569571: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-AI time cap reached (10 min): the rest waits for the next run
-12068 listings, 224 on the shortlist (70 apartments), 2 waiting for AI
+12068 listings, 223 on the shortlist (69 apartments), 1 waiting for AI
