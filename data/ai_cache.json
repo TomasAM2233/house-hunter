@@ -38602,5 +38602,52 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-05T19:31:35Z"
+ },
+ "zp-60892829": {
+  "condition": 3,
+  "reform_usd": 25000,
+  "reform_notes": "Reciclar cocina completa a nuevo (muebles, mesadas, revestimientos), modernizar baño (bacha y artefactos extraños), frentes e interiores de placard y aberturas.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 4,
+  "quiet": 3,
+  "vertical_potential": null,
+  "apto_credito": null,
+  "highlights": [
+   "Pisos de parquet en muy buen estado",
+   "Planta amplia con buena distribución y metraje",
+   "Excelente ubicación en Las Cañitas con seguridad 24hs"
+  ],
+  "red_flags": [
+   "No tiene cochera fija propia (solo de cortesía)",
+   "Cocina totalmente desactualizada e improvisada",
+   "Balcón muy chico (2 m²) y con vista a contrafrente/pulmón"
+  ],
+  "summary": "Descartable para esta pareja: no tiene cochera propia, el balcón es diminuto con vista interna y la cocina pide una reforma integral para quedar moderna.",
+  "modern": 2,
+  "balcony": "small",
+  "balcony_m2_est": 2.0,
+  "view": 3,
+  "view_notes": "El balcón mira a un aire y luz/ala interna del edificio; desde un dormitorio se ve más abierto a la ciudad.",
+  "floor_est": 8,
+  "front": "contrafrente",
+  "garage": false,
+  "amenities": [
+   "seguridad 24hs",
+   "SUM",
+   "terraza común"
+  ],
+  "expensas_ars": null,
+  "photos_key": "84dc0b70035e",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-06",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-06T09:35:35Z"
  }
 }
