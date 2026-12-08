@@ -1,11 +1,12 @@
-zonaprop olivos-florida-la-lucila (None, None) page 1/18: 30 listings
+zonaprop olivos-florida-la-lucila (None, None) page 1: GET https://www.zonaprop.com.ar/casas-ph-venta-olivos-florida-la-lucila-mas-de-3-ambientes-80000-240000-dolar-orden-publicado-descendente.html failed: HTTP 423 from api.scrapingant.com; HTTP 423 from api.scrapingant.com; HTTP 500 from api.scraperapi.com; HTTP 500 from api.scraperapi.com
 zonaprop vicente-lopez-vicente-lopez (None, None) page 1/1: 26 listings
 zonaprop palermo-belgrano-nunez-colegiales-recole (None, None) page 1/40: 30 listings
 zonaprop palermo-recoleta (None, None) page 1/60: 29 listings
+zonaprop: pages [('olivos-florida-la-lucila', (None, None), 1)] failed; their listings keep their previous state
 argenprop VL  page 1/1: 0 listings
 argenprop CABA  page 1/1: 0 listings
 argenprop deptos  page 1/1: 0 listings
 AI failed for ml-MLA4284267344: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-AI failed for zp-60895687: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-Gemini didn't answer 3 times in a row: no more AI reads this run
+Gemini didn't answer 5 times in a row: no more AI reads this run
+AI time cap reached (10 min): the rest waits for the next run
 12092 listings, 225 on the shortlist (70 apartments), 5 waiting for AI
