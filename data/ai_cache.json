@@ -34390,36 +34390,36 @@
  },
  "tk-14414384": {
   "condition": 4,
-  "reform_usd": 4000,
-  "reform_notes": "Pintura y puesta en valor de fachada exterior, impermeabilización preventiva de terraza y posibles retoques estéticos menores.",
+  "reform_usd": 2000,
+  "reform_notes": "Pintura general de retoque y mantenimiento menor en la fachada exterior.",
   "patio": "small",
-  "patio_m2_est": 12,
+  "patio_m2_est": 15,
   "patio_seen": true,
   "terrace": true,
   "corner": false,
   "ph_stacked": false,
   "pasillo_ph": false,
-  "natural_light": 3,
+  "natural_light": 4,
   "quiet": 4,
   "vertical_potential": 0,
   "apto_credito": true,
   "highlights": [
-   "Reciclado impecable con pisos de madera y calefacción por radiadores",
-   "Terraza propia de generosas dimensiones con parrilla",
-   "Ubicación muy tranquila en Parque Chas y sin expensas"
+   "Reciclado a nuevo con calefacción por radiadores",
+   "Gran terraza con parrilla más patio en planta baja",
+   "Excelente ubicación al frente en Parque Chas y apto crédito"
   ],
   "red_flags": [
-   "Patio en planta baja chico (la gran mayoría del metraje descubierto es terraza)",
-   "Fachada descuidada que requiere hidrolavado y pintura",
-   "Cocina bajo escalera con techos en desnivel"
+   "Fachada requiere pintura y arreglo estético",
+   "Techos de bovedilla requieren control de humedad previo",
+   "Cocina con techo inclinado en bajo escalera"
   ],
-  "summary": "Un PH al frente muy bien puesto y listo para mudarse sin gastar casi nada, aunque el patio de abajo es chico y la vida al aire libre queda arriba en la terraza.",
+  "summary": "Impecable PH al frente totalmente reciclado en Parque Chas, perfecto para entrar a vivir de inmediato sin tocar el presupuesto de reforma.",
   "photos_key": "8946e8a0d48f",
-  "analyst": "gemini:gemini-flash-latest",
+  "analyst": "gemini:gemini-3.6-flash",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T22:51:35Z"
+  "ts": "2026-12-08T23:13:52Z"
  },
  "ml-MLA2300795723": {
   "condition": 2,
@@ -38698,8 +38698,8 @@
  },
  "ml-MLA2094113665": {
   "condition": 4,
-  "reform_usd": 2000,
-  "reform_notes": "La unidad está reciclada a nuevo y lista para entrar; solo requiere pintura general de mantenimiento y detalles estéticos menores.",
+  "reform_usd": 4000,
+  "reform_notes": "Pintura de mantenimiento y revisión de impermeabilización en terraza; los interiores y la cocina ya están reciclados.",
   "patio": "none",
   "patio_m2_est": null,
   "patio_seen": false,
@@ -38708,31 +38708,31 @@
   "ph_stacked": true,
   "pasillo_ph": false,
   "natural_light": 3,
-  "quiet": 3,
+  "quiet": 2,
   "vertical_potential": 0,
   "apto_credito": null,
   "highlights": [
    "Gran terraza propia de 70 m2",
-   "Reciclado a nuevo listo para mudarse",
-   "Último piso sin vecinos arriba"
+   "Interiores y cocina reciclados a nuevo",
+   "Listo para habitar de inmediato"
   ],
   "red_flags": [
-   "Segundo piso por escalera sin ascensor",
-   "Sin patio en planta baja (solo terraza en altura)",
-   "Expensas elevadas para ser PH ($200.000)"
+   "No tiene patio en planta baja (segundo piso por escalera)",
+   "Acceso por 2 pisos de escalera sin ascensor",
+   "Expensas elevadas para la tipología PH"
   ],
-  "summary": "Está impecable y tiene una terraza hermosa, pero queda totalmente descartado porque está en un segundo piso por escalera y no tiene patio a nivel del suelo.",
+  "summary": "Aunque está reciclado y tiene una terraza bárbara, queda descartado de cuajo porque está en un segundo piso por escalera y no tiene patio a nivel del suelo.",
   "photos_key": "f3e4a6eab366",
   "analyst": "gemini:gemini-flash-latest",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T22:49:39Z"
+  "ts": "2026-12-08T23:13:26Z"
  },
  "ml-MLA4284267344": {
   "condition": 3,
-  "reform_usd": 30000,
-  "reform_notes": "Reciclado integral de cocina y baño (ocultos en fotos), renovación de aberturas y acondicionamiento del cerramiento del patio.",
+  "reform_usd": 20000,
+  "reform_notes": "Reciclado completo de cocina y baño (no mostrados en fotos), cambio de cerramientos viejos y actualización de calefacción.",
   "patio": null,
   "patio_m2_est": null,
   "patio_seen": null,
@@ -38746,36 +38746,36 @@
   "apto_credito": true,
   "highlights": [
    "Cochera propia incluida en Palermo",
-   "Superficie cubierta generosa",
-   "Silencioso por ser contrafrente"
+   "Pisos de porcelanato recién colocados en el living",
+   "Espacio amplio con jardín de invierno / patio"
   ],
   "red_flags": [
-   "Ocultan fotos de cocina y baño, señal casi segura de estar de época",
-   "Vista pésima en primer piso hacia la playa de estacionamiento interna",
-   "No tiene balcón abierto convencional, sino un patio con cerramiento precario"
+   "Ocultan fotos de cocina y baño (señal de que están de época)",
+   "Vista de primer piso a autos estacionados y paredones",
+   "No tiene balcón abierto tradicional, sino patio techado/cerrado"
   ],
-  "summary": "Tiene cochera y metros, pero al ser un primer piso con vista a los autos y cerramiento en vez de balcón abierto, no cumple con lo que busca la pareja sin meterle bastante plata encima.",
-  "modern": 2,
-  "balcony": "large",
-  "balcony_m2_est": 14,
+  "summary": "Tiene buena superficie y cochera en Palermo, pero al ser un primer piso contrafrente con vista a cochera y sin fotos de baño ni cocina, no cumple con el estándar de vista ni estado que buscan.",
+  "modern": 3,
+  "balcony": "medium",
+  "balcony_m2_est": 10.0,
   "view": 2,
-  "view_notes": "Primer piso al contrafrente con vista inmediata a autos estacionados en PB y paredones linderos.",
+  "view_notes": "Vista baja de primer piso al contrafrente, directamente a una playa de estacionamiento y muros contiguos.",
   "floor_est": 1,
   "front": "contrafrente",
   "garage": true,
   "amenities": [],
   "expensas_ars": 260000,
   "photos_key": "c432fcb217af",
-  "analyst": "gemini:gemini-flash-latest",
+  "analyst": "gemini:gemini-3.6-flash",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T22:55:52Z"
+  "ts": "2026-12-08T23:15:03Z"
  },
  "ml-MLA4286739302": {
   "condition": 2,
-  "reform_usd": 18000,
-  "reform_notes": "Reciclado de baño y cocina, retiro de empapelados antiguos, pintura general, adecuación eléctrica y puesta en valor del ambiente en planta alta con revoques y aislación.",
+  "reform_usd": 16000,
+  "reform_notes": "Reciclado completo de baño y cocina, cambio de cañerías/electricidad, tratamiento de humedades de cimiento y filtraciones de terraza, retiro de empapelados y pintura general.",
   "patio": "small",
   "patio_m2_est": 10,
   "patio_seen": true,
@@ -38785,30 +38785,30 @@
   "pasillo_ph": false,
   "natural_light": 3,
   "quiet": 4,
-  "vertical_potential": 0.2,
+  "vertical_potential": 0,
   "apto_credito": null,
   "highlights": [
-   "Entrada totalmente independiente y sin expensas",
-   "Terraza propia de buen metraje",
-   "Excelente ubicación residencial a 150m del subte B"
+   "Entrada independiente y sin expensas",
+   "Ubicación privilegiada a 150m del subte B",
+   "Posee patio propio en PB más terraza en planta alta"
   ],
   "red_flags": [
-   "Patio en planta baja muy encajonado por medianeras y escalera",
-   "Segundo dormitorio en planta alta muy deteriorado y precario",
-   "Instalaciones de agua, gas y electricidad de época (más de 40 años)"
+   "Humedad manifiesta en paredes y techos del nivel superior",
+   "Baño y cocina de época que requieren renovación total de instalaciones",
+   "El patio de PB es un aire y luz angosto dominado por la escalera"
   ],
-  "summary": "Tiene la independencia de una casa y terraza propia en un lindo punto de Parque Chas, pero el patio de planta baja es apenas un pulmón chico y la reforma se va a comer los USD 20.000 raspando la olla.",
+  "summary": "Es un PH con muy buena distribución y espacio exterior que encaja en el requisito de patio en PB, requiriendo unos USD 16.000 de reforma para quedar impecable.",
   "photos_key": "1bbd39f5e2b6",
-  "analyst": "gemini:gemini-flash-latest",
+  "analyst": "gemini:gemini-3.6-flash",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T22:57:21Z"
+  "ts": "2026-12-08T23:16:01Z"
  },
  "ml-MLA2359206539": {
   "condition": 4,
-  "reform_usd": 4000,
-  "reform_notes": "Modernización de baño principal, gabinete para termotanque exterior en patio y terminaciones en terraza.",
+  "reform_usd": 5000,
+  "reform_notes": "Pintura general, revisión de impermeabilización de azotea y detalles estéticos menores en baño y cocina.",
   "patio": "small",
   "patio_m2_est": 10,
   "patio_seen": true,
@@ -38816,32 +38816,32 @@
   "corner": false,
   "ph_stacked": false,
   "pasillo_ph": true,
-  "natural_light": 3,
+  "natural_light": 2,
   "quiet": 4,
   "vertical_potential": 0,
   "apto_credito": null,
   "highlights": [
-   "Terraza propia transitable amplia",
-   "Sin expensas y ubicación buscada en Chacarita",
-   "Buen estado general listo para habitar"
+   "Amplia terraza propia en planta alta",
+   "Silencioso al ser interno pese a estar sobre una avenida",
+   "Estado general muy habitable que requiere mínima inversión inicial"
   ],
   "red_flags": [
-   "Patio en PB muy angosto y encajonado (tipo pulmón/acceso)",
-   "Primera foto de terraza es un render falso generado por IA",
-   "Termotanque e instalaciones expuestas a la intemperie en patio"
+   "Patio de planta baja chico y encajonado",
+   "Luz natural acotada en planta baja por muros altos circundantes",
+   "Uso de renders generados por IA en las fotos principales de la terraza"
   ],
-  "summary": "PH interno reciclado y listo para entrar con excelente terraza, aunque el patio en planta baja es chico y encajonado, sin verde.",
+  "summary": "Es un PH interno reciclado y listo para habitar con una excelente terraza, aunque el patio de planta baja es pequeño y algo sombrío.",
   "photos_key": "997101c45acb",
-  "analyst": "gemini:gemini-flash-latest",
+  "analyst": "gemini:gemini-3.6-flash",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T22:58:12Z"
+  "ts": "2026-12-08T23:17:13Z"
  },
  "zp-60074021": {
   "condition": 2,
-  "reform_usd": 22000,
-  "reform_notes": "Reciclado integral de cocina y baño, renovación de cañerías e instalación eléctrica obsoleta, retiro de machimbre, tratamiento de humedad y pintura general.",
+  "reform_usd": 18000,
+  "reform_notes": "Reciclado de cocina y baño a nuevo, cambio de instalaciones viejas, tratamiento de humedad y pintura general.",
   "patio": "small",
   "patio_m2_est": 7.7,
   "patio_seen": true,
@@ -38851,30 +38851,30 @@
   "pasillo_ph": false,
   "natural_light": 3,
   "quiet": 3,
-  "vertical_potential": 0.5,
+  "vertical_potential": 1,
   "apto_credito": null,
   "highlights": [
-   "Gran terraza propia transitable de 80 m²",
+   "Terraza propia enorme de casi 80 m2",
    "Entrada independiente al frente sin expensas",
-   "Ubicación estratégica en Villa Urquiza cerca del subte B"
+   "Ubicación estratégica a 2 cuadras del Subte B"
   ],
   "red_flags": [
-   "Patio en PB diminuto (menos de 8 m² ocupados en parte por la escalera)",
-   "Paredes con machimbre que suelen ocultar humedad de cimientos",
-   "Instalaciones originales de 60 años que requieren cambio total"
+   "El patio de planta baja es bastante chico (7.7 m2)",
+   "Baño y cocina requieren reciclado total urgente",
+   "Humedad de cimientos visible y revestimientos de madera antiguos"
   ],
-  "summary": "Tiene una terraza bárbara y entrada propia, pero el patio en planta baja es apenas un pulmón chico y la reforma para dejarlo digno va a dejar muy justo o exceder el presupuesto de 20.000 dólares.",
+  "summary": "Tiene una terraza tremenda para construir y está muy bien ubicado, pero el patio de abajo es chico y van a gastarse casi todo el presupuesto de obra para dejarlo habitable.",
   "photos_key": "28ed54a28f18",
-  "analyst": "gemini:gemini-flash-latest",
+  "analyst": "gemini:gemini-3.6-flash",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T22:58:45Z"
+  "ts": "2026-12-08T23:17:53Z"
  },
  "tk-3813168": {
   "condition": 4,
-  "reform_usd": 6000,
-  "reform_notes": "Pintura general para neutralizar tonos estridentes, emprolijamiento de cielorrasos y revisión de impermeabilización de azotea.",
+  "reform_usd": 3000,
+  "reform_notes": "Trabajos de pintura interior para modernizar colores y mantenimiento estético general, propiedad habitable de inmediato.",
   "patio": "medium",
   "patio_m2_est": 15,
   "patio_seen": true,
@@ -38882,34 +38882,34 @@
   "corner": false,
   "ph_stacked": false,
   "pasillo_ph": true,
-  "natural_light": 3,
+  "natural_light": 4,
   "quiet": 4,
   "vertical_potential": 0,
   "apto_credito": null,
   "highlights": [
-   "Patio propio en PB y terraza de 45 m2 con escritorio",
-   "Jardín verde común amplio y arbolado",
-   "Muy buena ubicación residencial en Florida Mitre"
+   "Patio propio en planta baja más terraza de 45 m² con escritorio",
+   "Excelente ubicación en Florida a pocas cuadras de Av. Maipú",
+   "Muy silencioso por estar al contrafrente con jardín común"
   ],
   "red_flags": [
    "Acceso por pasillo común largo",
-   "Cielorraso de bovedilla expuesta que requiere control de aislación térmica",
-   "Complejo de 4 unidades que limita futuras ampliaciones sin consenso"
+   "Cielorrasos con bovedilla a la vista que requieren inspección",
+   "Restricciones de consorcio por ser PH de 4 unidades"
   ],
-  "summary": "Un PH al contrafrente súper silencioso y listo para entrar, con patio propio y terraza propia más un pulmón verde compartido inusual para la zona.",
+  "summary": "Es un PH interno en impecable estado en Florida, con patio propio en PB y amplia terraza, perfecto para mudarse de inmediato usando un mínimo del presupuesto de reforma.",
   "photos_key": "3dfdb437b108",
-  "analyst": "gemini:gemini-flash-latest",
+  "analyst": "gemini:gemini-3.6-flash",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T23:00:02Z"
+  "ts": "2026-12-08T23:17:32Z"
  },
  "tk-14797904": {
   "condition": 3,
-  "reform_usd": 12000,
-  "reform_notes": "Pintura general interior y exterior, impermeabilización de terraza, adecuación eléctrica y puesta a punto de aberturas.",
-  "patio": "small",
-  "patio_m2_est": 6,
+  "reform_usd": 10000,
+  "reform_notes": "Actualización de cocina y baños, pintura general e impermeabilización de terraza.",
+  "patio": "none",
+  "patio_m2_est": null,
   "patio_seen": false,
   "terrace": true,
   "corner": false,
@@ -38920,27 +38920,27 @@
   "vertical_potential": 0,
   "apto_credito": null,
   "highlights": [
-   "Entrada totalmente independiente a la calle",
-   "Terraza propia transitable",
-   "Excelente ubicación residencial en Villa Urquiza sin expensas"
+   "Entrada independiente al frente sin expensas",
+   "Terraza propia de uso exclusivo",
+   "Excelente ubicación en Villa Urquiza"
   ],
   "red_flags": [
-   "El patio de planta baja es apenas un aire y luz de 6 m2 con lavadero",
-   "No publicaron fotos del interior ni de los espacios descubiertos",
-   "Antigüedad de 60 años con desgaste visible en revoques de fachada"
+   "Falta total de fotos del interior y del patio",
+   "Según texto el patio mide 3x2m (solo 6 m2, tipo aire y luz)",
+   "Fachada y estructura con 60 años de antigüedad que requiere revisión"
   ],
-  "summary": "Es un PH al frente tipo dúplex con excelente terraza propia, pero el patio en planta baja es un diminuto aire y luz de 3x2 que no llega a ser un jardín vivible.",
+  "summary": "Ojo que no publicaron fotos del interior ni del patio, y por lo que dice el texto es un espacio de 6 m² que no llega a ser un jardín usable.",
   "photos_key": "1cb95f7b6b1c",
-  "analyst": "gemini:gemini-flash-latest",
+  "analyst": "gemini:gemini-3.6-flash",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T23:00:54Z"
+  "ts": "2026-12-08T23:18:10Z"
  },
  "ml-MLA4287950314": {
   "condition": 2,
-  "reform_usd": 25000,
-  "reform_notes": "Renovación total de baño y cocina, actualización de cañerías y circuito eléctrico antiguo, pintura integral e impermeabilización de losa.",
+  "reform_usd": 22000,
+  "reform_notes": "Reciclado íntegro de baño y cocina, cambio completo de instalaciones (cañerías de agua, gas y cableado eléctrico) y pintura general.",
   "patio": "none",
   "patio_m2_est": null,
   "patio_seen": false,
@@ -38953,29 +38953,29 @@
   "vertical_potential": 1,
   "apto_credito": null,
   "highlights": [
-   "Lote propio en esquina con techo de losa",
-   "Excelente potencial para ampliar en planta alta",
-   "Buena ubicación residencial en Olivos"
+   "Lote propio en esquina en buena zona de Olivos",
+   "Techo de losa con gran potencial para construir en planta alta",
+   "Toda la propiedad desarrollada en planta baja con garage"
   ],
   "red_flags": [
-   "No se visualiza patio interno en fotos (solo retiro perimetral sobre calle)",
-   "Instalaciones y terminaciones originales de 50 años a reciclar",
-   "El presupuesto de 20.000 USD queda muy corto para 101 m2 a refaccionar"
+   "Estado original de 50 años que requiere refacción completa",
+   "No se muestra patio propio ni jardín trasero en fotos (solo retiro de frente)",
+   "El presupuesto para dejarla habitable sobrepasa levemente el límite de USD 20.000"
   ],
-  "summary": "Casa en esquina sobre lote propio con gran potencial para construir arriba, pero no muestra patio propio en las fotos y necesita más inversión de la que disponen para dejarla a punto.",
+  "summary": "Tiene muy buena estructura sobre lote propio con losa para ampliar, pero está de época para rehacer a nuevo y al ser en esquina no garantiza el patio privado que están buscando.",
   "photos_key": "f059fd0438f8",
-  "analyst": "gemini:gemini-flash-latest",
+  "analyst": "gemini:gemini-3.6-flash",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T23:01:51Z"
+  "ts": "2026-12-08T23:18:31Z"
  },
  "zp-60074313": {
   "condition": 4,
-  "reform_usd": 5000,
-  "reform_notes": "Pintura general, mantenimiento de aberturas de hierro y chequeo preventivo de impermeabilizaciones en terraza.",
+  "reform_usd": 4000,
+  "reform_notes": "Pintura general, mantenimiento de decks de madera e impermeabilización de cubiertas y cerramientos.",
   "patio": "small",
-  "patio_m2_est": 5,
+  "patio_m2_est": 5.3,
   "patio_seen": true,
   "terrace": true,
   "corner": false,
@@ -38986,22 +38986,22 @@
   "vertical_potential": 0,
   "apto_credito": null,
   "highlights": [
-   "Planta alta social con ventanales de hierro y excelente luz",
-   "Terraza propia transitable integrada al living",
-   "Muy buen estado de conservación y expensas bajas"
+   "Gran terraza propia e integrada al sector social en planta alta",
+   "Ambientes con mucha personalidad, techos altos y buena luz natural",
+   "Bajas expensas en conjunto chico de solo 6 unidades"
   ],
   "red_flags": [
-   "El patio de planta baja es un aire y luz diminuto de apenas 5 m²",
-   "Dormitorios en planta baja con ventilación cruzada limitada",
-   "Circulación vertical pronunciada para conectar dormitorios con cocina y estar"
+   "El espacio descubierto en planta baja es apenas un pozo de aire y luz de 5 m²",
+   "Distribución en varios niveles con escaleras de hierro que fragmentan la casa",
+   "Cerramientos livianos y cubiertas de policarbonato que requieren mantenimiento térmico/impermeable"
   ],
-  "summary": "Es un PH con muchísima onda y terraza propia, pero a nivel del suelo solo tiene un patio pulmón de 5 m² que no califica si buscan verde o espacio exterior real en planta baja.",
+  "summary": "Es un PH divino y muy canchero con una terraza bárbara arriba, pero a la pareja no le va a servir porque el espacio exterior en planta baja es puramente testimonial.",
   "photos_key": "7ef67c71203f",
-  "analyst": "gemini:gemini-flash-latest",
+  "analyst": "gemini:gemini-3.6-flash",
   "analysed_at": "2026-12-08",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T23:04:39Z"
+  "ts": "2026-12-08T23:19:02Z"
  },
  "ml-MLA2359710863": {
   "condition": 2,
@@ -39035,5 +39035,116 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-08T23:05:27Z"
+ },
+ "tk-14533323": {
+  "condition": 3,
+  "reform_usd": 15000,
+  "reform_notes": "Pintura general, actualización preventiva de cañerías y electricidad por antigüedad de 50 años, y revisión de impermeabilización de techos de tejas.",
+  "patio": "large",
+  "patio_m2_est": 112,
+  "patio_seen": true,
+  "terrace": false,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 4,
+  "quiet": 3,
+  "vertical_potential": 1,
+  "apto_credito": null,
+  "highlights": [
+   "Lote propio con orientación Norte impecable para el sol",
+   "Jardín fondo libre muy amplio de aprox 112 m2",
+   "Toda desarrollada en planta baja con cochera cubierta"
+  ],
+  "red_flags": [
+   "Antigüedad de 50 años que requiere renovar instalaciones de servicio",
+   "Falta de fotos de los interiores y del jardín del contrafrente",
+   "Techo de tejas antiguo a inspeccionar detenidamente por filtraciones"
+  ],
+  "summary": "Una casa impecable por plano y orientación en Olivos sobre lote propio, ideal para entrar a vivir haciendo reformas básicas dentro del presupuesto disponible.",
+  "photos_key": "64431eb8c63d",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-08",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-08T23:14:09Z"
+ },
+ "ml-MLA2347102433": {
+  "condition": 3,
+  "reform_usd": 25000,
+  "reform_notes": "Reciclado completo de cocina y baño, cambio de pisos de granito por porcelanato o madera, renovación de aberturas y pintura general.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 2,
+  "quiet": 4,
+  "vertical_potential": null,
+  "apto_credito": true,
+  "highlights": [
+   "Buen metraje total con dos patios propios",
+   "Muy silencioso por ser contrafrente en PB",
+   "Apto crédito bancario"
+  ],
+  "red_flags": [
+   "No tiene cochera, balcón ni vista abierta (exigencias excluyentes de los compradores)",
+   "Planta baja sombría con estética anticuada de 65 años de antigüedad",
+   "Ubicación en Almagro/límite Palermo, no en zona consolidada de Palermo o Recoleta"
+  ],
+  "summary": "Este departamento no sirve para la pareja porque carece por completo de balcón, cochera y vista abierta, además de ser una planta baja anticuada que requiere obra integral.",
+  "modern": 2,
+  "balcony": "none",
+  "balcony_m2_est": null,
+  "view": 2,
+  "view_notes": "Vista encajonada a patios internos del departamento y muros linderos.",
+  "floor_est": 0,
+  "front": "contrafrente",
+  "garage": false,
+  "amenities": [
+   "terraza"
+  ],
+  "expensas_ars": 190000,
+  "photos_key": "50ed3725bba2",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-08",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-08T23:14:37Z"
+ },
+ "ml-MLA4286270156": {
+  "condition": 2,
+  "reform_usd": 20000,
+  "reform_notes": "Reciclado integral de baño y cocina, renovación de cañerías e instalación eléctrica, tratamiento de humedad en muros y pintura general.",
+  "patio": "small",
+  "patio_m2_est": 7.7,
+  "patio_seen": true,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 3,
+  "quiet": 2,
+  "vertical_potential": 1,
+  "apto_credito": null,
+  "highlights": [
+   "Terraza propia de 80 m2 con enorme potencial de construcción",
+   "Entrada independiente al frente sin pago de expensas",
+   "Ubicación estratégica a metros del Subte B y tren Urquiza"
+  ],
+  "red_flags": [
+   "Requiere reciclado total por antigüedad de 60 años y presencia de humedad",
+   "El patio de planta baja es muy reducido (menos de 8 m2) y encajonado",
+   "Exposición directa al ruido por estar en PB sobre calle con tránsito"
+  ],
+  "summary": "Cumple con el patio en planta baja aunque es minúsculo, compensando con una terraza enorme y un reciclado que entra justo en tu presupuesto de USD 20.000.",
+  "photos_key": "4f9de480f430",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-08",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-08T23:15:32Z"
  }
 }
