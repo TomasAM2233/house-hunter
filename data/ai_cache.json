@@ -30057,9 +30057,9 @@
  "tk-7950229": {
   "condition": 4,
   "reform_usd": 2000,
-  "reform_notes": "Propiedad reciclada a nuevo, lista para entrar; sólo requiere equipamiento (aires acondicionados) y luminarias.",
+  "reform_notes": "Propiedad reciclada a nuevo y lista para habitar; el gasto sería mínimo para pintura, acondicionamiento y detalles personales.",
   "patio": "small",
-  "patio_m2_est": 8,
+  "patio_m2_est": 10,
   "patio_seen": true,
   "terrace": true,
   "corner": false,
@@ -30070,22 +30070,22 @@
   "vertical_potential": 0,
   "apto_credito": null,
   "highlights": [
-   "Reciclado a nuevo listo para habitar sin obras",
-   "Terraza propia amplia con parrilla y suite/quincho independiente",
-   "Ubicación cotizada en Belgrano cerca de transporte y servicios"
+   "Reciclado a nuevo listo para entrar",
+   "Terraza propia con quincho/parrilla y suite independiente",
+   "Excelente ubicación residencial en Belgrano"
   ],
   "red_flags": [
-   "El patio de PB es únicamente un pulmón de aire y luz muy angosto y encajonado",
-   "Ampliación en terraza posiblemente no declarada en plano de subdivisión",
-   "Luz solar directa muy limitada en la planta principal"
+   "Patio en PB muy reducido y encajonado entre medianeras altas",
+   "Acceso al tercer dormitorio/suite en planta alta por escalera exterior descubierta",
+   "Ventilación y luz de planta baja supeditadas exclusivamente al patio interno"
   ],
-  "summary": "Está impecable para entrar ya sin gastar en reformas, pero ojo que el patio de abajo es un simple pozo de aire y luz angosto, compensado sólo por la terraza arriba.",
-  "photos_key": "a73c12bdd88f",
+  "summary": "PH impecable y listo para mudarse en Belgrano con muy buena terraza, pero con un patio en planta baja que es apenas un pulmón de aire bastante chico.",
+  "photos_key": "4a6e27334edf",
   "analyst": "gemini:gemini-flash-latest",
-  "analysed_at": "2026-12-09",
+  "analysed_at": "2026-12-10",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-09T07:17:19Z"
+  "ts": "2026-12-10T01:19:19Z"
  },
  "zp-58486091": {
   "condition": 4,
@@ -39146,5 +39146,150 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-08T23:15:32Z"
+ },
+ "zp-60910668": {
+  "condition": 2,
+  "reform_usd": 18000,
+  "reform_notes": "Terminar cocina y segundo baño desde cero, revocar y pintar living-comedor, pulir/reparar pisos y adecuar terminaciones eléctricas.",
+  "patio": "small",
+  "patio_m2_est": 11.5,
+  "patio_seen": true,
+  "terrace": false,
+  "corner": false,
+  "ph_stacked": true,
+  "pasillo_ph": false,
+  "natural_light": 2,
+  "quiet": 2,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Ubicación estratégica a metros de CABA y tren Mitre",
+   "Cochera cubierta propia al frente",
+   "Instalaciones de agua y electricidad iniciadas"
+  ],
+  "red_flags": [
+   "Obra frenada con cocina y baño desmantelados",
+   "Patio diminuto y encajonado entre medianeras altas",
+   "Tiene otra unidad construida arriba (sin aire propio)"
+  ],
+  "summary": "Es un PH al frente con cochera para terminar de reciclar contra reloj; el patio es apenas un aire y luz de 11 m², pero entra raspando en el presupuesto de obra.",
+  "photos_key": "154efa7f63f5",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-10",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-10T01:12:05Z"
+ },
+ "zp-60915289": {
+  "condition": 1,
+  "reform_usd": 50000,
+  "reform_notes": "Se comercializa como terreno para demoler y nuda propiedad con usufructo vitalicio; no hay fotos del interior ni es posible tomar posesión para habitarlo.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": false,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 2,
+  "quiet": 3,
+  "vertical_potential": 1,
+  "apto_credito": false,
+  "highlights": [
+   "Lote propio con zonificación USAA de alta constructibilidad",
+   "Excelente ubicación en Villa Crespo a metros de Juan B. Justo",
+   "Atractivo para desarrolladores a largo plazo"
+  ],
+  "red_flags": [
+   "Venta de nuda propiedad con usufructo vitalicio (sin posesión)",
+   "No apto para vivienda inmediata ni habitable a corto plazo",
+   "Sin imágenes del estado real de la edificación existente"
+  ],
+  "summary": "Descartalo de cuajo: se vende únicamente la nuda propiedad con usufructo vitalicio para desarrollo inmobiliario, no van a poder mudarse ni tomar posesión.",
+  "photos_key": "cc3478d1ca6a",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-10",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-10T01:14:46Z"
+ },
+ "zp-60913196": {
+  "condition": 3,
+  "reform_usd": 18000,
+  "reform_notes": "Tratamiento de humedad en dormitorios, modernización de baño e instalaciones, reparación del alero de fachada, impermeabilización de terraza y pintura general.",
+  "patio": "large",
+  "patio_m2_est": 85,
+  "patio_seen": true,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 3,
+  "quiet": 4,
+  "vertical_potential": 1,
+  "apto_credito": null,
+  "highlights": [
+   "Jardín propio con césped y parrilla",
+   "Terraza propia de 77 m² con losa",
+   "Gran lote propio de 268 m² en una sola planta"
+  ],
+  "red_flags": [
+   "Manchas de humedad visibles en muros de dormitorios",
+   "Alero y maderas de fachada en mal estado",
+   "Baño y cañerías de época con necesidad de reciclado"
+  ],
+  "summary": "Casa en planta baja con el jardín amplio que buscan y gran potencial de ampliación en terraza, aunque al límite de los 20k USD para dejarla en condiciones dignas.",
+  "photos_key": "bdba381aa525",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-10",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-10T01:16:24Z"
+ },
+ "zp-60915299": {
+  "condition": 3,
+  "reform_usd": 30000,
+  "reform_notes": "Reciclado total de cocina (muebles, mesada, cañerías) y baño completo, pulido e hidrolaqueado de pisos de parquet, cambio de frentes e interiores de placares, e instalación eléctrica a nuevo.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 4,
+  "quiet": 3,
+  "vertical_potential": null,
+  "apto_credito": true,
+  "highlights": [
+   "Último piso al frente en esquina con excelente luz natural",
+   "Doble balcón corrido sumando buen metraje descubierto",
+   "Ubicación codiciada en Recoleta clásica"
+  ],
+  "red_flags": [
+   "No tiene cochera propia en el edificio (es opcional y a 3 cuadras)",
+   "Cocina original de 60 años y baño con arreglo parcial muy precario",
+   "Carpinterías y sistema eléctrico antiguos para renovar"
+  ],
+  "summary": "Descartable para el perfil: la cochera no está en el edificio sino a 3 cuadras y necesita una reforma integral de cocina y baño para quedar moderna.",
+  "modern": 2,
+  "balcony": "large",
+  "balcony_m2_est": 9.0,
+  "view": 3,
+  "view_notes": "Vista urbana a la calle y edificios de enfrente, con buen cielo por tratarse del último piso.",
+  "floor_est": 8,
+  "front": "frente",
+  "garage": "optional",
+  "amenities": [
+   "baulera",
+   "encargado"
+  ],
+  "expensas_ars": null,
+  "photos_key": "af7d93e07294",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-10",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-10T01:17:52Z"
  }
 }
