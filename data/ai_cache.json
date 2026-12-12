@@ -39820,5 +39820,71 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-11T08:19:48Z"
+ },
+ "zp-60936128": {
+  "condition": 2,
+  "reform_usd": 25000,
+  "reform_notes": "Tratamiento urgente de humedad severa con revoques a nuevo, baño y cocina integrales, instalación eléctrica completa y reconexión o adecuación de gas.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": true,
+  "pasillo_ph": false,
+  "natural_light": 4,
+  "quiet": 2,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Terraza propia amplia",
+   "Sin expensas",
+   "Buena luminosidad por piso alto"
+  ],
+  "red_flags": [
+   "Humedad grave y hongos avanzados en paredes",
+   "No cuenta con servicio de gas natural",
+   "Segundo piso por escalera sin patio en planta baja"
+  ],
+  "summary": "Descartalo de entrada porque es un segundo piso por escalera sin patio en planta baja y la reforma integral supera su presupuesto disponible.",
+  "photos_key": "7306469d2ab4",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-12",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-12T03:52:55Z"
+ },
+ "zp-60935505": {
+  "condition": 4,
+  "reform_usd": 7000,
+  "reform_notes": "Pintura general interior y de medianeras del patio, reacondicionamiento de alero/lavadero y eventual modernización de bajomesada de cocina.",
+  "patio": "medium",
+  "patio_m2_est": 28,
+  "patio_seen": true,
+  "terrace": false,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 4,
+  "quiet": 4,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Excelente ubicación residencial en Olivos (zona La Salle)",
+   "Patio propio con verde en planta baja y cochera",
+   "Buen estado de conservación, lista para entrar a vivir"
+  ],
+  "red_flags": [
+   "Desarrollo en tres niveles con escalera empinada",
+   "Muros medianeros del patio con pintura descascarada y humedad superficial",
+   "Cocina rústica con amoblamiento que puede requerir actualización"
+  ],
+  "summary": "Es un tríplex sólido y muy bien ubicado en Olivos, con un patio propio ideal y reformas menores que entran sobradas en su presupuesto.",
+  "photos_key": "20e37e10a085",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-12",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-12T03:54:33Z"
  }
 }

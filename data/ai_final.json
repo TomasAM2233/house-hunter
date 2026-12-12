@@ -31267,66 +31267,133 @@
  },
  "zp-60927905": {
   "score": 36,
-  "brief": "Casa en Olivos a USD 160.000 dentro del presupuesto, pero el patio de apenas 13 m² es casi un aire y luz. Requiere más de USD 22.000 de refacción por humedad severa y el lote de 104 m² está caro para la zona.",
+  "brief": "Casa de 104 m² a 10 cuadras de Maipú con ticket accesible (USD 160.000), pero a reciclar a fondo (USD 22.000+). El patio es diminuto (12,5 m²), el terreno implícito es caro y el FOT está casi agotado.",
   "reasons": [
-   "El patio de 4,65 x 2,70 m (12,5 m²) apenas roza lo admisible para el requisito de patio propio de Tomás.",
-   "La reforma necesaria supera el tope de USD 20.000 de Tomás debido a humedad de cimientos y cañerías/electricidad originales.",
-   "El terreno implícito a USD 1.246/m² está un 55% sobre el valor del suelo en esa zona de Olivos."
+   "Patio diminuto de 12,5 m² (4,65 x 2,70), más parecido a un patio interno/aire y luz que a un verdadero jardín.",
+   "Costo de reciclaje estimado (USD 22.000) supera tu tope de USD 20.000 por humedad severa e instalaciones obsoletas.",
+   "Bajo potencial de inversión: terreno implícito caro (USD 1.246/m² vs 798) y FOT 1.0 casi agotado (solo 15 m² libres)."
   ],
   "investment": {
-   "score": 4,
-   "why": "El lote de 104 m² en zona R2 ya casi agota su FOT de 1.0 (tiene 89 m² cubiertos sobre un máximo de 104 m²). Estás pagando USD 1.246/m² de terreno contra USD 798/m² de promedio barrial por una estructura de 70 años con humedad severa.",
-   "value_10y_pct": 72,
+   "score": 3,
+   "why": "El terreno implícito resulta carísimo a USD 1.246/m² frente a los USD 798/m² de la zona. Con 70 años de antigüedad, humedad ascendente y un FOT R2 casi colmado (solo 15 m² ampliables), la casa amortiza valor sin upside claro de lote.",
+   "value_10y_pct": 71,
    "upside": [
-    "Precio de entrada bajo para Olivos (USD 160.000) por debajo del techo de USD 210.000",
-    "Terraza transitable que permitiría armar un quincho o deck si se refuerza la losa",
-    "Calle residencial tranquila a 10 cuadras de Av. Maipú"
+    "Ticket total bajo (USD 160.000) para Olivos residencial",
+    "Terraza propia transitable con posibilidad de quincho o playroom ligero"
    ],
    "risks": [
-    "Poco margen de reventa: lote chico de 104 m² que no atrae desarrolladores ni familias que buscan jardín",
-    "Costo de obra imprevisible al tratar humedad de cimientos en una edificación de 70 años",
-    "FOT prácticamente agotado que limita ampliaciones reglamentarias en altura"
+    "FOT R2 prácticamente agotado (solo 15 m² cubiertos autorizados por zonificación)",
+    "Humedad de cimientos severa y cañerías de 70 años que pueden disparar el costo de obra",
+    "Patio de 12,5 m² que aleja a familias y limita fuertemente el mercado de reventa"
    ]
   },
   "questions": [
    {
-    "q": "¿Qué origen y gravedad tiene la humedad observada en los dormitorios?",
-    "impact": "Si es solo condensación o pintura superficial +3; si es humedad de cimientos con capas aisladoras rotas -8"
+    "q": "¿Es lote propio independiente o subdivisión tipo PH sin expensas?",
+    "impact": "Si es PH con restricciones de reglamento baja 5 puntos; si es lote propio puro se mantiene."
    },
    {
-    "q": "¿Los 89 m² cubiertos y la distribución actual están 100% declarados en planos municipales?",
-    "impact": "Si están en regla y es apta crédito +4; si hay metros clandestinos que traben crédito -6"
+    "q": "¿Cuál es el origen y gravedad de la humedad en dormitorios?",
+    "impact": "Si requiere encadenado o submuración baja 6 puntos; si es de condensación/capilaridad superficial sube 2."
    },
    {
-    "q": "¿La losa de la terraza está en condiciones estructurales para construir una segunda planta?",
-    "impact": "Si soporta ampliación formal +4; si es techo liviano o losa debilitada -5"
+    "q": "¿Los 89 m² cubiertos están 100% declarados en plano municipal?",
+    "impact": "Si hay metros clandestinos que traban crédito bancario baja 6 puntos; si está todo en regla sube 2."
    },
    {
-    "q": "¿El patio tiene sol directo en algún momento del día considerando los muros linderos?",
-    "impact": "Si recibe buen sol de tarde +2; si es un pozo oscuro y húmedo -4"
+    "q": "¿La losa de la terraza está en condiciones estructurales de construir arriba?",
+    "impact": "Si soporta planta alta sube 3 puntos; si requiere refuerzos estructurales baja 4."
    }
   ],
   "general_questions": [
    {
-    "q": "¿El inmueble es apto crédito bancario inmediato y tiene la sucesión/título perfecto?",
+    "q": "¿Los títulos son perfectos para escriturar de inmediato o está en sucesión?",
     "impact": ""
    },
    {
-    "q": "¿Las instalaciones de agua, gas y electricidad fueron cambiadas alguna vez o tienen 70 años?",
+    "q": "¿Qué margen de negociación tiene el precio considerando el estado general?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el motivo de venta y qué margen de negociación sobre los USD 160.000 tienen los dueños?",
+    "q": "¿Tiene conexión de gas natural habilitada con medidor colocado?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto paga de ARBA, tasa municipal (ABL de Vicente López) y AySA?",
+    "q": "¿Cuánto pagan de ARBA y tasas municipales de Vicente López?",
     "impact": ""
    }
   ],
-  "input_key": "a1b00e9084c9",
+  "input_key": "ee188466d471",
   "model": "gemini-flash-latest",
-  "at": "2026-12-11",
-  "ts": "2026-12-11T08:23:55Z"
+  "at": "2026-12-12",
+  "ts": "2026-12-12T03:56:27Z"
+ },
+ "zp-60935505": {
+  "score": 44,
+  "brief": "Al límite de tu presupuesto (USD 239.000), pero ofrece 4 dormitorios, cochera y patio a 4 cuadras del tren Cetrángolo en Olivos. El formato tríplex implica muchas escaleras y cero potencial vertical, pero está lista para entrar.",
+  "reasons": [
+   "Aunque el precio roza tu tope de USD 240.000, conseguir 4 dormitorios con cochera y patio en Olivos La Salle por este valor es poco frecuente (+5 puntos).",
+   "Distribución en tres niveles que resulta algo compacta en cada planta y anula toda chance de ampliación hacia arriba (-3 puntos).",
+   "Excelente ubicación residencial y buen estado general (reforma mínima de USD 7.000), compensando parte del castigo del precio (+5 puntos)."
+  ],
+  "investment": {
+   "score": 6,
+   "why": "Terreno implícito a USD 872/m² en zona La Salle (media de USD 926/m²). El producto tríplex de 4 dormitorios bajo USD 250.000 en Olivos tiene demanda sostenida de familias jóvenes por cercanía a colegios y tren.",
+   "value_10y_pct": 95,
+   "upside": [
+    "Tipología de 4 dormitorios con cochera muy buscada por familias en zona de colegios",
+    "Ubicación sólida a 4 cuadras del tren Mitre y entorno residencial seguro",
+    "Bajo costo de puesta a punto (USD 7.000 estimados)"
+   ],
+   "risks": [
+    "Sin potencial de ampliación vertical por estar ya desarrollada en 3 plantas",
+    "Planta de 102 m² repartida en 3 niveles achica el público comprador (no apto movilidad reducida)",
+    "Precio de salida al límite de mercado para el metraje cubierto"
+   ]
+  },
+  "questions": [
+   {
+    "q": "¿Es formalmente casa independiente o PH/tríplex con reglamento de copropiedad y expensas?",
+    "impact": "Si paga expensas altas o restringe reformas -5 puntos; si es totalmente independiente +3 puntos."
+   },
+   {
+    "q": "¿Está apta para crédito hipotecario con planos al día de las 3 plantas?",
+    "impact": "Si es apto crédito +4 puntos; si faltan planos de la tercera planta -8 puntos."
+   },
+   {
+    "q": "¿Cuál es el estado de aislación y membrana en techos de madera/chapa/teja?",
+    "impact": "Si requiere rehacer techos o impermeabilización -8 puntos; si está perfecto +2 puntos."
+   },
+   {
+    "q": "¿El patio tiene sol directo o queda encajonado por las alturas vecinas?",
+    "impact": "Si recibe buen sol directo +3 puntos; si es muy sombrío -4 puntos."
+   },
+   {
+    "q": "¿Qué margen real de negociación tiene el precio respecto a los USD 239.000?",
+    "impact": "Si aceptan oferta cercana a USD 215.000-220.000 +8 puntos; si está cerrado en 239.000 se mantiene bajo."
+   }
+  ],
+  "general_questions": [
+   {
+    "q": "¿Hay plano de subdivisión registrado o cómo están divididas las unidades linderas?",
+    "impact": ""
+   },
+   {
+    "q": "¿Por qué motivo vende la familia y cuál es el plazo de entrega/escrituración?",
+    "impact": ""
+   },
+   {
+    "q": "¿Qué servicios e instalaciones (agua, gas, electricidad) fueron renovados recientemente?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cómo es la seguridad de la cuadra durante la noche?",
+    "impact": ""
+   }
+  ],
+  "input_key": "0d713bbcc4f2",
+  "model": "gemini-flash-latest",
+  "at": "2026-12-12",
+  "ts": "2026-12-12T03:57:15Z"
  }
 }
