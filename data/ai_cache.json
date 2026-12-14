@@ -40083,5 +40083,38 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-13T03:10:34Z"
+ },
+ "zp-60945124": {
+  "condition": 4,
+  "reform_usd": 6000,
+  "reform_notes": "Pintura general de puesta a punto, proteger/techar el sector de termotanques y bomba de agua en el patio, y modernización menor de aberturas.",
+  "patio": "medium",
+  "patio_m2_est": 25,
+  "patio_seen": true,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 3,
+  "quiet": 3,
+  "vertical_potential": 0,
+  "apto_credito": true,
+  "highlights": [
+   "Lote propio con patio en PB y terraza transitable",
+   "Reciclada y lista para entrar dentro del presupuesto",
+   "Muchos metros cuadrados cubiertos y doble cochera"
+  ],
+  "red_flags": [
+   "Discrepancia de ubicación entre ficha (Vicente López) y descripción (Boulogne, San Isidro)",
+   "Termotanques y bomba expuestos al intemperie en el patio",
+   "Distribución con demasiados ambientes chicos pensada para renta o multifamiliar"
+  ],
+  "summary": "Es una casa en lote propio reciclada y habitable de inmediato con patio en planta baja y terraza, aunque su distribución está muy fraccionada y queda en Boulogne en vez de Vicente López.",
+  "photos_key": "56a4df32c8c3",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-14",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-14T02:50:17Z"
  }
 }
