@@ -6612,68 +6612,64 @@
   "ts": "2026-11-02T03:06:14Z"
  },
  "zp-60420473": {
-  "score": 50,
-  "brief": "Casa amplia de 180 m² cubiertos a 6 cuadras de Maipú, pero con patio muy chico (12 m²) y precio de USD 220.000 que excede tu tope base. El garaje hoy es consultorio con baño independiente.",
+  "score": 54,
+  "brief": "Casa amplia de 180 m² cubiertos a 5,6 cuadras de Maipú. Supera tu presupuesto base (USD 220.000) y el patio es mínimo (12 m²), pero tiene 3 dormitorios, escritorio y un garage adaptado con baño apto renta o estudio.",
   "reasons": [
-   "Patio de apenas 12 m², muy escaso para tus preferencias y para una casa familiar de 4 ambientes en Olivos (-5 pts)",
-   "Precio de USD 220.000 supera tu límite de confort de USD 210.000, obligando a negociar (-3 pts)",
-   "FOT ya colmado con 180 m² cubiertos en lote de ~130 m²: no permite ampliación vertical (-3 pts)"
+   "Precio por encima de tu tope deseado de USD 210.000, obligando a negociar para entrar en presupuesto (-4 puntos)",
+   "Patio con parrilla muy chico (apenas 12 m²), un punto flojo frente a tu prioridad de espacio verde (-4 puntos)",
+   "Excelente metraje cubierto con garage reconvertido en monoambiente/estudio independiente con baño (+2 puntos)"
   ],
   "investment": {
-   "score": 6,
-   "why": "A USD 1.222/m² cubierto está a buen valor de entrada para Olivos y a 6 cuadras de Maipú. Sin embargo, el lote chico y el patio diminuto limitan el público comprador en reventa.",
-   "value_10y_pct": 128,
+   "score": 7,
+   "why": "Comprás 180 m² cubiertos modernos por USD 220.000 (USD 1.222/m² cubierto), prácticamente pagando el costo de construcción y obteniendo el lote gratis. A 10 años, manteniendo la edificación, el valor proyectado ronda los USD 330.000 (~150% del valor actual).",
+   "value_10y_pct": 150,
    "upside": [
-    "Espacio del garaje utilizable como renta independiente o consultorio",
-    "Excelente relación m² cubiertos por dólar en zona residencial consolidada",
-    "Ubicación estratégica a 5 cuadras y media de Av. Maipú"
+    "Garage con entrada independiente y baño que puede alquilarse o usarse como consultorio profesional",
+    "Valor por m² cubierto muy competitivo para Olivos a 5 cuadras de Av. Maipú",
+    "Construcción moderna (10 años) con bajo costo inicial de reforma"
    ],
    "risks": [
-    "FOT ya excedido/al límite para zona R2, sin posibilidad de construir más",
-    "Patio de 12 m² que ahuyenta familias que buscan verde en zona norte",
-    "Revertir el consultorio a cochera implica costo y pérdida de m² habitables"
+    "Lote chico (FOT ya saturado), sin posibilidad de expansión en el terreno",
+    "El patio de 12 m² limita el perfil de comprador familiar para una reventa rápida",
+    "Al superar los USD 200.000 el mercado de compradores en la zona se vuelve más selectivo"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuáles son las medidas exactas del patio libre al fondo?",
-    "impact": "Si tiene más de 25 m² reales +4; si son 12 m² o menos -4"
+    "q": "¿Están los 180 m² cubiertos y la conversión del garage registrados en planos municipales?",
+    "impact": "si hay metros clandestinos que traben crédito o requieran moratoria -6; si los planos están 100% al día +3"
    },
    {
-    "q": "¿Los 180 m² construidos están 100% aprobados en plano y es apta crédito?",
-    "impact": "Si no tiene planos al día o no es apta crédito -8; si está todo en regla +3"
+    "q": "¿El garage puede volver a utilizarse fácilmente como cochera cubierta retirando la división?",
+    "impact": "si se recupera la cochera sin obra mayor +4; si es irreversible o costoso -2"
    },
    {
-    "q": "¿Qué tan fácil y costoso es volver a usar el ambiente del frente como garaje?",
-    "impact": "Si solo requiere desmontar durlock +2; si la reforma estructural es compleja -3"
+    "q": "¿El patio tiene buena luz solar directa o queda encajonado por las alturas linderas?",
+    "impact": "si recibe buen sol +3; si es un pozo oscuro -4"
    },
    {
-    "q": "¿Hay problemas de humedad de cimientos en las medianeras del patio o living?",
-    "impact": "Si hay humedad activa que requiera impermeabilización profunda -5; si es solo pintura +2"
+    "q": "¿La propiedad es 100% apta crédito bancario?",
+    "impact": "si califica para crédito +2; si no es apta -5"
    }
   ],
   "general_questions": [
    {
-    "q": "Dado que el aviso menciona baja de precio previa, ¿cuál es el margen real de contraoferta por debajo de USD 210.000?",
-    "impact": ""
+    "q": "¿Cuál es el motivo de la venta y qué margen de negociación existe sobre los USD 220.000?",
+    "impact": "Negociación"
    },
    {
-    "q": "¿El inmueble cuenta con escritura directa y sucesión terminada?",
-    "impact": ""
+    "q": "¿El sistema de agua caliente y calefacción funciona correctamente o requiere cambio?",
+    "impact": "Costos inmediatos"
    },
    {
-    "q": "¿Cuánto pagan de ARBA y tasas municipales mensuales?",
-    "impact": ""
-   },
-   {
-    "q": "¿Qué tipo de construcciones lindan al fondo y a los laterales (casas bajas o edificios)?",
-    "impact": ""
+    "q": "¿Hay gastos de expensas, servidumbre o es lote propio totalmente independiente?",
+    "impact": "Gastos fijos"
    }
   ],
-  "input_key": "eff3d2ba0992",
+  "input_key": "ef85d1834bbf",
   "model": "gemini-flash-latest",
   "at": "2026-12-14",
-  "ts": "2026-12-14T02:55:28Z"
+  "ts": "2026-12-14T06:57:57Z"
  },
  "ap-20370235": {
   "score": 48,
@@ -31782,132 +31778,130 @@
   "ts": "2026-12-13T03:13:32Z"
  },
  "zp-60945124": {
-  "score": 30,
-  "brief": "Aviso engañoso: está en Boulogne (San Isidro), fuera de tu zona y lejísimos de Maipú. Son 188 m² cubiertos con 6 dormitorios y patio chico de 25 m² a USD 149.000. Descartable por ubicación obligatoria.",
+  "score": 28,
+  "brief": "Aviso engañoso: figura en Vicente López pero la descripción aclara que es Boulogne (San Isidro), fuera de tu zona y lejos de Maipú. Aunque ofrece 188 m² por USD 149.000 (USD 651/m²), la ubicación no cumple tus requisitos obligatorios.",
   "reasons": [
-   "Ubicación fuera de zona: figura Vicente López pero el texto aclara Boulogne (San Isidro), violando el criterio excluyente de zona y distancia a Maipú.",
-   "Distribución multifamiliar atípica: 6 dormitorios y monoambiente con patio de apenas 25 m², difícil de revender al público familiar estándar.",
-   "Instalaciones expuestas: termotanques y bombas a la intemperie en el patio requieren inversión inmediata para techar y proteger."
+   "Incumple el requisito obligatorio de zona: está en Boulogne (San Isidro) y a más de 40 cuadras de Av. Maipú.",
+   "Tipología atípica y difícil de revender: 6 dormitorios y monoambiente adaptados para renta o familia numerosa.",
+   "Inconsistencia grave en los datos de la publicación entre título, ficha y descripción."
   ],
   "investment": {
    "score": 4,
-   "why": "Aunque USD 149.000 por 188 m² cubiertos parece barato (USD 650/m² total), los valores de suelo y reventa en Boulogne son muy inferiores a Vicente López. La tipología atomizada en 6 cuartos reduce el universo de compradores a inversores de renta.",
+   "why": "El precio de USD 651/m² parece una ganga, pero en Boulogne la tierra vale mucho menos y la demanda para casas de 6 dormitorios es muy reducida. Su reventa futura es lenta y compleja salvo como alquiler multifamiliar.",
    "value_10y_pct": 110,
    "upside": [
-    "Precio por m² cubierto bajo para lote propio",
-    "Unidad tipo monoambiente al fondo con potencial de renta independiente",
-    "Figura como apta crédito con planos según publicación"
+    "Precio total bajo (USD 149.000) por casi 190 m² cubiertos.",
+    "Posibilidad de alquilar el monoambiente independiente para generar renta inmediata."
    ],
    "risks": [
-    "Localización en Boulogne con menor liquidez y demanda que el corredor Maipú",
-    "Planta difícil de adaptar a vivienda tradicional sin tirar paredes y rehacer baños",
-    "Patio chico (25 m²) en relación a los 188 m² cubiertos construidos"
+    "Zona de menor liquidez y apreciación inmobiliaria respecto al corredor Maipú.",
+    "Planta difícil de colocar en el mercado tradicional (6 cuartos chicos en vez de jardín amplio)."
    ]
   },
   "questions": [
    {
-    "q": "¿Cuál es la dirección exacta y localidad real de la propiedad?",
-    "impact": "Si confirma Boulogne se descarta definitivamente (-10); si estuviese en Vicente López (+35)"
+    "q": "¿Dónde queda exactamente la casa: en Boulogne o en Vicente López?",
+    "impact": "Si milagrosamente estuviera en Vicente López cerca de Maipú +40; si se confirma Boulogne queda descartada definitiva."
    },
    {
-    "q": "¿Los 188 m² cubiertos y el monoambiente figuran aprobados en el plano municipal?",
-    "impact": "Si hay metros sin declarar que frenen el crédito -10; si el plano coincide 100% +4"
+    "q": "¿Todos los m² construidos (planta alta y monoambiente) figuran aprobados en plano?",
+    "impact": "Si no están en plano -10 y pierde apto crédito bancario; si están 100% regulares +3."
    },
    {
-    "q": "¿Qué antigüedad real tiene la estructura y qué instalaciones (agua, luz, gas) se renovaron en el reciclado?",
-    "impact": "Si las cañerías son viejas -8; si están hechas a nuevo con termofusión +3"
-   },
-   {
-    "q": "¿Cuáles son las medidas exactas del patio libre en planta baja?",
-    "impact": "Si tiene menos de 20 m² reales -5; si supera los 35 m² utilizables +3"
+    "q": "¿Qué dimensiones reales tiene el patio libre en planta baja descontando cocheras?",
+    "impact": "Si tiene menos de 25 m² reales -5; si es más amplio y verde +3."
    }
   ],
   "general_questions": [
-   {
-    "q": "¿Por qué motivo se configuró la casa con 6 dormitorios y se vende ahora?",
-    "impact": ""
-   },
    {
     "q": "¿La propiedad tiene planos de subdivisión o es lote propio unifamiliar?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el estado de los títulos y plazos de posesión/escritura?",
+    "q": "¿Cuenta con final de obra e impuestos al día para escrituración inmediata?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan ofertas agresivas al contado dado el tipo de producto?",
+    "q": "¿Aceptan una oferta agresiva teniendo en cuenta la configuración particular del inmueble?",
     "impact": ""
    }
   ],
-  "input_key": "6b13116541ca",
+  "input_key": "c6995092a6b3",
   "model": "gemini-flash-latest",
   "at": "2026-12-14",
-  "ts": "2026-12-14T02:53:47Z"
+  "ts": "2026-12-14T06:56:15Z"
  },
  "ml-MLA2383650113": {
   "score": 64,
-  "brief": "Dúplex de 128 m² cubiertos con jardín de ~25 m² y cochera doble a 1 cuadra del tren Cetrángolo. Justo en tu tope de USD 210.000 (USD 1.207/m²). Apto crédito y muy vendible, aunque distribuido en 4 plantas con muchas escaleras y cocina de época.",
+  "brief": "Dúplex de 174 m² a USD 210.000 ($1.207/m²) en Florida. Gran espacio con jardín, 2 cocheras y playroom. A 1 cuadra del tren Mitre y apto crédito. En contra: 4 plantas con muchas escaleras y posible ruido por cercanía a las vías.",
   "reasons": [
-   "Excelente relación tipología-precio en Florida: 4 ambientes con cochera para 2 autos y jardín propio a valor competitivo de m².",
-   "Ubicación inmejorable para transporte diario a metros de la estación Cetrángolo, con alta demanda de reventa para familias jóvenes.",
-   "La distribución vertical en 4 niveles (subsuelo a 2° piso) resta practicidad en el día a día y requerirá modernizar baños y cocina."
+   "Excelente relación precio/m² para Florida ($1.207/m²) con 2 cocheras y jardín propio, dentro del presupuesto.",
+   "Ubicación inmejorable para transporte a 70 m de la estación Cetrángolo, aunque resta verificar el impacto sonoro.",
+   "Distribución en 4 niveles con muchas escaleras (tiene salvaescaleras) que cansa en el día a día y acota la reventa."
   ],
   "investment": {
    "score": 7,
-   "why": "Por USD 210.000 se accede a un dúplex con jardín y doble cochera en Florida Mitre a USD 1.207/m² total, un valor muy atractivo. Con USD 12.000 de actualización estética compite de igual a igual en un segmento sub-USD 250.000 con altísima liquidez.",
+   "why": "Comprar a USD 1.207/m² en Florida con cochera doble y jardín está por debajo del promedio zonal. El ticket de USD 210.000 y ser apto crédito aseguran una reventa rápida y fluida.",
    "value_10y_pct": 120,
    "upside": [
-    "Ticket de compra por debajo del promedio para dúplex de 4 ambientes con cochera doble en Florida.",
-    "Apto crédito bancario y tipología clásica que facilitan una salida rápida al revender.",
-    "Potencial de valorización modernizando cocina, baños y aprovechando el playroom."
+    "Ticket inferior a USD 250.000 con apto crédito, el segmento con mayor rotación",
+    "Doble cochera en subsuelo y jardín propio en zona residencial consolidada",
+    "Conectividad inmediata con CABA por cercanía a estación Cetrángolo"
    ],
    "risks": [
-    "Distribución en cuatro niveles con muchas escaleras que descarta a compradores mayores o con chicos muy chicos.",
-    "Proximidad a la vía del tren (a menos de 1 cuadra), lo que puede generar vibración o ruidos según la franja horaria.",
-    "Medianeras del jardín con signos visibles de humedad que exigirán impermeabilización inmediata."
+    "Distribución en 4 plantas que excluye a compradores de edad avanzada o familias con chicos chicos",
+    "Cercanía extrema a las vías del tren (menos de 1 cuadra) que puede depreciar el valor por ruidos",
+    "Nula posibilidad de ampliación hacia arriba (FOT y tipología al límite)"
    ]
   },
   "questions": [
    {
-    "q": "¿Es PH o lote propio independiente, y cómo están reglamentados los espacios comunes si comparte lote?",
-    "impact": "Si es lote propio o PH sin expensas ni conflicto +3; si tiene expensas o áreas comunes trabadas -4."
-   },
-   {
-    "q": "¿Están todos los metros construidos (playroom y subsuelo) declarados en plano y es 100% apto crédito?",
-    "impact": "Si planos y títulos están en regla y entra por banco neutro; si hay metros sin declarar que traban crédito -8."
-   },
-   {
     "q": "¿Se siente ruido o vibración en la casa con el paso del tren Mitre a 70 metros?",
-    "impact": "Si la aislación acústica es buena y no vibra +2; si retumba en las habitaciones -6."
+    "impact": "Si no se percibe +3; si vibra o hay ruido molesto constante -8"
    },
    {
-    "q": "¿Cuál es el origen de la humedad visible en las paredes del jardín y qué estado tienen los techos?",
-    "impact": "Si es solo pintura descascarada exterior neutro; si hay filtración de cimientos o cubierta -5."
+    "q": "¿Están declarados en planos el playroom del 2° piso y el garage en subsuelo?",
+    "impact": "Si todo está 100% en regla mantiene; si hay m² sin declarar que compliquen el crédito -10"
+   },
+   {
+    "q": "¿Es PH o lote propio, y se pagan expensas comunes con los dúplex linderos?",
+    "impact": "Si no paga expensas y es independiente +2; si hay expensas altas o consorcio conflictivo -5"
+   },
+   {
+    "q": "¿El subsuelo/garage tiene bomba de achique y ha sufrido alguna vez inundación por lluvias?",
+    "impact": "Si nunca entró agua y está seco +2; si hay antecedentes o humedad de cimientos en subsuelo -8"
+   },
+   {
+    "q": "¿Cuál es el origen de la humedad visible en los muros del jardín?",
+    "impact": "Si es solo pintura vieja exterior +1; si es filtración estructural de linderos -4"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Cuál es el motivo de venta y qué margen de negociación existe sobre los USD 210.000?",
+    "q": "¿Cuál es la situación de la documentación y plazos de entrega y escritura?",
     "impact": ""
    },
    {
-    "q": "¿La operación está condicionada a reubicación de los propietarios o la entrega es inmediata?",
+    "q": "¿Por qué venden y qué margen de negociación existe sobre los USD 210.000 considerando reformas?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto se paga de ABL, ARBA y mantenimiento mensual de la propiedad?",
+    "q": "¿Cómo están las cañerías de agua, gas y la instalación eléctrica tras 31 años?",
     "impact": ""
    },
    {
-    "q": "¿El salvaescaleras que se ve en las fotos queda o se retira previo a la entrega?",
+    "q": "¿El salvaescaleras queda instalado o se comprometen a retirarlo y reparar los anclajes?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cómo es la seguridad de la cuadra de noche y la relación con los vecinos linderos?",
     "impact": ""
    }
   ],
-  "input_key": "78229e08eedd",
+  "input_key": "b4fedae9098c",
   "model": "gemini-flash-latest",
   "at": "2026-12-14",
-  "ts": "2026-12-14T02:54:46Z"
+  "ts": "2026-12-14T06:57:23Z"
  },
  "zp-60922665": {
   "score": 55,
@@ -32234,5 +32228,68 @@
   "model": "gemini-3.6-flash",
   "at": "2026-12-14",
   "ts": "2026-12-14T03:06:51Z"
+ },
+ "ml-MLA2382347689": {
+  "score": 36,
+  "brief": "Carece de cochera y ascensor (2do por escalera). Aunque sale USD 187.000 (USD 2.253/m²), da a la ruidosa Av. Santa Fe, el balcón es interno y requiere USD 15.000 en reformas. No cumple tus filtros obligatorios.",
+  "reasons": [
+   "Falta de cochera fija en zona demandada (-8 pts)",
+   "Segundo piso por escalera y gran ruido sobre Av. Santa Fe (-7 pts)",
+   "Falta de balcón al frente y vista abierta (-4 pts)"
+  ],
+  "investment": {
+   "score": 4,
+   "why": "El valor de USD 2.253/m² parece un 8% inferior a la zona, pero la falta de ascensor y de cochera frena fuerte la reventa. Estar sobre la avenida en un piso 2 resta un segmento enorme de compradores.",
+   "value_10y_pct": 90,
+   "upside": [
+    "Cerca del subte D y zona comercial",
+    "Expensas bajas por no tener ascensor ni encargados fijos"
+   ],
+   "risks": [
+    "Dificultad de reventa por piso 2 sin ascensor",
+    "Polución sonora constante por colectivos sobre Av. Santa Fe",
+    "Sin cochera en una zona donde estacionar es muy complejo"
+   ]
+  },
+  "questions": [
+   {
+    "q": "¿El balcón tiene metros reales aprovechables y buena luz, o es solo un pulmón de manzana/aire y luz cerrado?",
+    "impact": "Si es amplio e ilumina bien, suma hasta 4 puntos."
+   },
+   {
+    "q": "¿Es apto crédito bancario según reglamento y planos?",
+    "impact": "Si es apto crédito, suma 5 puntos por mayor liquidez de reventa."
+   },
+   {
+    "q": "¿Qué nivel de insonorización tienen los cerramientos hacia Av. Santa Fe?",
+    "impact": "Si tiene DVH de alta calidad que aísle el ruido, suma 4 puntos."
+   },
+   {
+    "q": "¿Hay cocheras en alquiler o venta fijas en el edificio contiguo?",
+    "impact": "Si hay opción de alquiler accesible al lado, mitiga en parte la falta de cochera propia (+3 puntos)."
+   }
+  ],
+  "general_questions": [
+   {
+    "q": "¿Cuál es la situación reglamentaria para el uso del patio interno y la colocación de parrilla?",
+    "impact": ""
+   },
+   {
+    "q": "¿Hay obras o expensas extraordinarias aprobadas para el mantenimiento de fachada o escalera?",
+    "impact": ""
+   },
+   {
+    "q": "¿Está al día la liquidación de expensas y el pago de ABL?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cómo es la presión de agua y la antigüedad de los caños de gas y plomería en el edificio?",
+    "impact": ""
+   }
+  ],
+  "input_key": "2429fa9b0a11",
+  "model": "gemini-3.6-flash",
+  "at": "2026-12-14",
+  "ts": "2026-12-14T06:58:47Z"
  }
 }
