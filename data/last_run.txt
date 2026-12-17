@@ -1,13 +1,11 @@
 zonaprop olivos-florida-la-lucila (None, None) page 1/18: 30 listings
-zonaprop vicente-lopez-vicente-lopez (None, None) page 1/1: 27 listings
+zonaprop vicente-lopez-vicente-lopez (None, None) page 1/1: 28 listings
 zonaprop palermo-belgrano-nunez-colegiales-recole (None, None) page 1/39: 30 listings
 zonaprop palermo-recoleta (None, None) page 1/59: 29 listings
 argenprop VL  page 1/1: 0 listings
 argenprop CABA  page 1/1: 0 listings
 argenprop deptos  page 1/1: 0 listings
-AI failed for ml-MLA2318437267: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-AI read ml-MLA2397635901: ok in 75s (gemini-3.6-flash)
-AI read zp-60974228: ok in 98s (gemini-3.6-flash)
-AI read ml-MLA2385884311: ok in 103s (gemini-3.6-flash)
-AI time cap reached (10 min): the rest waits for the next run
-13034 listings, 251 on the shortlist (60 apartments), 49 waiting for AI
+AI failed for zp-60980783: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+Gemini didn't answer 4 times in a row: no more AI reads this run
+ALERT zp-60980783: P95 · 54/100 · USD 238,000 · Olivos
+13051 listings, 252 on the shortlist (60 apartments), 50 waiting for AI
