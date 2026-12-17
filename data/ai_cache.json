@@ -41058,5 +41058,113 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-17T17:43:20Z"
+ },
+ "ml-MLA4340793676": {
+  "condition": 3,
+  "reform_usd": 18000,
+  "reform_notes": "Revisar o rehacer cocina y baños (no muestran fotos), actualizar aberturas a DVH y modernizar instalación eléctrica e iluminación.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 3,
+  "quiet": 3,
+  "vertical_potential": null,
+  "apto_credito": true,
+  "highlights": [
+   "Excelente ubicación a metros de Av. Santa Fe y subte D",
+   "Planta amplia con techos altos y buen metraje",
+   "Balcón corrido al frente con verde"
+  ],
+  "red_flags": [
+   "No tiene cochera (requisito excluyente del comprador)",
+   "Expensas disparatadas ($672.000 sin amenities)",
+   "Ocultan fotos de cocina y baños pese a decir que están reciclados"
+  ],
+  "summary": "Aunque la ubicación y el metraje son tentadores, queda automáticamente descartado porque no tiene cochera, las expensas son altísimas y no muestran el estado real de baños y cocina.",
+  "modern": 2,
+  "balcony": "medium",
+  "balcony_m2_est": 6,
+  "view": 3,
+  "view_notes": "Vista a las copas de los árboles sobre calle Vidt en un tercer piso, con edificios enfrente.",
+  "floor_est": 3,
+  "front": "frente",
+  "garage": false,
+  "amenities": [
+   "encargado",
+   "cámaras de seguridad"
+  ],
+  "expensas_ars": 672000,
+  "photos_key": "44d5d1d76bd7",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-17",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-17T21:37:19Z"
+ },
+ "zp-60695170": {
+  "condition": 4,
+  "reform_usd": 4000,
+  "reform_notes": "Pintura general, service de estufas/calefón y eventual pulido de parquet en dormitorios; la propiedad está lista para entrar.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": true,
+  "pasillo_ph": false,
+  "natural_light": 4,
+  "quiet": 3,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Terraza propia enorme con quincho y parrilla",
+   "Muy buen estado general sin necesidad de obra gruesa",
+   "Ambientes amplios y luminosos"
+  ],
+  "red_flags": [
+   "No tiene patio ni jardín en planta baja (es primer piso por escalera)",
+   "Unidad superpuesta sujeta a consorcio/subdivisión",
+   "Acceso exclusivamente por escalera"
+  ],
+  "summary": "Es un PH en primer piso con un quincho y terraza espectaculares, pero queda descartado para ustedes porque no tiene patio propio a nivel del suelo.",
+  "photos_key": "6dd3948da8e5",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-17",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-17T21:38:02Z"
+ },
+ "ml-MLA4328746498": {
+  "condition": 1,
+  "reform_usd": null,
+  "reform_notes": "No aplica: es un aviso publicitario para comprar sucesiones, no una propiedad real en venta.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": false,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 1,
+  "quiet": 3,
+  "vertical_potential": 0,
+  "apto_credito": false,
+  "highlights": [],
+  "red_flags": [
+   "No es una propiedad en venta",
+   "Aviso clasificado spam de compra de herencias",
+   "Datos de superficie totalmente ficticios"
+  ],
+  "summary": "Ojo que esto no es una casa a la venta, es un aviso publicitario de alguien que busca comprar sucesiones y partes indivisas.",
+  "photos_key": "709f0326a8e4",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-17",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-17T21:39:14Z"
  }
 }
