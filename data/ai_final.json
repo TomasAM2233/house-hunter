@@ -12485,211 +12485,223 @@
  },
  "ml-MLA3403819680": {
   "score": 62,
-  "brief": "Excelente precio de entrada (USD 125.000 por 165 m² en Palermo Hollywood) y amenities top, pero es un pozo con entrega a marzo de 2027 y la cochera no está incluida. Queda lejos del subte y no sirve para mudarse pronto.",
+  "brief": "Impresionante precio por pozo en Palermo Hollywood (USD 908/m²), pero es obra para 2027, la cochera no está incluida y el subte queda lejos.",
   "reasons": [
-   "Es una obra en pozo con entrega recién en marzo de 2027, lo que incumple la necesidad de mudarse pronto.",
-   "El aviso indica que la cochera se vende por separado y no está asegurada en el precio base.",
-   "Está a casi 11 cuadras del subte B, excediendo la distancia ideal para caminar."
+   "Es un proyecto en pozo con entrega recién en marzo de 2027, lo cual no le sirve a Tomás que busca mudarse pronto.",
+   "El aviso muestra un precio base atractivo pero la cochera es opcional (se paga aparte), sumando costo oculto.",
+   "El subte más cercano (Dorrego) queda a casi 11 cuadras, superando su preferencia de estar cerca del transporte."
   ],
   "investment": {
    "score": 8,
-   "why": "Comprar a USD 758/m² en una zona donde cotizan a más de USD 3.000 representa un margen de revalorización enorme al finalizar la obra. El riesgo principal es el plazo de entrega y la evolución de los costos de construcción.",
-   "value_10y_pct": 140,
+   "why": "Comprar a USD 908/m² en una zona donde el promedio ronda los USD 3.052/m² deja un margen de apreciación enorme al terminarse la obra en 2027.",
+   "value_10y_pct": 135,
    "upside": [
-    "Bajo costo por metro cuadrado en pozo frente a usados de la zona",
-    "Alta demanda de alquiler temporario y permanente en Palermo Hollywood",
-    "Amenities completos que sostienen el valor de reventa"
+    "Fuerte ganancia de capital por comprar en pozo muy por debajo del valor de la zona",
+    "Alta demanda para alquiler temporario o tradicional en Palermo Hollywood",
+    "Amenities premium que revalorizan el edificio"
    ],
    "risks": [
-    "Demoras en la fecha de entrega prevista para 2027",
-    "Incertidumbre en el costo final si el contrato ajusta por CAC",
-    "Falta de cochera incluida en el valor publicado"
+    "Demoras en la construcción y entrega de la obra",
+    "Incertidumbre macroeconómica a mediano plazo en proyectos en pozo",
+    "Gastos adicionales por la compra de la cochera por separado"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuál es el precio exacto de la cochera optativa en el subsuelo?",
-    "impact": "-6 puntos"
+    "q": "¿Cuál es el precio exacto de la cochera opcional y si es fija y cubierta?",
+    "impact": "-6 puntos si encarece demasiado el presupuesto total"
    },
    {
-    "q": "¿Qué índice de ajuste (CAC u otro) se aplica a las cuotas hasta marzo de 2027?",
-    "impact": "-5 puntos"
+    "q": "¿Qué metrajes exactos descubiertos/balcón/terraza tiene la unidad de 165 m² totales?",
+    "impact": "-4 puntos si el espacio útil no condice con lo esperado"
    },
    {
-    "q": "¿Cuál es la superficie descubierta exacta o balcón/terraza de esta unidad de 165 m²?",
-    "impact": "-4 puntos"
+    "q": "¿Cuál es la orientación exacta de la unidad y qué vista real tendrá a la calle Arévalo?",
+    "impact": "-3 puntos si da a pulmón oscuro o contrafrente ruidoso"
    },
    {
-    "q": "¿En qué piso se ubica la unidad y hacia qué orientación da el frente?",
-    "impact": "-3 puntos"
-   },
-   {
-    "q": "¿Existen penalidades claras por retrasos en la fecha de entrega de la constructora?",
-    "impact": "-3 puntos"
+    "q": "¿Qué penalidades o cláusulas de cobertura existen ante posibles demoras en la entrega de marzo de 2027?",
+    "impact": "-5 puntos si la constructora no ofrece garantías claras"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Se puede pagar un porcentaje adelantado y congelar cuotas?",
+    "q": "¿Cuáles son las formas de pago y financiación durante la obra hasta 2027?",
     "impact": ""
    },
    {
-    "q": "¿Qué antecedentes tiene la desarrolladora en obras anteriores en la zona?",
+    "q": "¿El precio publicado incluye algún tipo de bonificación por pago contado?",
     "impact": ""
    },
    {
-    "q": "¿El precio publicado incluye gastos de boleto y al escribano asignado?",
+    "q": "¿De cuánto se estiman las expensas iniciales teniendo tantos amenities (pileta, SUM, seguridad 24hs)?",
     "impact": ""
    },
    {
-    "q": "¿Las bauleras se venden junto con las cocheras o son independientes?",
+    "q": "¿Qué empresa constructora y desarrolladora está a cargo del proyecto?",
     "impact": ""
    },
    {
-    "q": "¿Cómo será la administración y qué costo estiman de expensas con tantos amenities?",
+    "q": "¿Se aceptan permutas o sólo efectivo?",
     "impact": ""
    }
   ],
-  "input_key": "5a2dd3067667",
+  "input_key": "7473f3bff23d",
   "model": "gemini-flash-lite-latest",
-  "at": "2026-11-04",
-  "ts": "2026-11-04T03:43:33Z"
+  "at": "2026-12-17",
+  "ts": "2026-12-17T22:06:38Z"
  },
  "ml-MLA3359606702": {
-  "score": 53,
-  "brief": "Es un proyecto en pozo (no podés mudarte pronto) y los USD 175.079 corresponden a unidades chicas sin cochera. Un 3 amb de +80 m² con cochera superará los USD 240.000. El subte D queda a 8,1 cuadras.",
+  "score": 68,
+  "brief": "Oportunidad de inversión tremenda por USD/m², pero es un proyecto en obra: no te mudás ya. El precio es de pozo y probablemente no incluya cochera (+USD 25k). A 8 cuadras del subte, al límite de lo que buscás, pero con amenities premium.",
   "reasons": [
-   "Es un edificio en pozo/construcción, lo que impide la mudanza inmediata.",
-   "El precio publicado de USD 175.079 no es de un 3 amb de 80 m² con cochera; esa tipología costará mucho más.",
-   "La cochera no está incluida y la distancia al subte D (8,1 cuadras) excede el filtro de 7 cuadras."
+   "Es un proyecto en construcción, lo que choca con tu necesidad de mudarte pronto.",
+   "El precio por m² es sospechosamente bajo para la unidad de 122m²; suele ser el 'desde' de unidades chicas.",
+   "La cochera es opcional y sumaría unos USD 25.000-30.000 al valor final."
   ],
   "investment": {
-   "score": 7,
-   "why": "El valor de USD 1.435/m² en pozo es competitivo frente a los USD 3.051/m² promedio de Palermo Hollywood. Sin embargo, el costo final de un 3 amb de 80 m² con cochera será más elevado y las expensas serán altas por la cantidad de amenities (wellness, piscina, seguridad 24/7).",
-   "value_10y_pct": 125,
+   "score": 9,
+   "why": "Comprás a valor de pozo (USD 1.435/m²) en una zona donde el m² terminado supera los USD 3.000. El potencial de renta temporaria o reventa al estrenar es altísimo por la calidad de amenities y el frente del edificio.",
+   "value_10y_pct": 140,
    "upside": [
-    "Consolidación de la zona premium en Palermo Hollywood",
-    "Amenities de categoría (wellness area, pool, gym)",
-    "Revalorización al finalizar la obra"
+    "Margen de ganancia post-obra",
+    "Zona premium consolidada",
+    "Amenities de lujo"
    ],
    "risks": [
-    "Demoras en los plazos de entrega de la obra",
-    "Expensas elevadas por mantenimiento de amenities y seguridad 24/7",
-    "Sobreprecio si los costos de terminaciones se trasladan al comprador"
+    "Demoras en la entrega",
+    "Costo de cochera no incluido",
+    "Ruidos por zona gastronómica"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuál es el precio exacto, superficie real y disponibilidad de un 3 ambientes de más de 80 m²?",
-    "impact": "Si el 3 amb excede USD 240.000 o no llega a 80 m², se descuentan hasta 15 puntos"
+    "q": "¿El precio de USD 175.079 corresponde efectivamente a la unidad de 122 m² o es un 'desde'?",
+    "impact": "-20"
    },
    {
-    "q": "¿Cuál es la fecha estimada de entrega y posesión de la unidad?",
-    "impact": "Al buscar mudanza pronto, si la entrega es a más de 12 meses, se restan 10 puntos"
+    "q": "¿Cuál es la fecha real de entrega y posesión?",
+    "impact": "-15"
    },
    {
-    "q": "¿Cuánto cuesta sumar una cochera fija y cubierta en los subsuelos?",
-    "impact": "Si la cochera lleva el valor total por encima de USD 240.000, resta 12 puntos"
+    "q": "¿Cuánto cuesta una cochera fija cubierta en el edificio?",
+    "impact": "-5"
    },
    {
-    "q": "¿Las unidades de 3 amb en pisos medios/altos tienen vista despejada hacia la esquina/pasaje?",
-    "impact": "Si la vista está tapada por linderos, resta 5 puntos"
+    "q": "¿Qué piso y orientación exacta tiene la unidad de 3/4 ambientes disponible?",
+    "impact": "5"
+   },
+   {
+    "q": "¿Es una venta por boleto o ya es apto crédito?",
+    "impact": "-5"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Es un fideicomiso al costo o a precio fijo en dólares?",
+    "q": "¿Cómo es el plan de pagos (anticipo y cuotas)?",
     "impact": ""
    },
    {
-    "q": "¿Qué porcentaje de avance de obra tiene actualmente el proyecto?",
+    "q": "¿Tienen unidades terminadas para ver la calidad de construcción?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el esquema de pagos y financiación durante la construcción?",
+    "q": "¿El reglamento permite alquiler temporario (Airbnb)?",
     "impact": ""
    },
    {
-    "q": "¿El edificio contará con reglamento apto profesional o alquiler temporal (Airbnb)?",
+    "q": "¿Qué constructora o estudio desarrolla el proyecto?",
     "impact": ""
    },
    {
-    "q": "¿Cómo está resuelta la liquidación de gastos comunes e impuestos durante la obra?",
+    "q": "¿Tienen ya asignadas las cocheras?",
     "impact": ""
    }
   ],
   "input_key": "21731d69cdb4",
-  "model": "gemini-3.6-flash",
+  "model": "gemini-3-flash-preview",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:44:06Z"
+  "ts": "2026-12-17T22:06:15Z"
  },
  "ml-MLA3206072572": {
-  "score": 73,
-  "brief": "Excelente ubicación en Recoleta y valor competitivo (USD 185.472), pero es aviso de proyecto. Hay que validar precio/m² real de 3 amb de +80 m² más cochera (USD 25k extra). Amenities caros encarecerán expensas.",
+  "score": 74,
+  "brief": "Depto a estrenar de 128 m² cubiertos en Recoleta, muy por debajo del precio de la zona (USD 1.449/m²). Vista verde al frente, amenities completos, luz y subte cerca. Cuidado: la cochera no está incluida y hay que chequear si quedan disponibles.",
   "reasons": [
-   "El aviso es un emprendimiento global: el precio publicado no coincide necesariamente con un 3 amb de +80 m²",
-   "La cochera no viene incluida y en la zona cotiza entre USD 25.000 y 30.000 adicionales",
-   "Amenities muy completos (pileta, gym, SUM) impactarán fuertemente en el costo mensual de expensas"
+   "Bajo el puntaje porque el aviso es de un edificio en pozo/construcción y la cochera no está incluida en el precio base.",
+   "El algoritmo sumó cochera cuando el aviso indica que se cobran aparte y son limitadas.",
+   "Se ajusta levemente por ser un 4 ambientes cuando Tomás busca 3, aunque el precio por m² es excelente."
   ],
   "investment": {
-   "score": 8,
-   "why": "Ubicación prémium en Recoleta con alta demanda defensiva. El valor por m² a estrenar ronda los USD 2.200-2.400/m² en la zona, ofreciendo buena reserva de valor y excelente liquidez para alquiler tradicional o temporal.",
+   "score": 9,
+   "why": "El precio de USD 1.449 por m² cubierto está un 45% abajo del promedio de Recoleta (~USD 2.632/m²), lo que representa un margen de valorización enorme al escriturar o revender. Excelente oportunidad de resguardo y renta.",
    "value_10y_pct": 115,
    "upside": [
-    "Ubicación estratégica a metros de zonas universitarias y comerciales",
-    "Demanda constante para alquiler con muy buena renta relativa",
-    "Edificio a estrenar que no requerirá mantenimiento mayor por años"
+    "Comprar muy por debajo del valor de mercado de la zona",
+    "Alta demanda histórica de alquileres y reventa en Recoleta",
+    "Amenities completos que sostienen el valor del edificio"
    ],
    "risks": [
-    "Riesgo de plazo en finalización de obra o escrituración",
-    "Expensas elevadas que limitan la rentabilidad neta",
-    "El precio publicitado es engañoso al ser un promedio del pozo"
+    "Demoras en la entrega de la posesión por ser obra a estrenar",
+    "Impacto inicial de expensas altas por la cantidad de amenities",
+    "Riesgo de no conseguir cochera si ya se agotaron las 31 unidades"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuál es el precio final, piso y metros reales de la tipología 3 ambientes disponible?",
-    "impact": "Si el 3 amb supera los USD 240.000 totales, queda fuera de presupuesto (-20 puntos)"
+    "q": "¿El precio publicado incluye cochera o se compra aparte, y cuánto cuesta?",
+    "impact": "-8 puntos si hay que sumar mucho dinero por la cochera que es obligatoria"
    },
    {
-    "q": "¿La cochera fija está incluida en el precio o cuál es su valor adicional?",
-    "impact": "Si suma más de USD 25.000 eleva el costo total considerablemente (-7 puntos)"
+    "q": "¿Qué piso exacto es la unidad disponible y qué orientación tiene?",
+    "impact": "+/- 3 puntos según la altura real y la entrada de sol"
    },
    {
-    "q": "¿Cuál es la fecha concreta de posesión y si es un fideicomiso al costo o precio fijo?",
-    "impact": "Demoras mayores a 12 meses o cuotas ajustables aumentan el riesgo (-6 puntos)"
+    "q": "¿Cuáles son los montos estimados de expensas teniendo en cuenta los amenities (pileta, SUM, gimnasio)?",
+    "impact": "-4 puntos si las expensas proyectadas son excesivamente altas"
    },
    {
-    "q": "¿Qué disposición y orientación tiene el 3 ambientes (frente/contrafrente, balcón)?",
-    "impact": "Si es contrafrente oscuro o con mala vista baja el atractivo (-8 puntos)"
+    "q": "¿Cuál es el estado actual de obra y la fecha exacta de posesión?",
+    "impact": "-3 puntos si hay demoras importantes"
    },
    {
-    "q": "¿Es apto crédito al momento de la entrega o requiere pago al contado?",
-    "impact": "Si no es apto crédito reduce compradores al revender (-4 puntos)"
+    "q": "¿Los metros cuadrados totales incluyen el balcón y cuál es la superficie descubierta?",
+    "impact": "-2 puntos si el espacio real descubierto es menor al esperado"
+   },
+   {
+    "q": "¿El edificio es apto crédito hipotecario una vez escriturado?",
+    "impact": "-3 puntos si no califica para crédito"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Quién es la empresa desarrolladora y qué obras entregadas se pueden visitar?",
+    "q": "¿Por qué motivo se comercializan estas unidades y quién es la desarrolladora?",
     "impact": ""
    },
    {
-    "q": "¿Cómo se abonará el saldo de obra y en qué moneda?",
+    "q": "¿Hay financiación propia o planes de pago durante la obra?",
     "impact": ""
    },
    {
-    "q": "¿Tienen estimado el monto aproximado de expensas iniciales?",
+    "q": "¿Qué porcentaje del edificio ya se encuentra reservado o vendido?",
     "impact": ""
    },
    {
-    "q": "¿El reglamento permitirá alquileres temporales tipo Airbnb?",
+    "q": "¿El reglamento de copropiedad permite alquiler temporal (tipo Airbnb)?",
+    "impact": ""
+   },
+   {
+    "q": "¿Existen costos extraordinarios previstos (fondo de reserva inicial o cuotas extra de instalación)?",
+    "impact": ""
+   },
+   {
+    "q": "¿Se aceptan propiedades en parte de pago o negociación sobre el precio de lista?",
     "impact": ""
    }
   ],
   "input_key": "24e243313c75",
-  "model": "gemini-3.6-flash",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:45:10Z"
+  "ts": "2026-12-17T22:06:27Z"
  },
  "ml-MLA1742675139": {
   "score": 42,
@@ -14418,76 +14430,84 @@
   "ts": "2026-11-07T03:27:56Z"
  },
  "zp-60494823": {
-  "score": 68,
-  "brief": "PH en Almagro a precio de regalo (USD 776/m²). A 4 cuadras del subte B y 1 de la plaza. Tiene patio y terraza con quincho, pero está detonado: humedad de cimientos seria y requiere inversión de USD 25.000, superando tu límite de 20k.",
+  "score": 67,
+  "brief": "PH en Almagro a USD 111.000 (776 USD/m²), 143 m² tot. (80 cub.), 3 amb., a 4 cuadras del subte B y 1 de Plaza Almagro. Estilo español con patio, terraza y quincho. Requiere fuerte inversión por humedad e instalaciones.",
   "reasons": [
-   "Precio de entrada bajísimo para Almagro, lo que permite un margen alto para reciclar.",
-   "Ubicación ideal: a pasos de Plaza Almagro y conectividad total con el subte B.",
-   "El estado es crítico: la humedad de cimientos y cañerías originales exigen una obra mayor."
+   "Sube 4 puntos por excelente análisis de inversión: precio por debajo del mercado de la zona y gran potencial de revalorización tras reciclaje.",
+   "Baja 2 puntos porque el presupuesto de reforma necesario supera levemente los 20.000 USD estipulados por Tomás debido a la humedad severa.",
+   "Sube 2 puntos por la ubicación inmejorable (a pasos de plaza y subte) y contar con patio a nivel más terraza y quincho."
   ],
   "investment": {
-   "score": 8,
-   "why": "Comprás m² en Almagro a valor de pozo en zona periférica. El terreno implícito está por debajo del mercado y la tipología (PH con terraza y quincho) es la más buscada para reventa.",
-   "value_10y_pct": 118,
+   "score": 7,
+   "why": "El precio de compra es muy bajo para la zona (USD 776/m²) dejando un amplio margen para reciclar. La combinación de terreno propio implícito y la alta demanda de PHs con carácter en Almagro asegura una excelente reventa y resguardo de capital a 10 años.",
+   "value_10y_pct": 104,
    "upside": [
-    "Precio de compra muy por debajo del promedio de la zona",
-    "Metros descubiertos (patio + terraza) que no deprecian",
-    "Zona de alta demanda y densidad (R2/R3)"
+    "Precio de entrada muy competitivo por debajo del promedio del metro cuadrado de la zona",
+    "Combinación muy buscada de patio, terraza propia y quincho en Almagro",
+    "Zona consolidada con alta demanda habitacional y excelente conectividad"
    ],
    "risks": [
-    "Costo de reforma imprevisto por vicios ocultos en construcción de 60 años",
-    "Dificultad para vender si los metros de la terraza/quincho no están en plano",
-    "Humedad de cimientos estructural que puede ser recurrente"
+    "Humedad de cimientos severa que puede encarecer la reforma inicial",
+    "Instalaciones originales de 60 años que requieren reemplazo total",
+    "PH de lote compartido que puede restar liquidez frente a una casa al frente"
    ]
   },
   "questions": [
    {
-    "q": "¿La entrada es totalmente independiente o se comparte pasillo con otras unidades?",
-    "impact": "Si es por pasillo largo, el puntaje baja 15 puntos por tu restricción obligatoria."
+    "q": "¿El PH es apto crédito hipotecario y los planos están 100% al día sin metros sin declarar?",
+    "impact": "si no es apto crédito -6; si está todo en regla y aprobado +3"
    },
    {
-    "q": "¿Los metros del quincho y la terraza están declarados en el plano de mensura?",
-    "impact": "Si no están declarados, dificulta el crédito y baja el valor de reventa -10 puntos."
+    "q": "¿Cuál es el estado real de los cimientos y qué presupuesto real arroja el tratamiento para la humedad visible?",
+    "impact": "si la humedad compromete la estructura y sale más de USD 25.000 -8; si es superficial y económica +2"
    },
    {
-    "q": "¿Es apto crédito bancario?",
-    "impact": "Si no es apto, se reduce el universo de compradores futuros -5 puntos."
+    "q": "¿El PH comparte lote o gastos con muchas unidades y cómo se toman las decisiones de mantenimiento?",
+    "impact": "si hay conflictos o muchas unidades -5; si son pocos y independientes +2"
    },
    {
-    "q": "¿Cuál es el estado de los techos debajo del quincho y la terraza? ¿Hay filtraciones?",
-    "impact": "Si hay problemas estructurales de filtración -8 puntos."
+    "q": "¿Las instalaciones de cañerías de agua, gas y electricidad fueron hechas a nuevo alguna vez o son las originales?",
+    "impact": "si hay que hacer todo de cero y supera el presupuesto -4; si ya fueron parcial o totalmente reemplazadas +3"
    },
    {
-    "q": "¿Qué orientación tiene el patio y cuántas horas de sol directo recibe?",
-    "impact": "Si es muy oscuro por edificios linderos -5 puntos."
+    "q": "¿Cuál es la orientación exacta del patio principal y cuántas horas de sol directo recibe?",
+    "impact": "si es muy oscuro -3; si recibe excelente luz natural +2"
+   },
+   {
+    "q": "¿La claraboya principal y los techos tienen filtraciones actuales o requieren impermeabilización urgente?",
+    "impact": "si filtran agua y hay que re hacer techos -4; si están en buen estado +2"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Cuántas unidades hay en total en el lote?",
+    "q": "¿Por qué motivo se están mudando los propietarios actuales?",
     "impact": ""
    },
    {
-    "q": "¿Pagan expensas o es un acuerdo interno entre vecinos?",
+    "q": "¿Se escuchan ruidos molestos de la calle Valentín Gómez o de los vecinos linderos?",
     "impact": ""
    },
    {
-    "q": "¿Hace cuánto que la propiedad está deshabitada?",
+    "q": "¿Qué artefactos, aires acondicionados o elementos de iluminación quedan en la propiedad?",
     "impact": ""
    },
    {
-    "q": "¿Tienen presupuesto o diagnóstico profesional por la humedad de cimientos?",
+    "q": "¿Hay expensas mensuales o se manejan con gastos comunes según necesidad?",
     "impact": ""
    },
    {
-    "q": "¿Están los papeles listos para escriturar de inmediato?",
+    "q": "¿Los dueños están abiertos a recibir ofertas formales por debajo del precio publicado?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuáles son los plazos previstos para la firma de la escritura y la entrega de posesión?",
     "impact": ""
    }
   ],
-  "input_key": "cc910a048d6a",
-  "model": "gemini-3-flash-preview",
+  "input_key": "112bcb683acd",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:51:09Z"
+  "ts": "2026-12-17T22:07:24Z"
  },
  "zp-59449291": {
   "score": 63,
@@ -17301,76 +17321,78 @@
   "ts": "2026-11-10T05:22:39Z"
  },
  "zp-60291120": {
-  "score": 58,
-  "brief": "Reciclado a nuevo de 83 m² por USD 185.000 con balcón y buena vista en Palermo, a 3,4 cdas del Subte D. La contra principal: la cochera no está en el edificio (es opcional a 2 cuadras) y la zona tiene bastante tránsito.",
+  "score": 64,
+  "brief": "Hermoso 3 amb reciclado en Palermo con vista abierta y mucha luz. Precio razonable (USD 185k), pero la cochera es opcional a 2 cuadras y la zona sobre Charcas puede ser ruidosa. Le falta cochera propia.",
   "reasons": [
-   "La cochera no viene incluida ni está en el edificio (queda a 2 cuadras), incumpliendo un requisito clave.",
-   "Charcas al 3800 presenta tránsito y colectivos, afectando la tranquilidad nocturna.",
-   "El edificio tiene 70 años y requiere verificar expensas y estado de partes comunes."
+   "No incluye cochera propia (se vende o alquila aparte a dos cuadras), lo que resta puntos frente a lo ideal de Tomás.",
+   "El edificio tiene 70 años y la ubicación sobre Charcas implica tránsito pesado y menor tranquilidad.",
+   "El espacio total (83 m²) está algo justo para el target ideal de Tomás, aunque cumple con el mínimo."
   ],
   "investment": {
    "score": 7,
-   "why": "A USD 2.229/m² cubiertos está por debajo de la media de la zona (USD 2.428/m²). La ubicación estratégica cerca del subte D y el reciclado integral protegen el capital a 10 años.",
+   "why": "Se compra a un valor por m² inferior al promedio de la zona (USD 2.229 vs USD 2.428), ya reciclado a nuevo. Sin embargo, la falta de cochera propia limita un poco la liquidez y reventa en Palermo.",
    "value_10y_pct": 105,
    "upside": [
-    "Ubicación premium en Palermo Botánico cerca de Subte D",
-    "Departamento reciclado a nuevo que no requiere inversión inicial",
-    "Piso alto con vista abierta y mucha luz"
+    "Compra por debajo del valor promedio por m² de la cuadra",
+    "Zona consolidada con alta demanda constante para alquiler o reventa"
    ],
    "risks": [
-    "Falta de cochera propia en el mismo inmueble",
-    "Posible impacto de expensas extraordinarias en edificio de 70 años",
-    "Ruidos molestos por el flujo vehicular sobre la calle"
+    "Edificio antiguo (70 años) con posibles gastos de mantenimiento extraordinarios a futuro",
+    "Ausencia de cochera propia reduce el pool de compradores futuros"
    ]
   },
   "questions": [
    {
-    "q": "¿La cochera de Malabia al 2141 es unidad funcional propia, cuánto piden por ella y si se puede incluir en la negociación?",
-    "impact": "+6 si el paquete completo queda dentro de USD 210.000, -6 si incrementa demasiado el costo"
+    "q": "¿Cuánto cuestan las expensas actuales y qué obras de mantenimiento importantes tiene el edificio pendientes?",
+    "impact": "-3 puntos"
    },
    {
-    "q": "¿A cuánto ascienden las expensas mensuales ordinarias y extraordinarias del departamento?",
-    "impact": "-4 si son muy altas para un edificio sin amenities"
+    "q": "¿Cuál es el precio exacto de venta de la cochera opcional en Malabia 2141 y si es fija y cubierta?",
+    "impact": "-4 puntos"
    },
    {
-    "q": "¿Es apto crédito hipotecario y están los planos y la escritura al día?",
-    "impact": "+3 si es apto crédito, -4 si no lo es"
+    "q": "Estando sobre Charcas, ¿cuál es el nivel de ruido adentro del departamento con las ventanas cerradas?",
+    "impact": "-3 puntos"
    },
    {
-    "q": "¿Las aberturas nuevas son con DVH (doble vidrio) para aislar el ruido del tránsito?",
-    "impact": "+4 si tiene DVH, -4 si entra mucho ruido de la calle"
+    "q": "El aviso menciona que se puede reconectar el gas, ¿por qué motivo está cortado actualmente y si la instalación interna está aprobada?",
+    "impact": "-3 puntos"
    },
    {
-    "q": "¿El servicio de gas en la cocina requiere obra del consorcio para reconectarse o depende solo de la unidad?",
-    "impact": "-3 si la reconexión de gas implica costos o demoras consorciales"
+    "q": "¿Los papeles están listos para escriturar y el departamento es apto crédito hipotecario?",
+    "impact": "-2 puntos"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué motivo vende el propietario y hace cuánto está publicado?",
+    "q": "¿Por qué se mudan los actuales dueños?",
     "impact": ""
    },
    {
-    "q": "¿Hay obras o expensas extraordinarias aprobadas en las últimas asambleas?",
+    "q": "¿Hay deudas de expensas o impuestos al día?",
     "impact": ""
    },
    {
-    "q": "¿Existen deudas pendientes de expensas, ABL o servicios?",
+    "q": "¿El reglamento permite alquileres temporarios (Airbnb)?",
     "impact": ""
    },
    {
-    "q": "¿El edificio permite alquiler temporario en el reglamento de copropiedad?",
+    "q": "¿Qué orientación tiene el frente y recibe sol directo por la tarde o mañana?",
     "impact": ""
    },
    {
-    "q": "¿El propietario escucha ofertas firmes de contado por debajo del valor publicado?",
+    "q": "¿Aceptan oferta de contado cercana a los USD 175.000?",
+    "impact": ""
+   },
+   {
+    "q": "¿El edificio cuenta con encargado con vivienda o sin vivienda?",
     "impact": ""
    }
   ],
   "input_key": "67bb1ade05a0",
-  "model": "gemini-3.6-flash",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:48:10Z"
+  "ts": "2026-12-17T22:06:47Z"
  },
  "zp-60559792": {
   "score": 58,
@@ -19219,80 +19241,80 @@
   "ts": "2026-11-12T19:37:02Z"
  },
  "zp-60589380": {
-  "score": 48,
-  "brief": "PH al frente en Parque Chas, sin pasillo y a 5 cuadras del subte B. El precio está 10k arriba de tu ideal y hay dudas sobre los 50m² descubiertos: en fotos el patio parece mucho más chico. Si el espacio exterior es real, el puntaje sube.",
+  "score": 46,
+  "brief": "PH en planta baja al frente en Parque Chas, 155 m² (105 cubiertos), 4 ambientes y patio chico. Piden USD 220.000, superando el tope de Tomás por USD 10.000, aunque entra bien en precio por m² (USD 1.419).",
   "reasons": [
-   "Es una unidad al frente sin pasillo, cumpliendo un requisito clave que el algoritmo no pondera suficiente (+10 puntos)",
-   "Ubicación estratégica en zona muy buscada, a distancia ideal del subte B y en calle súper tranquila (+5 puntos)",
-   "Incertidumbre total sobre los m² descubiertos: el aviso dice 155m² totales pero las fotos muestran un patio pequeño (-7 puntos)"
+   "El precio de USD 220.000 excede el límite obligatorio de Tomás (USD 210.000), penalizando fuertemente el puntaje a pesar de estar cerca.",
+   "La nota de inversión castiga el valor del terreno implícito pagado por encima de la media de la zona, limitando la reventa a 10 años (75% del valor actual).",
+   "El patio de 12 m² es relativamente chico para la superficie total de la propiedad y cuenta con un techo de policarbonato envejecido."
   ],
   "investment": {
    "score": 4,
-   "why": "Pagás un sobreprecio por el m² de terreno implícito (USD 972 vs USD 680 de la zona). Al ser un PH con poco potencial de altura (FOT bajo), el valor reside en la escasez de unidades al frente en Parque Chas, no en el potencial del lote.",
-   "value_10y_pct": 78,
+   "why": "Se paga un terreno implícito algo elevado (aprox. USD 972/m²) frente al promedio de la zona (~USD 680/m²), lo que reduce el margen de ganancia. En 10 años se proyecta que retenga cerca del 75% de su valor actual.",
+   "value_10y_pct": 75,
    "upside": [
-    "Unidad al frente sin pasillo (muy buscada para reventa)",
-    "Ubicación en Parque Chas, barrio con demanda sostenida y poca rotación",
-    "Posibilidad de modernizar y ganar valor con una reforma de USD 15.000-20.000"
+    "Planta baja al frente con entrada independiente y buena superficie total de 155 m².",
+    "Ubicación muy cotizada y tranquila en Parque Chas, a 5 cuadras del subte B.",
+    "Margen razonable con los USD 12.000 estimados de reforma para actualizar pisos e instalaciones."
    ],
    "risks": [
-    "Precio de entrada elevado que limita el margen de ganancia",
-    "Depreciación de la construcción (30 años) si no se actualizan instalaciones",
-    "Si los m² descubiertos no están en planos, complica la venta futura por crédito"
+    "Precio de lista (USD 220.000) por encima del presupuesto máximo de Tomás.",
+    "Terreno implícito cotizado por encima de los valores de referencia del entorno.",
+    "PH con lote compartido que puede restar liquidez frente a una casa tradicional."
    ]
   },
   "questions": [
    {
-    "q": "¿Dónde están los 50m² de diferencia entre el total y el cubierto?",
-    "impact": "Si es un patio real de 50m² +12; si es una terraza o m² mal contados -10"
+    "q": "¿El precio de USD 220.000 es negociable y aceptan oferta de contado cercana a los USD 210.000?",
+    "impact": "Si aceptan 210k +6; si no bajan nada -4"
    },
    {
-    "q": "¿El techo de policarbonato del patio es rebatible y figura en planos?",
-    "impact": "Si es ilegal y no apto crédito -15; si está en regla +5"
+    "q": "¿Los planos están totalmente aprobados y coinciden con los 105 m² cubiertos y 155 m² totales declarados?",
+    "impact": "Si hay m² sin declarar o discrepancias -8; si está todo al día +3"
    },
    {
-    "q": "¿Se cambiaron cañerías de agua, gas y cables en estos 30 años?",
-    "impact": "Si son originales, la reforma real sube a USD 20.000 -8"
+    "q": "¿El PH es completamente independiente o comparte gastos/abl/entrada con otra unidad funcional?",
+    "impact": "Si comparte pasillo o expensas elevadas -5; si es totalmente independiente sin expensas +4"
    },
    {
-    "q": "¿Es apto crédito bancario?",
-    "impact": "Si no lo es, perdés al 60% de los compradores futuros -10"
+    "q": "¿Cuál es el estado real de las cañerías de agua, gas y la instalación eléctrica?",
+    "impact": "Si hay que hacer una renovación total de instalaciones -7; si funciona todo bien +2"
    },
    {
-    "q": "¿Cómo es la relación con el vecino de atrás y si hay ruidos?",
-    "impact": "Si hay conflictos o ruidos por ser pasaje -5"
+    "q": "¿El techo del patio de policarbonato tiene filtraciones o daños estructurales visibles?",
+    "impact": "Si requiere reemplazo urgente -3; si está sano +1"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué motivo venden la propiedad?",
+    "q": "¿Por qué razón se mudan los actuales propietarios y cuánto tiempo llevan publicados?",
     "impact": ""
    },
    {
-    "q": "¿Tienen los planos de subdivisión y el reglamento de copropiedad?",
+    "q": "¿Existen deudas de expensas, ABL o impuestos municipales al día?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto pagan de expensas (si tienen) o gastos compartidos?",
+    "q": "¿Qué documentación posee el vendedor y cuáles son los plazos estimados para escriturar y entregar la posesión?",
     "impact": ""
    },
    {
-    "q": "¿El precio es negociable considerando que supera el presupuesto de USD 210.000?",
+    "q": "¿Qué artefactos, aires acondicionados o muebles empotrados quedan en la propiedad al momento de la venta?",
     "impact": ""
    },
    {
-    "q": "¿Hay alguna humedad de cimiento no visible en las fotos?",
+    "q": "¿Cómo es la convivencia con los vecinos de las unidades linderas o del mismo lote?",
     "impact": ""
    },
    {
-    "q": "¿Qué orientación exacta tiene el patio para el sol?",
+    "q": "¿Cuáles son los gastos mensuales aproximados de mantenimiento (ABL y AYSA)?",
     "impact": ""
    }
   ],
-  "input_key": "73aa168e442e",
-  "model": "gemini-3-flash-preview",
+  "input_key": "cb60556bea49",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:56:21Z"
+  "ts": "2026-12-17T22:09:02Z"
  },
  "zp-58768058": {
   "score": 38,
@@ -20155,76 +20177,80 @@
   "ts": "2026-11-12T19:40:48Z"
  },
  "zp-57714556": {
-  "score": 45,
-  "brief": "Terraza espectacular y vista abierta, pero los 51 m² cubiertos para un 3 ambientes son un engaño: vas a estar apretado. Con cochera llegás a USD 230.000, un 32% arriba del m² de la zona, y el subte te queda lejos (8.6 cuadras).",
+  "score": 46,
+  "brief": "3 ambientes a estrenar en Palermo con terraza de 32 m², muy luminoso y vista abierta. En contra: solo 51 m² cubiertos, la cochera se paga aparte (USD 30k) superando tu presupuesto y se pasa bastante del promedio por m² de la zona.",
   "reasons": [
-   "Superficie cubierta crítica: 51 m² para 3 ambientes es poquísimo; los dormitorios y el living van a ser muy chicos.",
-   "Ubicación fuera de rango: se encuentra a 8.6 cuadras del subte B, superando tu límite de 7 cuadras.",
-   "Sobreprecio por m²: pagás USD 3.922/m² cubierto, un 32% más que el promedio de la zona, difícil de recuperar."
+   "La superficie cubierta es extremadamente chica para un 3 ambientes (solo 51 m²).",
+   "El valor por m² cubierto (USD 3.922) tiene un sobreprecio muy alto frente a la zona (~USD 2.974).",
+   "La cochera no está incluida y los USD 30.000 extra te dejan al límite o por encima del presupuesto negociable."
   ],
   "investment": {
    "score": 4,
-   "why": "El precio por m² cubierto es altísimo para la zona. Al ser un 3 ambientes tan compacto, pierde atractivo para familias y compite en precio con unidades mucho más amplias aunque sean más viejas.",
-   "value_10y_pct": 90,
+   "why": "Pagas un sobreprecio considerable por ser a estrenar (casi un 32% por encima de la zona) y la cochera opcional encarece la operación. Al revender en el futuro, es difícil recuperar ese plus inicial.",
+   "value_10y_pct": 85,
    "upside": [
-    "Terraza de 32 m² muy valorada",
-    "Edificio moderno con amenities",
-    "Zona con alta demanda de alquiler"
+    "Excelente ubicación en Palermo con alta demanda de alquileres.",
+    "Gran balcón terraza y vista abierta que siempre cotizan.",
+    "Edificio moderno con amenities (SUM, solárium)."
    ],
    "risks": [
-    "Pérdida del sobreprecio de estreno",
-    "Baja liquidez por distribución forzada",
-    "Expensas potencialmente altas"
+    "Sobreprecio inicial difícil de capitalizar en una futura venta.",
+    "Metros cubiertos muy acotados que pueden complicar la reventa a familias.",
+    "Expensas que suelen arrancar altas por los amenities a estrenar."
    ]
   },
   "questions": [
    {
-    "q": "¿Cuáles son las medidas reales de los dormitorios? ¿Entra una cama matrimonial?",
-    "impact": "Si no entra una cama estándar, el puntaje baja 10 puntos más por ser un 2 ambientes encubierto."
+    "q": "¿El precio publicado de USD 200.000 incluye alguna bonificación o la cochera?",
+    "impact": "Si incluye la cochera, el puntaje subiría unos +8 puntos."
    },
    {
-    "q": "¿La cochera de USD 30.000 es fija, cubierta y de fácil acceso?",
-    "impact": "Si es móvil o descubierta, resta 5 puntos por el alto costo adicional."
+    "q": "¿Cuáles son las expensas estimadas actuales para este departamento y el edificio?",
+    "impact": "Si son muy altas por los amenities, restaría -4 puntos."
    },
    {
-    "q": "¿Es apto crédito y tiene la primera escritura disponible?",
-    "impact": "Si es cesión de boleto, resta 10 puntos por riesgo legal y falta de financiación."
+    "q": "¿La cochera opcional es fija, cubierta y de fácil acceso?",
+    "impact": "Si es descubierta o incómoda, la inversión pierde atractivo (-3 puntos)."
    },
    {
-    "q": "¿Cuál es el valor proyectado de las expensas y qué servicios incluyen?",
-    "impact": "Si superan los USD 150, resta 5 puntos por costo de mantenimiento."
+    "q": "¿El edificio es apto crédito hipotecario?",
+    "impact": "Al ser a estrenar, si aún no tiene finales de obra complica el crédito (-2 puntos)."
    },
    {
-    "q": "¿La cocina es 100% eléctrica o hay conexión de gas?",
-    "impact": "La falta de gas en 3 ambientes resta 3 puntos por preferencia de mercado."
+    "q": "¿Cuáles son las medidas exactas del living-comedor y de los dormitorios?",
+    "impact": "Si los espacios cubiertos son demasiado chicos, confirma la baja nota en espacio (-3 puntos)."
    }
   ],
   "general_questions": [
    {
-    "q": "¿El edificio cuenta con encargado permanente o tótem de seguridad?",
+    "q": "¿Quién es el desarrollador y qué garantía post-venta ofrece el edificio?",
     "impact": ""
    },
    {
-    "q": "¿Hay alguna obra prevista en el lote de enfrente o linderos que pueda tapar la vista?",
+    "q": "¿Ya se conformó el consorcio y hay reglamento de copropiedad?",
     "impact": ""
    },
    {
-    "q": "¿Se permiten mascotas en el edificio y en el área de terraza?",
+    "q": "¿Hay baulera asignada a la unidad?",
     "impact": ""
    },
    {
-    "q": "¿El local de planta baja está destinado a gastronomía? (Riesgo de ruidos/olores)",
+    "q": "¿Se escuchan ruidos de la calle o de locales comerciales en planta baja?",
     "impact": ""
    },
    {
-    "q": "¿Tienen los planos de subdivisión y el reglamento de copropiedad ya inscriptos?",
+    "q": "¿El propietario escucha ofertas de contado efectivo por debajo del publicado?",
+    "impact": ""
+   },
+   {
+    "q": "¿Los muebles de cocina y los placards vienen incluidos de categoría o hay que completarlos?",
     "impact": ""
    }
   ],
   "input_key": "1043c201a350",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:54:54Z"
+  "ts": "2026-12-17T22:08:43Z"
  },
  "ml-MLA3958862734": {
   "score": 35,
@@ -25141,84 +25167,82 @@
   "ts": "2026-12-11T08:22:37Z"
  },
  "ml-MLA2284058081": {
-  "score": 39,
-  "brief": "Tomás, el piso 13 y el balcón al norte son un golazo de luz y vista, pero no tiene cochera (tu requisito clave). Sin fotos de baños y sobre Las Heras, es ruidoso y sospechoso. Sin precio claro ni apto crédito, hoy no es una oportunidad.",
+  "score": 48,
+  "brief": "En Recoleta, 95 m² totales (80 cubiertos), 3 ambientes, piso 13 al frente con gran balcón y vista abierta muy luminosa. A favor, el precio de USD 195.000 y la ubicación. En contra, no tiene cochera (excluyente), está sobre avenida ruidosa y faltan…",
   "reasons": [
-   "Incumple el requisito obligatorio de cochera, lo que penaliza fuertemente el puntaje y la reventa.",
-   "La falta de fotos de baños y cocina sugiere una reforma necesaria de USD 15.000 no contemplada.",
-   "Ubicación sobre avenida principal implica un nivel de ruido alto que requiere inversión en aberturas DVH."
+   "No tiene cochera, lo cual incumple uno de los requisitos principales de Tomás para departamentos.",
+   "El algoritmo sumó erróneamente puntos por cochera cuando el aviso y las fotos confirman que no posee.",
+   "Está sobre una avenida de alto tránsito (Las Heras), afectando la tranquilidad y la baja puntuación de ruido."
   ],
   "investment": {
-   "score": 4,
-   "why": "Un 3 ambientes de 95m² en Recoleta sin cochera pierde un 20% de mercado. La falta de precio impide validar el USD/m², pero el costo de reciclar baños y mitigar el ruido de la avenida afectará el retorno.",
-   "value_10y_pct": 100,
+   "score": 6,
+   "why": "Se compra a un valor por debajo del promedio de la zona (USD 2.438/m² cubierto contra USD 2.868), lo que deja margen para mejorar. Sin embargo, la falta de cochera en Recoleta castiga fuertemente la liquidez y la reventa a largo plazo.",
+   "value_10y_pct": 105,
    "upside": [
-    "Vista abierta garantizada por altura",
-    "Orientación Norte (máxima luminosidad)",
-    "Alta demanda de alquiler temporario en la zona"
+    "Precio de entrada competitivo frente a los valores de la cuadra",
+    "Alta demanda histórica de alquileres en Recoleta"
    ],
    "risks": [
-    "Dificultad de reventa futura por falta de cochera",
-    "Expensas potencialmente altas por seguridad y servicios",
-    "Vicios ocultos en baños no mostrados"
+    "Ausencia de cochera resta valor de reventa en la zona",
+    "Posibles gastos altos de expensas por los amenities del edificio"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuál es el precio de venta real y por qué no está publicado?",
-    "impact": "Si es menor a USD 200k, el puntaje subiría 10 puntos por oportunidad."
+    "q": "¿El edificio cuenta con cocheras en alquiler o venta dentro del mismo complejo?",
+    "impact": "Suma 10 puntos si se puede resolver fácil la falta de cochera propia."
    },
    {
-    "q": "¿Existe posibilidad de alquilar o comprar una cochera fija en el edificio o enfrente?",
-    "impact": "Si se consigue cochera en el edificio, el puntaje subiría 15 puntos."
+    "q": "¿Cuál es el valor exacto de las expensas mensuales actuales?",
+    "impact": "Resta hasta 5 puntos si son demasiado altas para los servicios que ofrece."
    },
    {
-    "q": "¿Los baños y la cocina están reciclados o son de época? (Pedir fotos)",
-    "impact": "Si están a nuevo, el puntaje subiría 7 puntos."
+    "q": "¿Por qué no hay fotos de los baños? ¿Están para reciclar por completo?",
+    "impact": "Resta 5 puntos si requiere una inversión mayor a los USD 15.000 estimados."
    },
    {
-    "q": "¿Las aberturas cuentan con Doble Vidriado Hermético (DVH) para el ruido?",
-    "impact": "Si no tiene, bajaría 5 puntos por el costo de instalarlas."
+    "q": "Estando en un piso 13 sobre Las Heras, ¿cuánto se filtra el ruido de la calle con las ventanas cerradas?",
+    "impact": "Resta 4 puntos si el nivel de ruido interior es alto."
    },
    {
-    "q": "¿A cuánto ascienden las expensas ordinarias del último mes?",
-    "impact": "Si superan los USD 200, bajaría 4 puntos por costo de mantenimiento."
+    "q": "¿El departamento es apto crédito hipotecario a pesar de lo que dice el aviso?",
+    "impact": "Suma 3 puntos si se puede avanzar con financiación bancaria."
    },
    {
-    "q": "¿Por qué no es apto crédito si tiene escritura inmediata?",
-    "impact": "Si fuera apto crédito, subiría 3 puntos."
+    "q": "¿Cuáles son las medidas exactas del balcón terraza y la orientación cardinal precisa?",
+    "impact": "Maneja 2 puntos según la utilidad real del espacio exterior."
    }
   ],
   "general_questions": [
    {
-    "q": "¿El reglamento de copropiedad permite el uso para alquiler temporario (Airbnb)?",
+    "q": "¿Hay obras proyectadas o extraordinarias aprobadas en el consorcio?",
     "impact": ""
    },
    {
-    "q": "¿Hay alguna obra extraordinaria aprobada o prevista en el edificio?",
+    "q": "¿Por qué motivo se mudan los propietarios actuales?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es la presión de agua en un piso tan alto?",
+    "q": "¿Los planos están al día y listos para una escritura rápida?",
     "impact": ""
    },
    {
-    "q": "¿El edificio cuenta con grupo electrógeno para ascensores y bombas?",
+    "q": "¿El edificio cuenta con encargado con vivienda o retira los residuos por piso?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el motivo de la venta?",
+    "q": "¿Se puede dejar una seña ad referéndum de la revisión de títulos?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan ofertas con hipoteca o solo efectivo?",
+    "q": "¿El precio de USD 195.000 es negociable ante una propuesta de pago contado?",
     "impact": ""
    }
   ],
-  "input_key": "8456b17ab6dd",
-  "model": "gemini-3-flash-preview",
-  "at": "2026-12-05",
-  "ts": "2026-12-05T04:59:15Z"
+  "input_key": "83507eb9fdcf",
+  "model": "gemini-flash-lite-latest",
+  "at": "2026-12-17",
+  "ts": "2026-12-17T22:07:05Z"
  },
  "ml-MLA2075976537": {
   "score": 48,
@@ -31473,76 +31497,76 @@
   "ts": "2026-12-12T04:40:31Z"
  },
  "zp-60903390": {
-  "score": 62,
-  "brief": "PH independiente (sin pasillo) en Olivos a solo 3 cuadras de Maipú. Reciclado a nuevo, ideal para entrar ya sin poner un peso. El punto flojo es el patio: son solo 6 m2, más un pulmón que un jardín, pero el precio de USD 1.667/m2 es muy bueno.",
+  "score": 52,
+  "brief": "PH en Olivos a 3 cuadras de Maipú. 105 m² totales por USD 175.000. Reciclado a nuevo, excelente precio por m² y buena inversión por terreno subvaluado, pero el patio es muy chico (6 m²) y luz justa.",
   "reasons": [
-   "La entrada independiente y el hecho de no ser un PH por pasillo suman mucho para tus preferencias y valor de reventa (+10 puntos)",
-   "La ubicación es premium para tu criterio: a solo 3 cuadras de Maipú y el Metrobus (+5 puntos)",
-   "El estado reciclado a nuevo te ahorra los USD 20.000 de reforma que tenías previstos (+3 puntos)"
+   "Suma puntos por excelente precio por m² (USD 1.667), estar reciclado a nuevo y su ubicación a 3 cuadras de Av. Maipú.",
+   "Suma puntos por un análisis de inversión muy favorable, con terreno implícito económico y revalorización estimada sólida.",
+   "Baja puntos respecto al algoritmo porque Tomás prioriza el patio y el de esta unidad es diminuto (6 m²) y funciona más como lavadero."
   ],
   "investment": {
-   "score": 7,
-   "why": "Comprás metros reciclados a precio de mercado de metros a refaccionar. La independencia de la unidad y la cercanía a Maipú garantizan una liquidez altísima, compensando el poco espacio descubierto.",
+   "score": 8,
+   "why": "El terreno implícito está muy por debajo del promedio de la zona (USD 249/m² vs ~USD 782/m²) y el precio de compra es atractivo para estar reciclado a nuevo, lo que asegura que mantendrá su valor a 10 años.",
    "value_10y_pct": 115,
    "upside": [
-    "Ubicación estratégica con alta demanda de alquiler y compra",
-    "Unidad al frente con entrada propia (funciona como una casa chica)",
-    "Bajo costo de mantenimiento inicial por ser reciclado"
+    "Precio de entrada competitivo por debajo de la media de la zona",
+    "Bajo costo de mantenimiento al estar totalmente reciclado",
+    "Ubicación consolidada y de alta demanda residencial en Olivos"
    ],
    "risks": [
-    "El patio tan chico limita el crecimiento del valor frente a casas con jardín",
-    "Poco potencial de ampliación vertical por ser PH",
-    "Discrepancia de metros cubiertos en el aviso (98 vs 87 m2)"
+    "Al ser un PH en lote compartido, el valor de reventa futuro puede depender del estado general del terreno y vecinos",
+    "Falta de potencial de ampliación vertical",
+    "Superficie descubierta muy acotada que puede achicar la demanda de compradores a futuro"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuántos m2 cubiertos tiene realmente por escritura y planos?",
-    "impact": "Si son 87 m2 en lugar de 98 m2, el valor por m2 sube a USD 2.011, excediendo tu límite (-8 puntos)"
+    "q": "¿El PH es apto crédito hipotecario y los planos están totalmente aprobados sin metros sin declarar?",
+    "impact": "si no es apto crédito -5; si tiene planos aprobados al día +3"
    },
    {
-    "q": "¿Es apto crédito y tiene los planos de la reforma aprobados?",
-    "impact": "Fundamental para tu reventa futura; si no es apto crédito -10 puntos"
+    "q": "¿Cuáles son los gastos de expensas mensuales o cómo se manejan los gastos comunes del lote?",
+    "impact": "si hay expensas altas ocultas -4; si no hay expensas +2"
    },
    {
-    "q": "¿Se recicló el techo y las instalaciones de cañerías/electricidad por completo?",
-    "impact": "Si solo es estético y hay que tocar techos -7 puntos"
+    "q": "¿El segundo dormitorio con entrepiso tiene ventilación directa al exterior o da a un espacio cerrado?",
+    "impact": "si ventila mal o es oscuro -4; si tiene buena ventilación natural +2"
    },
    {
-    "q": "¿Qué hay arriba de la unidad? ¿Se puede construir un piso más?",
-    "impact": "Si tiene potencial de terraza o segundo piso +8 puntos"
+    "q": "¿El acceso por el pasillo común se usa activamente por otras unidades o es de uso prácticamente exclusivo?",
+    "impact": "si hay mucho tránsito ajeno -3; si es muy tranquilo +2"
    },
    {
-    "q": "¿Cómo es el ruido de la calle Borges en ese tramo?",
-    "impact": "Si es muy ruidosa por colectivos -4 puntos"
+    "q": "¿Qué orientación tiene el patio y recibe sol directo en algún momento del día?",
+    "impact": "si es norte/este con buen sol +3; si es completamente sombrío -3"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué se vende si está recién reciclado?",
+    "q": "¿Por qué razón se mudan los actuales propietarios?",
     "impact": ""
    },
    {
-    "q": "¿Paga expensas o es totalmente independiente en gastos?",
+    "q": "¿Qué mobiliario, aires acondicionados o artefactos quedan incluidos en el precio?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es la relación con el vecino del PH del fondo?",
+    "q": "¿Hay deudas de impuestos, ABL o servicios que graven la propiedad?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta agresiva de contado?",
+    "q": "¿Cuál es la disponibilidad para coordinar la firma de escritura y la entrega de posesión?",
     "impact": ""
    },
    {
-    "q": "¿Tienen los planos de gas con el nuevo reglamento de Naturgy?",
+    "q": "¿Escuchan ofertas formales de contado por debajo del precio publicado?",
     "impact": ""
    }
   ],
   "input_key": "21cb69517479",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:55:12Z"
+  "ts": "2026-12-17T22:08:51Z"
  },
  "ml-MLA2376305599": {
   "score": 30,
@@ -31999,139 +32023,164 @@
   "ts": "2026-12-14T02:57:29Z"
  },
  "ml-MLA4316331808": {
-  "score": 42,
-  "brief": "Tríplex reciclado de 100 m² cubiertos en USD 185.000. El patio a nivel es solo un aire y luz de 8 m² (toda la expansión es terraza) y se distribuye en 3 plantas chicas con mucha escalera. A 7 cuadras del tren y 12 de Maipú.",
+  "score": 45,
+  "brief": "USD 185.000 por 130 m² totales en Florida. Precio y estado buenos, pero es un tríplex con plantas por escalera y solo un patio interno chico, chocando con las preferencias de Tomás.",
   "reasons": [
-   "El patio a nivel es un aire y luz testimonial de apenas 8 m²; incumple el espíritu de patio funcional que Tomás prioriza y la terraza no lo compensa.",
-   "La tipología tríplex en 100 m² implica plantas de ~33 m² con demasiada circulación vertical, lo que penaliza la habitabilidad diaria y achica el mercado de reventa."
+   "Es un tríplex desarrollado en 3 plantas con escaleras, lo cual va en contra de la comodidad que busca Tomás.",
+   "Tiene solo un patio interno chico de luz (aprox. 8 m²) en lugar de un patio o jardín amplio a nivel del suelo.",
+   "El puntaje se mantiene bajo a pesar de la buena inversión y precio por m², penalizado fuertemente por la tipología."
   ],
   "investment": {
-   "score": 4,
-   "why": "Se pagan USD 1.423/m² por una unidad en complejo PH de 40 años sin terreno propio independiente. Los tríplex con tantas escaleras y sin jardín verde tienen una demanda muy acotada al revender, lo que frena su apreciación frente a casas estándar.",
-   "value_10y_pct": 92,
+   "score": 7,
+   "why": "El terreno implícito está por debajo del promedio de la zona (USD 787/m² vs ~USD 934/m²) y el precio se alinea bien con el mercado, sosteniendo el valor a 10 años en torno al 100% del precio actual.",
+   "value_10y_pct": 100,
    "upside": [
-    "Precio de entrada bajo (USD 185.000) para el mercado residencial de Florida.",
-    "Reciclado moderno que no demanda inversión inicial significativa.",
-    "A 7 cuadras de la estación Juan B. Justo del tren Mitre."
+    "Terreno implícito más económico que el promedio de la zona R2.",
+    "Propiedad ya reciclada moderna, lista para entrar sin gastar de más en refacciones.",
+    "Posibilidad de aprovechar la amplia terraza con deck y parrilla."
    ],
    "risks": [
-    "Falta de jardín en planta baja: solo posee un patio interno de aire y luz.",
-    "Tipología tríplex en tres niveles que descarta a familias con chicos pequeños o adultos mayores.",
-    "Régimen de PH que condiciona ampliaciones o reformas estructurales."
+    "Tipología de tríplex y PH en altura que suele restar liquidez y limitar el universo de compradores.",
+    "Falta de patio real a nivel del suelo.",
+    "Supuesto de unidad integrada en un complejo o lote compartido con otras propiedades."
    ]
   },
   "questions": [
    {
-    "q": "¿Qué medidas reales tiene el patio interno de planta baja y qué luz recibe?",
-    "impact": "si es un pozo ciego menor a 6 m² -5; si es aprovechable y abierto +3"
+    "q": "¿Es una unidad funcional independiente o comparte terreno/lote con otros departamentos (PH)?",
+    "impact": "si es un PH con varias unidades o pasillo -15; si es casa al frente independiente +5"
    },
    {
-    "q": "¿La propiedad es apta crédito bancario con plano de mensura y subdivisión al día?",
-    "impact": "si no es apta crédito -6; si está en regla +3"
+    "q": "¿El patio interno es descubierto y cuántos metros exactos tiene?",
+    "impact": "si el patio es menor a 10 m² o semicubierto -5; si es más grande +3"
    },
    {
-    "q": "¿Cuánto pagan de expensas comunes y cómo se gestionan los gastos del complejo?",
-    "impact": "si tiene expensas mayores a $40.000 -4; si no abona expensas +2"
+    "q": "¿Tiene planos aprobados de todas las plantas y modificaciones (tríplex)?",
+    "impact": "si hay metros sin declarar o planos rechazados -10; si está todo al día +3"
    },
    {
-    "q": "¿La terraza y sus adecuaciones están consignadas en el reglamento y planos aprobados?",
-    "impact": "si hay metros no declarados o uso exclusivo cuestionado -6; si todo consta en título +2"
+    "q": "¿Paga expensas o algún tipo de gasto común de mantenimiento?",
+    "impact": "si paga expensas altas -5; si no paga expensas +2"
+   },
+   {
+    "q": "¿La propiedad es apta crédito hipotecario?",
+    "impact": "si no es apta crédito -8; si es apta crédito +4"
+   },
+   {
+    "q": "¿Cómo es la entrada desde la calle? ¿Se comparte la entrada principal o pasillo con otros vecinos?",
+    "impact": "si se entra por pasillo compartido -15; si tiene entrada independiente directa +5"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Cuál es la motivación de la venta y qué plazo de entrega tienen previsto?",
+    "q": "¿Por qué razón se mudan los propietarios actuales?",
     "impact": ""
    },
    {
-    "q": "¿Cuántas unidades funcionales integran el conjunto y cómo es la convivencia entre vecinos?",
+    "q": "¿Qué artefactos, aires acondicionados o muebles quedan incluidos en el precio?",
     "impact": ""
    },
    {
-    "q": "¿Qué margen de negociación existe sobre el valor publicado de USD 185.000?",
+    "q": "¿Cuáles son los montos aproximados de ABL y ARBA?",
     "impact": ""
    },
    {
-    "q": "¿Se suele conseguir estacionamiento fácil sobre la calle al no tener cochera propia?",
+    "q": "¿Hay filtraciones de humedad en la terraza o en la planta baja?",
+    "impact": ""
+   },
+   {
+    "q": "¿Se escuchan ruidos molestos de la calle o de propiedades linderas?",
+    "impact": ""
+   },
+   {
+    "q": "¿Escuchan ofertas contado o aceptan permuta/operación simultánea?",
     "impact": ""
    }
   ],
-  "input_key": "de5a4936e8ae",
-  "model": "gemini-flash-latest",
-  "at": "2026-12-14",
-  "ts": "2026-12-14T02:59:29Z"
+  "input_key": "7ca6910ce78a",
+  "model": "gemini-flash-lite-latest",
+  "at": "2026-12-17",
+  "ts": "2026-12-17T22:08:24Z"
  },
  "zp-60945148": {
-  "score": 52,
-  "brief": "PH con entrada independiente y aire de casa, a 4 cuadras del subte B. El metraje total es imbatible por este precio, pero estás al límite de tu presupuesto y pegado al viaducto del tren San Martín, lo que castiga el silencio y el valor.",
+  "score": 41,
+  "brief": "PH de 4 amb en Villa Crespo con 210 m² tot., patio y terraza. Precio USD 239.000, excede los USD 210.000 obligatorios de Tomás, aunque el m² es bajo (USD 1.138). Ubicación a 3.7 cuadras del subte B. Requiere USD 12.000 en reformas.",
   "reasons": [
-   "La entrada independiente y la ausencia de pasillo compensan el precio elevado, dándole valor de casa real.",
-   "El ruido del viaducto del Tren San Martín en Darwin es un factor crítico que el algoritmo subestima y afecta la reventa.",
-   "Supera los 200 m2 totales en una zona de alta demanda, cumpliendo con creces el requisito de espacio."
+   "El precio de venta (USD 239.000) supera el límite obligatorio de USD 210.000 establecido por Tomás.",
+   "La cercanía al viaducto del Tren San Martín en la calle Darwin afecta la tranquilidad esperada.",
+   "El puntaje se mantiene cerca del calculado por penalizar el exceso de presupuesto, a pesar de tener buen espacio y estar cerca del subte."
   ],
   "investment": {
    "score": 6,
-   "why": "El valor por m2 total (USD 1.138) es muy competitivo para Villa Crespo. Aunque la construcción tiene 42 años, la tipología sin pasillo y con terraza propia sostiene el valor, aunque el ruido del tren actúa como un techo para el precio de venta futuro.",
-   "value_10y_pct": 88,
+   "why": "El valor del terreno implícito está alineado con la zona (aprox. USD 876/m²) y el precio por m² total es competitivo (USD 1.138). Sin embargo, al tratarse de un PH con lote compartido y una propiedad de 42 años, la reventa a 10 años se proyecta en torno al 87% del precio de compra actual.",
+   "value_10y_pct": 87,
    "upside": [
-    "Entrada independiente (valor de casa, no de departamento)",
-    "Potencial de modernización para ganar valor de mercado rápido",
-    "Ubicación estratégica cerca del polo gastronómico y subte B"
+    "Bajo costo por m² cubierto y total para la zona de Villa Crespo.",
+    "Dispone de patio y terraza propia, atributos muy buscados para reventa.",
+    "Entrada independiente al frente que evita pasillos largos."
    ],
    "risks": [
-    "Contaminación sonora permanente por el viaducto del tren",
-    "Precio de cierre muy cercano al techo de USD 240.000",
-    "Gastos de mantenimiento de una estructura de 125 m2 cubiertos"
+    "Precio total por encima del tope máximo buscado por el comprador.",
+    "Proximidad a vías de tren (viaducto San Martín) que puede restar valor o liquidez.",
+    "Antigüedad de 42 años con necesidad de actualización en baños y cocina."
    ]
   },
   "questions": [
    {
-    "q": "¿Qué tanto se siente la vibración y el ruido del tren San Martín adentro?",
-    "impact": "Si es tolerable +5; si vibran los vidrios -15"
+    "q": "¿El PH es apto crédito hipotecario?",
+    "impact": "si es apto crédito +3; si no lo es -3"
    },
    {
-    "q": "¿Los dos dormitorios de planta alta están en el plano original?",
-    "impact": "Si no están declarados -8 por riesgo en apto crédito y m2 reales"
+    "q": "¿Los planos están totalmente aprobados y coinciden con los 125 m² cubiertos y 210 m² totales?",
+    "impact": "si hay metros sin declarar -5; si está todo en regla +2"
    },
    {
-    "q": "¿El cerramiento del patio central es corredizo o fijo?",
-    "impact": "Si es corredizo y permite sol directo +5; si es fijo y caluroso -5"
+    "q": "¿Cómo es el impacto sonoro del viaducto del tren San Martín en la propiedad?",
+    "impact": "si hay mucho ruido de trenes -5; si es silencioso +2"
    },
    {
-    "q": "¿Es apto crédito bancario realmente (planos actualizados)?",
-    "impact": "Si no es apto crédito -10 por dificultad de reventa"
+    "q": "¿El cerramiento traslúcido del patio central es desmontable o fija la entrada de luz?",
+    "impact": "si afecta gravemente la luz natural -3; si es luminoso +2"
    },
    {
-    "q": "¿Cómo es la relación con el vecino de la otra unidad del PH?",
-    "impact": "Si hay conflictos o deudas de expensas comunes -7"
+    "q": "¿Se pagan expensas y de cuánto son?",
+    "impact": "si hay expensas altas -4; si no paga expensas +2"
+   },
+   {
+    "q": "¿El precio de USD 239.000 es negociable o aceptan ofertas cercanas a los USD 210.000?",
+    "impact": "si bajan al presupuesto de Tomás +8; si el precio es inflexible -5"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Hace cuánto está a la venta y por qué venden?",
+    "q": "¿Por qué razón se mudan los propietarios actuales?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el estado de los caños de agua y gas (originales o reciclados)?",
+    "q": "¿Qué documentación y títulos están listos para la escritura?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta agresiva cercana a los USD 215.000?",
+    "q": "¿Hay deudas pendientes de ABL, Aysa o expensas?",
     "impact": ""
    },
    {
-    "q": "¿Tienen los planos de subdivisión y reglamento de copropiedad a mano?",
+    "q": "¿Cuánto demoraría la entrega de la posesión una vez concretada la operación?",
     "impact": ""
    },
    {
-    "q": "¿Hay filtraciones en la terraza o humedad de cimientos en el patio central?",
+    "q": "¿Qué artefactos o mobiliario fijo quedan incluidos en el precio?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cómo es la relación y convivencia con las unidades funcionales vecinas?",
     "impact": ""
    }
   ],
-  "input_key": "575b44ef729b",
-  "model": "gemini-3-flash-preview",
+  "input_key": "0b5babfcd83c",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:54:38Z"
+  "ts": "2026-12-17T22:09:28Z"
  },
  "zp-60938087": {
   "score": 42,
@@ -32328,416 +32377,435 @@
   "ts": "2026-12-14T06:58:47Z"
  },
  "zp-60953497": {
-  "score": 40,
-  "brief": "Buen precio de USD 175.500 (2.438 USD/m²), 81 m² y 3 amb en Palermo. Pero es de pozo con entrega en diciembre 2029 (inviable para mudarte pronto) y la cochera no está incluida en el precio.",
+  "score": 54,
+  "brief": "Depto en pozo en Palermo, 81 m² totales, 3 amb con balcón de 9 m² y amenities. Precio tentativo de USD 175.500 (sin cochera), pero la entrega es en diciembre de 2029, inviable para mudarse pronto.",
   "reasons": [
-   "Entrega proyectada para fines de 2029 (5 años), incompatible con tu necesidad de mudarte pronto.",
-   "La cochera es un costo adicional no incluido en los USD 175.500 iniciales.",
-   "Piso 3 al frente sin la vista abierta panorámica pretendida."
+   "La entrega en diciembre de 2029 incumple totalmente la necesidad de mudarse pronto.",
+   "El precio publicado no incluye cochera, la cual Tomás considera obligatoria y encarece la operación.",
+   "Al ser un proyecto en pozo a 5 años, los riesgos de demora y costo de oportunidad financiero son muy altos."
   ],
   "investment": {
    "score": 5,
-   "why": "El valor de USD 2.438/m² cubierto es tentador respecto a los USD 3.048/m² del entorno. Sin embargo, tener el dinero inmovilizado 5 años sin renta ni uso resta mucho atractivo financiero y suma riesgo constructivo.",
+   "why": "Si bien el valor por m² en pozo (USD 2.438) está por debajo de la zona (~USD 3.048), la larga espera hasta 2029 licua el beneficio financiero y anula la posibilidad de renta o uso inmediato.",
    "value_10y_pct": 115,
    "upside": [
-    "Potencial de apreciación al finalizar la obra",
-    "Zona estratégica en Palermo de alta demanda",
-    "Edificio moderno con amenities completos"
+    "Buen precio de entrada por metro cuadrado en Palermo",
+    "Zona con alta demanda histórica de alquileres y reventa"
    ],
    "risks": [
-    "Plazo de entrega extremadamente largo (diciembre 2029)",
-    "Costo adicional de cochera (USD 20k-25k aprox)",
-    "Riesgo macroeconómico de cumplir plazos en pozo"
+    "Plazo excesivo de obra hasta fin de 2029",
+    "Incertigambre macroeconómica argentina a 5 años vista",
+    "Costo adicional por la cochera no informada en el aviso base"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuál es el precio exacto de las cocheras disponibles en el edificio?",
-    "impact": "Si supera los USD 25.000 encarece la unidad restando 5 puntos."
+    "q": "¿Cuál es el valor exacto y la disponibilidad de las cocheras en los dos subsuelos?",
+    "impact": "-5 puntos"
    },
    {
-    "q": "¿Hay posiblidad de un plan de cuotas o entrega previa a 2029?",
-    "impact": "Si no se puede adelantar la entrega a mediano plazo, resta 15 puntos por no servir para vivir pronto."
+    "q": "Al ser un pozo a 5 años, ¿qué garantías o avales ofrece la constructora ante posibles demoras?",
+    "impact": "-5 puntos"
    },
    {
-    "q": "¿Cuál es la orientación exacta y si el 3er piso tiene luz natural directa en el balcón?",
-    "impact": "Falta de luz o vista muy tapada restaría 5 puntos."
+    "q": "¿Se puede pactar un esquema de pago más corto o la unidad ya cuenta con el precio final?",
+    "impact": "+3 puntos"
+   },
+   {
+    "q": "¿Cuál es la orientación exacta de la unidad 305 al frente sobre la calle Zapata?",
+    "impact": "+2 puntos"
+   },
+   {
+    "q": "¿Cuáles son los costos estimados de expensas iniciales considerando la cantidad de amenities del edificio?",
+    "impact": "-3 puntos"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Qué constructora/desarrolladora está a cargo y qué antecedentes de entregas tienen?",
-    "impact": ""
-   },
-   {
-    "q": "¿El contrato de adhesión es fideicomiso al costo o precio fijo cerrado?",
-    "impact": ""
-   },
-   {
-    "q": "¿Qué porcentaje de gastos de posesión y escribanía se prevén al momento de la escritura?",
+    "q": "¿Qué índice de ajuste se aplica a las 36 cuotas en pesos o están dolarizadas?",
     "impact": ""
    }
   ],
   "input_key": "7588a17c8597",
-  "model": "gemini-3.6-flash",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:49:05Z"
+  "ts": "2026-12-17T22:06:56Z"
  },
  "ml-MLA2339606073": {
-  "score": 82,
-  "brief": "Oportunidad inusual por precio de tierra: lote propio de 459 m2 a USD 434/m2. Son dos casas independientes, ideal para renta o multifamiliar. Está lejos de Maipú (13 cdas) y no es apto crédito, pero el valor del terreno compensa todo.",
+  "score": 63,
+  "brief": "Lote propio de 459 m² en Olivos con dos casas (204 m² cubiertos) a USD 199.000. Excelente inversión por valor de terreno y potencial multifamiliar, pero NO es apto crédito y requiere refacciones urgentes por humedad.",
   "reasons": [
-   "Precio por m2 (USD 434) es un regalo para Olivos; el terreno pelado vale casi el doble que la casa.",
-   "Doble unidad funcional: permite vivir en una y alquilar la otra, generando renta inmediata.",
-   "Lote de 459 m2 con FOT 1.0 ofrece un potencial de valorización y construcción masivo."
+   "Se castiga fuertemente el puntaje porque el aviso aclara explícitamente que NO es apto crédito, requisito obligatorio para Tomás.",
+   "Baja levemente por la falta de detalles y fotos claras del patio interno, a pesar de que el lote es amplio.",
+   "Descuenta puntos por la necesidad de realizar arreglos estructurales por humedad y renovación eléctrica antes de entrar a habitar."
   ],
   "investment": {
-   "score": 10,
-   "why": "Comprás 459 m2 de tierra en Olivos por USD 199.000, cuando el valor de mercado del suelo ahí supera los USD 340.000. Básicamente, la construcción es gratis y el terreno está a mitad de precio.",
+   "score": 9,
+   "why": "El precio total de USD 199.000 por un terreno de 459 m² en Olivos (zona R2 con FOT 1.0) está por debajo del valor de mercado del suelo y la construcción combinados. Permite vivir en una unidad y alquilar la otra, asegurando una revalorización estimada muy alta a 10 años.",
    "value_10y_pct": 268,
    "upside": [
-    "Terreno de gran tamaño con capacidad constructiva remanente (FOT 1.0)",
-    "Posibilidad de subdividir o generar dos rentas independientes",
-    "Precio de entrada muy por debajo del valor de reposición"
+    "Lote propio muy grande de 459 m² con capacidad de ampliación según FOT.",
+    "Dos viviendas independientes ideales para renta o familia multifamiliar.",
+    "Precio por m² muy ventajoso respecto al promedio de la zona."
    ],
    "risks": [
-    "No ser apto crédito limita la reventa rápida a corto plazo",
-    "Humedad de cimientos que requiere tratamiento profesional",
-    "Ubicación periférica dentro de Olivos (lejos del tren y Maipú)"
+    "No apto crédito, lo que reduce la liquidez futura y el universo de compradores.",
+    "Requiere inversión en reparaciones profundas (humedad y techos).",
+    "La condición de dos viviendas en un lote puede complicar trámites de planos si no están regularizadas."
    ]
   },
   "questions": [
    {
-    "q": "¿Están ambas casas declaradas en el plano de obra?",
-    "impact": "Si la segunda casa es irregular, el riesgo de multas o problemas de papeles baja el puntaje -10"
+    "q": "¿Los planos de ambas viviendas están aprobados y al día en la Municipalidad?",
+    "impact": "si hay metros sin declarar o planos rechazados -8; si está todo en regla +2"
    },
    {
-    "q": "¿Qué tan grave es la humedad de cimientos en la casa del frente?",
-    "impact": "Si requiere capa aisladora nueva el costo sube; si es solo estética +5"
+    "q": "¿Cuál es el origen exacto de la humedad visible en los zócalos y está tratada?",
+    "impact": "si es humedad de cimientos grave o filtraciones -10; si es superficial y de fácil arreglo -3"
    },
    {
-    "q": "¿De qué material es el techo de la casa del fondo?",
-    "impact": "Si es losa permite seguir ampliando +5; si es chapa limita el crecimiento -3"
+    "q": "¿Las dos casas comparten medidores de servicios (luz, gas, agua) o son independientes?",
+    "impact": "si comparten y hay que dividir instalaciones -5; si son totalmente independientes +2"
    },
    {
-    "q": "¿Cómo es la presión de agua y el estado de las cañerías?",
-    "impact": "Instalaciones a nuevo en dos casas es un gasto grande; si están bien +5"
+    "q": "¿Existe alguna posibilidad de que la operación se encause como PH o escritura por tracto abreviado para sortear el no apto crédito?",
+    "impact": "si aceptan alternativas financieras +4; si es estricto contado y dificulta la compra -6"
+   },
+   {
+    "q": "¿En qué condiciones exactas se encuentran los techos de chapa y machimbre de la casa del frente?",
+    "impact": "si requieren reemplazo total -8; si están en buen estado o aislados +3"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Tienen los planos de subdivisión o es una sola unidad catastral?",
+    "q": "¿Por qué motivo exacto están vendiendo la propiedad?",
     "impact": ""
    },
    {
-    "q": "¿Por qué no es apto crédito? (¿Falta de planos, sucesión, o decisión del dueño?)",
+    "q": "¿Los propietarios aceptan contraoferta al contado y en qué plazos estiman la escrituración y entrega?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el estado estructural de los techos de madera y chapa?",
+    "q": "¿Qué artefactos o mobiliario fijo quedan incluidos en el precio de venta?",
     "impact": ""
    },
    {
-    "q": "¿Están los servicios de gas y luz unificados o separados para las dos casas?",
+    "q": "¿Cómo es la convivencia o el perfil de los vecinos linderos y del barrio?",
     "impact": ""
    },
    {
-    "q": "¿Hace cuánto que la propiedad está a la venta?",
+    "q": "¿Se adeudan tasas municipales, ARBA o servicios al día de la fecha?",
     "impact": ""
    }
   ],
   "input_key": "11926f505666",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:50:51Z"
+  "ts": "2026-12-17T22:07:16Z"
  },
  "ml-MLA4327060766": {
-  "score": 52,
-  "brief": "Oportunidad por precio (USD 563/m²) y lote de 300m², pero con desafíos: planta alta alquilada hasta 2027 y reforma de USD 35.000 que supera tu límite. Está al límite de distancia de Maipú (14 cdas) y requiere inversión fuerte.",
+  "score": 53,
+  "brief": "Casa de USD 169.000 (300 m² totales, 220 m² cubiertos) en Olivos. Excelente precio por m² y lote propio, pero la planta alta está alquilada hasta 2027 y requiere una fuerte inversión en refacciones que supera el presupuesto.",
   "reasons": [
-   "El contrato de alquiler vigente hasta 2027 en planta alta choca directamente con tu necesidad de mudarte pronto.",
-   "El costo estimado de reciclado (USD 35.000) supera tu presupuesto de USD 20.000 para entrar.",
-   "Excelente valor de tierra: el m² de lote implícito está un 26% por debajo del promedio de la zona (USD 282 vs USD 384)."
+   "La planta alta tiene un contrato de alquiler vigente hasta julio de 2027, lo cual impide habitar la propiedad completa pronto.",
+   "El estado general requiere una reforma integral estimada en USD 35.000, superando el límite de USD 20.000 que Tomás prefiere.",
+   "La ubicación está a casi 14 cuadras de Maipú, quedando en el límite de la distancia ideal buscada."
   ],
   "investment": {
-   "score": 8,
-   "why": "Pagás el terreno a precio de liquidación y la construcción, aunque a reciclar, tiene un valor residual que el precio no refleja. La posibilidad de tener dos unidades independientes o unificar suma versatilidad y renta inmediata.",
+   "score": 7,
+   "why": "El terreno implícito a USD 282/m² está por debajo de los valores de la zona (USD 384/m²) y ofrece buen margen de revalorización, aunque la necesidad de una obra pesada y el alquiler vigente condicionan la liquidez a corto plazo.",
    "value_10y_pct": 113,
    "upside": [
-    "Lote de 300m² en zona R2 con 80m² todavía construibles según FOT",
-    "Potencial de renta por la unidad de planta alta para amortizar la compra",
-    "Precio total muy por debajo del techo de USD 250.000 para reventa rápida"
+    "Terreno propio de 300 m² con potencial de valorización en zona R2",
+    "Precio de entrada muy competitivo por debajo del promedio del mercado",
+    "Posibilidad futura de subdivisión o renta independiente"
    ],
    "risks": [
-    "Dificultad para desalojar o renegociar con el inquilino actual si necesitás toda la casa",
-    "Ubicación periférica dentro de Olivos, más lejos del tren y Maipú",
-    "Falta de fotos internas que podrían esconder problemas estructurales graves"
+    "Contrato de locación en planta alta hasta mediados de 2027",
+    "Alto costo de refacción integral para una propiedad de 60 años de antigüedad",
+    "Incertidumbre sobre el estado real de instalaciones y cimientos"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuál es el monto del alquiler actual y si hay cláusula de rescisión por venta?",
-    "impact": "Si se puede rescindir para ocupar +15; si la renta es muy baja -5"
+    "q": "¿Cuál es el monto exacto del alquiler que paga actualmente la planta alta y hay alguna cláusula de rescisión anticipada?",
+    "impact": "si hay opción de rescisión +4; si el alquiler es muy bajo y no se puede rescindir -6"
    },
    {
-    "q": "¿Los planos están aprobados y reflejan las dos unidades y los 220m²?",
-    "impact": "Si no coinciden, no es apta crédito y complica la venta futura -12"
+    "q": "¿Se puede visitar la propiedad y ver el estado real del jardín y el interior, ya que el aviso no muestra fotos?",
+    "impact": "si el estado general es mejor al estimado +3; si hay daños estructurales ocultos -8"
    },
    {
-    "q": "¿Cómo está el estado de techos y si hay humedad de cimientos?",
-    "impact": "Si hay problemas estructurales graves -15; si es solo estético +5"
+    "q": "¿Los planos y la subdivisión están totalmente aprobados y al día en la municipalidad?",
+    "impact": "si hay planos desactualizados o obras sin declarar -5; si está todo en regla +2"
    },
    {
-    "q": "¿Se puede ver el jardín del fondo? ¿Qué dimensiones reales tiene?",
-    "impact": "Si el jardín es pulmón de manzana verde +5; si está muy encerrado -5"
+    "q": "¿Cuál es el estado de los techos, cañerías y la instalación eléctrica?",
+    "impact": "si requiere recambio total de cañerías/techos -6; si ya fue parcialmente actualizado +3"
    },
    {
-    "q": "¿Las instalaciones de agua, luz y gas fueron renovadas alguna vez?",
-    "impact": "Si son originales de hace 60 años, la reforma será más cara -8"
+    "q": "¿La propiedad es apta para ser comprada mediante crédito hipotecario?",
+    "impact": "si aceptan crédito +5; si es venta exclusiva en efectivo 0"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué decidieron vender con un contrato de alquiler tan largo vigente?",
+    "q": "¿Por qué motivo decidieron poner la propiedad a la venta en este momento?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es el perfil de los vecinos linderos?",
+    "q": "¿Cuáles son los gastos mensuales de ABL y ARBA?",
     "impact": ""
    },
    {
-    "q": "¿La propiedad tiene deudas de ARBA o tasas municipales?",
+    "q": "¿El precio publicado es negociable o escuchan ofertas de contado?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta agresiva de contado considerando el estado a reciclar?",
+    "q": "¿Qué artefactos o mobiliario quedan en la propiedad al momento de la escrituración?",
     "impact": ""
    },
    {
-    "q": "¿Qué tan ruidosa es la zona por la cercanía a accesos?",
+    "q": "¿Cómo es la dinámica con el inquilino actual de la planta alta respecto al uso de los espacios comunes y servicios?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuáles son los plazos estimados para la entrega de la posesión y la firma de la escritura?",
     "impact": ""
    }
   ],
   "input_key": "00a141b6c1ee",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:51:28Z"
+  "ts": "2026-12-17T22:07:35Z"
  },
  "zp-60907322": {
-  "score": 50,
-  "brief": "Triplex en Florida a 3 cuadras del tren. Precio total bajo (USD 170k) pero caro por m² cubierto (USD 2.881). Tiene patio de 27m² y terraza, pero está de época (1981) y los 59m² cubiertos en 3 plantas son muy poco funcionales.",
+  "score": 45,
+  "brief": "Triplex de 123 m² en Florida a USD 170.000. Excelente ubicación a 3 cuadras del tren, patio de 27 m² y cochera. En contra: planta baja tipo PH compartido con otros, distribución en 3 pisos con escaleras y terreno implícito caro.",
   "reasons": [
-   "La cercanía al tren (3 cuadras) es excelente, pero la superficie cubierta es muy escasa para el precio solicitado.",
-   "El valor de inversión es bajo: pagás mucho por m² de una construcción vieja y con distribución ineficiente.",
-   "El tercer ambiente en PB parece un garage reconvertido; hay que verificar si figura como habitable en los planos."
+   "Es un PH en complejo compartido con otras unidades (stacked), lo cual choca con su preferencia por evitar propiedades superpuestas.",
+   "La distribución en 3 plantas obliga a subir y bajar escaleras constantemente, restando comodidad diaria.",
+   "El terreno implícito es más caro que el promedio de la zona (USD 1.056/m² frente a los USD 794/m² del entorno), afectando la nota de inversión."
   ],
   "investment": {
    "score": 4,
-   "why": "Pagás USD 2.881 por m² cubierto en una construcción de 45 años, lo cual es excesivo. El valor reside en la ubicación, pero la escasa superficie cubierta y la antigüedad de las instalaciones limitan el potencial de reventa.",
+   "why": "El terreno implícito está sobrepreciado respecto a la zona (USD 1.056 vs ~USD 794/m²), lo que reduce el margen de ganancia futura. Además, al tratarse de un triplex en un complejo compartido, la reventa puede ser más lenta en comparación con una casa independiente.",
    "value_10y_pct": 75,
    "upside": [
-    "Ubicación premium en Florida cerca del tren Mitre",
-    "Sin expensas y apto crédito",
-    "Posibilidad de modernizar y ganar valor estético"
+    "Cerca de la estación de tren Florida y zona residencial consolidada.",
+    "Tiene cochera y un patio de buen tamaño que siempre traccionan demanda.",
+    "Apto crédito, lo que amplía el mercado de posibles compradores al revender."
    ],
    "risks": [
-    "Superficie cubierta muy pequeña para el mercado de casas",
-    "Distribución vertical en 3 plantas que achica el público comprador",
-    "Instalaciones originales de 1981 que requerirán inversión estructural pronto"
+    "Terreno implícito caro para la zona R1.",
+    "Complejo PH compartido con otras unidades que limita la independencia.",
+    "Distribución en tres plantas que puede achicar el universo de compradores futuros."
    ]
   },
   "questions": [
    {
-    "q": "¿Hay alguna otra unidad funcional construida arriba o abajo de este triplex?",
-    "impact": "Si está superpuesto con otra unidad es un descarte automático por tus requisitos obligatorios (-30)"
+    "q": "¿Es un PH al fondo o al frente, y cómo es exactamente el acceso vehicular y peatonal compartido con las otras 3 unidades?",
+    "impact": "si es un PH tipo pasillo o incómodo -12; si es independiente al frente +3"
    },
    {
-    "q": "¿El ambiente de PB (15m²) figura en planos como superficie cubierta habitable?",
-    "impact": "Si no figura, la superficie real cubierta es de solo 44m², bajando mucho el valor (-12)"
+    "q": "¿Pagan algún tipo de expensa ordinaria o extraordinaria para el mantenimiento de las áreas comunes del complejo?",
+    "impact": "si hay expensas altas -5; si no hay expensas +2"
    },
    {
-    "q": "¿En qué estado están las cañerías de agua, gas y el cableado eléctrico?",
-    "impact": "Si son originales de 1981, la reforma necesaria superará los USD 12.000 estimados (-8)"
+    "q": "¿Los planos están totalmente aprobados y coinciden exactamente con los metros cubiertos, semicubiertos y descubiertos actuales?",
+    "impact": "si hay metros sin declarar -8; si está todo al día +3"
    },
    {
-    "q": "¿El acceso desde la calle es totalmente independiente o se comparte portón/pasillo?",
-    "impact": "Si el acceso es por pasillo compartido, pierde puntos de privacidad (-5)"
+    "q": "¿El estado de las cañerías, la instalación eléctrica y el techo (especialmente en la terraza) requiere reemplazo urgente o solo actualización estética?",
+    "impact": "si hay que hacer instalaciones de cero -10; si solo es pintura y detalles +3"
    },
    {
-    "q": "¿El patio de PB recibe sol directo o queda sombreado por la propia construcción?",
-    "impact": "Si es muy oscuro, el valor del patio cae a la mitad (-5)"
+    "q": "¿Qué orientación tiene el patio principal y la terraza, y reciben buen sol directo durante el día?",
+    "impact": "si da a pulmones oscuros o sombras -5; si es luminoso +2"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué se vende la propiedad?",
+    "q": "¿Por qué razón se mudan los actuales propietarios y cuánto tiempo de plazo necesitan para la entrega?",
     "impact": ""
    },
    {
-    "q": "¿Tienen el reglamento de copropiedad y planos de subdivisión disponibles?",
+    "q": "¿El precio publicado es libre de gastos para El Vendedor o se escritura por tracto abreviado?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta menor considerando que hay que actualizar baños y cocina?",
+    "q": "¿Qué artefactos, aires acondicionados o luminarias quedan instalados en la propiedad?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto paga de ABL y ARBA?",
+    "q": "¿Cómo es la convivencia con los vecinos de las otras unidades del complejo?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es la relación con los otros 3 vecinos del lote?",
+    "q": "¿Existe margen de negociación sobre el precio de venta en una oferta contado?",
     "impact": ""
    }
   ],
   "input_key": "881df4439fa6",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:52:00Z"
+  "ts": "2026-12-17T22:07:58Z"
  },
  "zp-60965676": {
-  "score": 52,
-  "brief": "Casa sólida en una planta con jardín de 50m² al noreste, ideal por espacio y privacidad. El precio está USD 10.000 arriba de tu ideal pero es negociable. Lo flojo: el techo de tejas complica ampliar y no hay fotos del jardín.",
+  "score": 53,
+  "brief": "Casa en Olivos de 192 m² totales y 112 cubiertos. Buen precio por m² (USD 1.146), sobre presupuesto por pedir USD 220.000 (tope USD 210.000). Jardín de 50 m² pero sin fotos y techo de tejas sin losa que frena construir arriba.",
   "reasons": [
-   "Es lote propio y no PH, lo que aumenta la libertad y el valor de reventa.",
-   "El techo de tejas sin losa encarece mucho la posibilidad de construir arriba.",
-   "La falta de fotos del jardín es una alerta roja para tu requisito obligatorio."
+   "Baja 3 puntos porque el precio de lista de USD 220.000 excede el límite obligatorio de Tomás (USD 210.000).",
+   "Baja 3 puntos porque el techo de tejas sin losa anula el potencial de construcción en altura que valora Tomás.",
+   "Sube 4 puntos por el excelente valor por m² total y el tamaño del terreno con buen entorno cerca de Paraná."
   ],
   "investment": {
    "score": 6,
-   "why": "El valor del terreno representa casi el 80% del precio, lo que asegura el capital. Aunque el m² de lote está en precio de mercado, la tipología de casa única en lote propio en Olivos siempre tiene alta demanda.",
+   "why": "El terreno implícito está en línea con la zona (USD 904/m²) y el precio por m² cubierto es bajo, pero la imposibilidad de construir arriba por el techo de tejas limita la plusvalía futura.",
    "value_10y_pct": 96,
    "upside": [
-    "Lote propio sin gastos de expensas ni linderos arriba",
-    "Orientación noreste del jardín (luz garantizada)",
-    "Zonificación R2 que permite sumar 80 m² cubiertos"
+    "Precio por m² muy competitivo frente al promedio de la zona",
+    "Buen tamaño de lote de 192 m² con jardín aprovechable",
+    "Entorno residencial tranquilo y consolidado"
    ],
    "risks": [
-    "Depreciación de la construcción de 60 años si no se recicla",
-    "Cercanía a calle Paraná puede afectar la tranquilidad",
-    "Costo de reforma estructural para ganar m² en altura"
+    "Techo de tejas sin losa que impide ampliar hacia arriba",
+    "Cocina y baños de los años 90 requieren inversión inmediata",
+    "Precio de lista por encima del filtro máximo de Tomás"
    ]
   },
   "questions": [
    {
-    "q": "¿Podés enviar fotos del jardín y confirmar si está 100% a nivel del suelo?",
-    "impact": "Si el jardín es más chico o está en desnivel -15"
+    "q": "¿El techo es de tejas sobre estructura de madera sin losa en toda la casa?",
+    "impact": "si es sin losa -5; si tiene losa y permite construir +4"
    },
    {
-    "q": "¿La propiedad cuenta con planos aprobados y es apta crédito?",
-    "impact": "Si no es apta crédito -7; si tiene planos al día +5"
+    "q": "¿Cuál es el precio de cierre real y aceptan USD 210.000?",
+    "impact": "si aceptan USD 210.000 +4; si no bajan de USD 220.000 -3"
    },
    {
-    "q": "¿En qué estado se encuentran las cañerías y la instalación eléctrica?",
-    "impact": "Si son de los años 90 +3; si son originales de hace 60 años -8"
+    "q": "¿El jardín de 50 m² es propio, libre y está a nivel del suelo?",
+    "impact": "si no es como dice -5; si es correcto +2"
    },
    {
-    "q": "¿El techo de tejas tuvo mantenimiento reciente o presenta filtraciones?",
-    "impact": "Si hay humedad de techos -10"
+    "q": "¿Los planos están aprobados y la propiedad es apta crédito hipotecario?",
+    "impact": "si hay planos desactualizados -4; si está todo al día +2"
    },
    {
-    "q": "¿Cuál es el estado real de los pisos de parquet bajo las alfombras o cerámicos?",
-    "impact": "Si están para pulir y usar +3"
+    "q": "¿Cómo está el estado general de los techos y las cañerías?",
+    "impact": "si hay humedades o filtraciones -6; si está impecable +2"
+   },
+   {
+    "q": "¿Qué tan transitada es la calle José María Paz en ese tramo?",
+    "impact": "si hay mucho ruido de tráfico -3; si es muy tranquila +2"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Cuál es el motivo de la venta y qué tan apurados están?",
+    "q": "¿Por qué motivo se mudan los propietarios actuales?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta en el orden de los USD 200.000?",
+    "q": "¿Qué artefactos o elementos fijos se quedan en la propiedad?",
     "impact": ""
    },
    {
-    "q": "¿Tienen ya definida la propiedad a la que se mudan (reubicación)?",
+    "q": "¿Cuáles son los gastos aproximados de ABL y ARBA?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es el flujo de tránsito y ruido por la cercanía a Paraná?",
+    "q": "¿Tienen escritura y tracto abreviado listo para escriturar?",
     "impact": ""
    },
    {
-    "q": "¿Qué construcciones hay en los lotes linderos (hay edificios cerca)?",
+    "q": "¿Hay deudas de impuestos o expensas que afecten la venta?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuál es el plazo estimado que necesitan para la entrega de posesión?",
     "impact": ""
    }
   ],
-  "input_key": "1ca5ae19006e",
-  "model": "gemini-3-flash-preview",
+  "input_key": "cc69063f4851",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:52:18Z"
+  "ts": "2026-12-17T22:07:47Z"
  },
  "tk-14347195": {
-  "score": 58,
-  "brief": "PH tipo casita con entrada independiente en ubicación inmejorable de Florida. El precio es muy competitivo (USD 150k), pero los 51 m² cubiertos son escasos para 3 ambientes. Gran potencial para ampliar en la terraza y ganar valor.",
+  "score": 51,
+  "brief": "PH al frente en Florida a USD 150.000 con 111 m² tot (51 cub), entrada independiente y gran terraza. Patio chico y humedad visible. Buena ubicación a 5 cuadras de Maipú.",
   "reasons": [
-   "Entrada independiente directa desde la calle, cumpliendo el requisito de evitar pasillos y unidades superpuestas (+10 puntos)",
-   "Ubicación estratégica a 5 cuadras de Maipú y 4 del tren, en el corazón de Florida (+5 puntos)",
-   "Potencial de valorización real mediante la construcción en la terraza propia, compensando los pocos m² cubiertos actuales (+5 puntos)"
+   "Excelente precio de USD 1.355/m² total y por debajo del tope de Tomás, dejando margen para los USD 12.000 de refacción.",
+   "Tiene entrada independiente directa a la calle, evitando el filtro negativo de pasillos o unidades superpuestas.",
+   "El espacio exterior principal es la terraza ya que el patio en planta baja es pequeño (12 m²)."
   ],
   "investment": {
-   "score": 7,
-   "why": "El valor del terreno implícito (USD 1.295/m²) es alto, pero la independencia y la terraza propia permiten duplicar la superficie cubierta por USD 1.480/m², creando un activo de 90m² que en esta zona supera los USD 240k. Es una inversión de 'valor agregado' más que de renta pasiva.",
-   "value_10y_pct": 85,
+   "score": 5,
+   "why": "El precio de compra de USD 150.000 es razonable para la zona y deja margen de mejora, pero el terreno implícito está algo por encima de la media de la zona y la construcción de 45 años requiere inversión inmediata en mantenimiento.",
+   "value_10y_pct": 73,
    "upside": [
-    "Posibilidad de ampliar m² cubiertos en planta alta con planos aprobados",
-    "Ubicación de alta demanda y baja rotación en Florida Este",
-    "Sin gastos de expensas al ser entrada independiente"
+    "Entrada independiente desde la calle que le da aspecto de casa.",
+    "Gran terraza propia con potencial de aprovechamiento o ampliación futura.",
+    "Precio de entrada bajo por m² total."
    ],
    "risks": [
-    "Costo de reforma inicial de USD 12.000 para resolver humedades visibles",
-    "Superficie cubierta actual muy ajustada que limita el mercado de reventa inmediato",
-    "Riesgo de que los planos no coincidan con la realidad, dificultando el crédito"
+    "Terreno implícito superior al promedio de la zona.",
+    "Patio en planta baja muy chico, lo que limita a ciertos compradores.",
+    "Problemas de humedad visibles que requieren gasto correctivo."
    ]
   },
   "questions": [
    {
-    "q": "¿Los planos están actualizados y reflejan la terraza y el patio actual?",
-    "impact": "Si no coinciden, se cae la posibilidad de crédito y complica ampliar (-12 puntos)"
+    "q": "¿Los planos están totalmente aprobados y coinciden con los 51 m² cubiertos y la superficie de la terraza?",
+    "impact": "si hay metros sin declarar o planos rechazados -5; si está todo al día y apto crédito +3"
    },
    {
-    "q": "¿La humedad en los techos es por filtración de la terraza o falta de mantenimiento?",
-    "impact": "Si es estructural o requiere impermeabilizar toda la terraza (-7 puntos)"
+    "q": "¿Cuál es el origen de las manchas de humedad y descascaramientos visibles en los techos?",
+    "impact": "si es humedad de cimientos o filtración grave de terraza -8; si es condensación fácil de resolver +2"
    },
    {
-    "q": "¿Qué hay debajo de los pisos de goma EVA en los dormitorios?",
-    "impact": "Si el parquet original está destruido o hay humedad de cimientos (-5 puntos)"
+    "q": "¿Se pagan expensas o algún gasto de mantenimiento compartido con el PH de atrás?",
+    "impact": "si hay expensas altas o conflictos por el lote compartido -4; si es totalmente independiente 0"
    },
    {
-    "q": "¿Es apto crédito bancario?",
-    "impact": "Fundamental para la reventa de Tomás (+6 puntos si lo es)"
+    "q": "¿La propiedad es apta para ser comprada mediante crédito hipotecario?",
+    "impact": "si es apto crédito +4; si no lo es -3"
    },
    {
-    "q": "¿Cuál es el estado de las cañerías de agua y gas (originales de hace 45 años)?",
-    "impact": "Si hay que cambiarlas íntegramente, la reforma sube USD 5.000 (-5 puntos)"
+    "q": "¿Qué orientación tiene el living y la terraza, y cómo reciben el sol directo?",
+    "impact": "si es norte/este luminoso +2; si es sur oscuro -3"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué motivo decidieron vender la propiedad?",
+    "q": "¿Por qué motivo se mudan los actuales propietarios?",
     "impact": ""
    },
    {
-    "q": "¿Cuántas unidades integran el PH y cómo es la relación con los vecinos?",
+    "q": "¿Qué margen de negociación hay sobre el precio de publicación en operaciones al contado?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta agresiva de contado considerando el estado de los techos?",
+    "q": "¿Qué artefactos o mobiliario quedan en la propiedad al momento de la entrega?",
     "impact": ""
    },
    {
-    "q": "¿Tienen ya un presupuesto para la reparación de las humedades?",
+    "q": "¿Cuáles son los plazos previstos para la escritura y la entrega de la posesión?",
     "impact": ""
    },
    {
-    "q": "¿La propiedad está desocupada o supeditada a reubicación?",
+    "q": "¿Cómo es la convivencia con los vecinos de la unidad funcional del fondo?",
+    "impact": ""
+   },
+   {
+    "q": "¿A cuánto ascienden los impuestos municipales (ABL) y ARBA actuales?",
     "impact": ""
    }
   ],
   "input_key": "0164ad565d4e",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:52:33Z"
+  "ts": "2026-12-17T22:08:11Z"
  },
  "zp-60976865": {
   "score": 54,
@@ -32812,148 +32880,158 @@
   "ts": "2026-12-17T21:55:45Z"
  },
  "ml-MLA4331425878": {
-  "score": 42,
-  "brief": "PH de 180k con 4 dormitorios y baños reciclados, pero al límite de tu zona (14.7 cuadras de Maipú). Lo peor: no es apto crédito por planos desactualizados y el patio es un aire y luz de apenas 12m², insuficiente para lo que buscás.",
+  "score": 52,
+  "brief": "PH 5 amb en Olivos a USD 1.059/m² ($180.000), 117 m² cub y 170 m² tot. Excelente precio por m² y baños reciclados, pero los planos desactualizados traban el crédito y comparte medidor de agua.",
   "reasons": [
-   "Ubicación en el límite extremo de tolerancia (15 cuadras), lo que afecta la comodidad y el valor de reventa.",
-   "No apto crédito por planos sin actualizar, un riesgo alto para la inversión y una traba para salir a vender después.",
-   "El patio es excesivamente chico (12m²) para una propiedad de 5 ambientes, incumpliendo casi el espíritu de tu pedido."
+   "El algoritmo penalizó fuertemente por no ser apto crédito debido a planos desactualizados, pero el precio de USD 180.000 y USD 1.059/m² compensa ampliamente para una compra en efectivo.",
+   "La ubicación está al límite de lo pedido (15 cuadras de Maipú), pero el puntaje de inversión de 6/10 sostiene una suba general respecto al cálculo inicial."
   ],
   "investment": {
-   "score": 4,
-   "why": "Pagás el m² de tierra un 50% más caro que el promedio de la zona (USD 448 vs 295) debido a las reformas recientes. Al no tener planos al día y estar lejos del tren, perdés al público de crédito hipotecario y al que busca movilidad.",
+   "score": 6,
+   "why": "El precio por m² total es muy competitivo (USD 1.059) frente a la zona, aunque el terreno implícito está algo por encima de la media del barrio. Con una inversión baja en pintura y detalles, retiene buen valor de reventa por la superficie.",
    "value_10y_pct": 76,
    "upside": [
-    "Instalaciones de agua y luz hechas a nuevo hace menos de 10 años",
-    "Sin expensas y con entradas independientes por planta",
-    "Precio total por debajo de los USD 200.000 para 4 dormitorios en Olivos"
+    "Precio por m² muy por debajo del promedio zonal",
+    "Instalaciones de plomería y electricidad renovadas en gran parte",
+    "Amplia superficie total de 170 m² con 5 ambientes"
    ],
    "risks": [
-    "Planos desactualizados: costo y tiempo de regularización inciertos",
-    "Baja demanda futura por la distancia a centros de transporte",
-    "Medidor de agua compartido, posible foco de conflictos con el vecino"
+    "Planos desactualizados que complican una futura venta con crédito",
+    "Medidor de agua compartido con la otra unidad funcional",
+    "Terreno implícito ligeramente sobre el promedio del entorno"
    ]
   },
   "questions": [
    {
-    "q": "¿Cuáles son las medidas exactas del patio de planta baja?",
-    "impact": "Si es un pulmón de menos de 10m² -8; si es un patio funcional de +20m² +10"
+    "q": "¿Los planos están aprobados con las superficies actuales o hay metros sin declarar?",
+    "impact": "si hay grandes superficies sin declarar -8; si están listos para escriturar +5"
    },
    {
-    "q": "¿Qué superficie no está declarada en los planos?",
-    "impact": "Si la planta alta es toda clandestina -15; si es solo un alero o cierre menor -3"
+    "q": "¿El patio de planta baja es propio y exclusivo o es un espacio común/aire y luz?",
+    "impact": "si es espacio común o muy chico -6; si es patio propio de 12 m² o más +3"
    },
    {
-    "q": "¿Es posible independizar el medidor de agua?",
-    "impact": "Si es simple +2; si requiere obra mayor en la vereda -3"
+    "q": "¿Cómo es el sistema del medidor de agua compartido y se puede subdividir?",
+    "impact": "si trae problemas con el vecino -4; si está normalizado 0"
    },
    {
-    "q": "¿Cómo es el estado de los techos y la membrana de la terraza?",
-    "impact": "Si hay filtraciones hacia la planta baja -10; si está impecable +3"
+    "q": "¿Se puede tramitar un plano conforme a obra para hacerlo apto crédito?",
+    "impact": "si el vendedor se encarga o es fácil de regularizar +4; si es imposible -5"
    },
    {
-    "q": "¿Qué hay en el lote lindero al patio?",
-    "impact": "Si hay un edificio o pared alta que quita luz -5; si es pulmón de manzana abierto +4"
+    "q": "¿Hay filtraciones o humedad en la planta alta o en los techos de la terraza?",
+    "impact": "si requiere impermeabilización mayor -5; si está impecable +2"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué decidieron no actualizar los planos al hacer las reformas?",
+    "q": "¿Por qué razón se mudan los propietarios actuales?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el motivo de la venta?",
+    "q": "¿Qué muebles o artefactos quedan incluidos en el precio?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta agresiva de contado considerando que no es apto crédito?",
+    "q": "¿Cuáles son los gastos mensuales aproximados de ABL y municipalidad?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es la relación con el vecino del PH con el que comparten agua?",
+    "q": "¿Escuchan ofertas de contado por debajo de los USD 180.000?",
     "impact": ""
    },
    {
-    "q": "¿Tienen presupuesto o informe de un agrimensor para regularizar los planos?",
+    "q": "¿Cómo es la convivencia con la otra unidad funcional del lote?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuál es el plazo estimado para la escritura y la entrega de la posesión?",
     "impact": ""
    }
   ],
   "input_key": "3926ac3489e8",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:56:04Z"
+  "ts": "2026-12-17T22:09:13Z"
  },
  "zp-60882673": {
-  "score": 39,
-  "brief": "Lindo depto, pero los números no cierran. El precio de USD 240.000 no incluye cochera (+30k) ni terminaciones (+10k), sumando USD 280.000. Está a 9 cuadras del subte (te pasás del límite) y las expensas de $300k son un delirio para reventa.",
+  "score": 45,
+  "brief": "Depto a estrenar en Palermo con 95 m² totales, gran balcón con parrilla y vista abierta. Lo malo: pide USD 240k y la cochera se paga aparte a USD 30k, llevando el total a USD 270k, pasando tu tope de 240k. El subte B queda lejos (8 cuadras).",
   "reasons": [
-   "Presupuesto real: Con cochera y equipamiento básico (alacenas, placards) se va a USD 280.000, excediendo tu límite de 240k.",
-   "Ubicación: Está a casi 9 cuadras del subte B, fuera de tu rango máximo de 7 cuadras.",
-   "Costo de mantenimiento: Expensas de $300.000 en un edificio nuevo sin grandes servicios son un riesgo alto para la inversión."
+   "El precio de lista de USD 240.000 ya toca tu límite negociable y la cochera se cobra aparte a USD 30.000, elevando el costo real fuera de presupuesto.",
+   "El subte B (Medrano) está a más de 8 cuadras, lo cual no cumple con tu preferencia de estar entre 1 y 7 cuadras.",
+   "Es un edificio a estrenar que requiere una inversión extra de unos USD 10.000 para equiparlo (luces, aires, placares, alacenas)."
   ],
   "investment": {
    "score": 4,
-   "why": "El costo real terminado con cochera llega a USD 3.500/m², por encima del promedio de la zona. Las expensas de USD 300 mensuales destruyen la rentabilidad y espantan compradores futuros.",
-   "value_10y_pct": 90,
+   "why": "Pagar USD 240.000 más USD 30.000 por la cochera opcional da un total de USD 270.000 (aprox. USD 2.840 el m² total), un valor algo elevado para la zona y por encima de tu presupuesto máximo. Además, al ser a estrenar sin cochera incluida, la liquidez y el retorno inicial se resienten.",
+   "value_10y_pct": 105,
    "upside": [
-    "Parrilla propia en balcón terraza",
-    "Vista abierta garantizada al pulmón",
-    "Estética moderna de hormigón visto"
+    "Zona de alta demanda en Palermo (cercano a universidades y hospitales)",
+    "Muy buen balcón terraza con parrilla y vista abierta al contrafrente"
    ],
    "risks": [
-    "Sobreprecio por ser a estrenar",
-    "Expensas desproporcionadas",
-    "Baja liquidez por falta de apto crédito"
+    "Sobreprecio por unidad a estrenar que puede tardar en consolidarse",
+    "Expensas altas sin seguridad 24 hs",
+    "Falta de cochera incluida que castiga la reventa futura"
    ]
   },
   "questions": [
    {
-    "q": "¿El precio de USD 240.000 es negociable sabiendo que hay que invertir USD 10.000 en dejarlo habitable?",
-    "impact": "Si bajan a 210k, el puntaje sube 15 puntos"
+    "q": "¿El precio de USD 240.000 es negociable e incluye algún margen para equipamiento de obra?",
+    "impact": "Suma hasta 5 puntos si aceptan bajar a tu tope de USD 210.000 o incluir parte del equipamiento."
    },
    {
-    "q": "¿Por qué las expensas son tan altas ($300.000) si no tiene seguridad 24hs?",
-    "impact": "Si es un error y son menores, sube 8 puntos"
+    "q": "¿La cochera opcional por USD 30.000 es fija, cubierta y de fácil acceso?",
+    "impact": "Suma 3 puntos si es fija y cubierta, ya que sin cochera propia pierde atractivo de reventa."
    },
    {
-    "q": "¿La cochera de USD 30.000 es fija, cubierta y de fácil maniobra?",
-    "impact": "Si es rotativa o incómoda, baja 5 puntos"
+    "q": "¿Cuál es el monto exacto y actualizado de las expensas y qué amenities incluye el edificio además del SUM?",
+    "impact": "Resta hasta 4 puntos si las expensas reales superan los 300k ARS sin servicios de seguridad."
    },
    {
-    "q": "¿Tienen fecha de posesión inmediata y planos de subdivisión aprobados?",
-    "impact": "Si falta mucho para escriturar, baja 10 puntos"
+    "q": "¿En qué piso exacto está la unidad y cuál es la orientación del contrafrente?",
+    "impact": "Afecta en 2 puntos según la luminosidad real de la tarde."
    },
    {
-    "q": "¿Cuál es la orientación exacta del balcón?",
-    "impact": "Si es Sur, baja 5 puntos por falta de sol directo"
+    "q": "¿Los metros cuadrados del balcón (aprox. 15 m²) están escriturados como descubiertos propios?",
+    "impact": "Afecta en 2 puntos la relación precio por metro cubierto/descubierto."
+   },
+   {
+    "q": "¿El edificio cuenta con final de obra aprobado y se puede escriturar inmediatamente?",
+    "impact": "Suma 2 puntos si está listo para escriturar sin demoras."
    }
   ],
   "general_questions": [
    {
-    "q": "¿Aceptan ofertas agresivas de contado?",
+    "q": "¿Por qué motivo particular vende la desarrolladora o el propietario?",
     "impact": ""
    },
    {
-    "q": "¿Hay alguna obra prevista en los lotes linderos que pueda tapar la vista?",
+    "q": "¿Existen deudas o juicios en contra del consorcio o del desarrollador?",
     "impact": ""
    },
    {
-    "q": "¿Es apto profesional?",
+    "q": "¿Qué porcentaje de unidades ya están habitadas y cuál es el estado del fondo de reserva?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es el sistema de agua caliente y calefacción?",
+    "q": "¿Se aceptan propiedades en parte de pago o financiación directa?",
     "impact": ""
    },
    {
-    "q": "¿Quién es la constructora y qué otros edificios terminaron?",
+    "q": "¿El reglamento de copropiedad permite alquileres temporarios (Airbnb)?",
+    "impact": ""
+   },
+   {
+    "q": "¿Hay obras proyectadas en terrenos linderos que puedan tapar la vista abierta en el futuro?",
     "impact": ""
    }
   ],
   "input_key": "645ed33803e5",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-flash-lite-latest",
   "at": "2026-12-17",
-  "ts": "2026-12-17T21:57:00Z"
+  "ts": "2026-12-17T22:09:44Z"
  },
  "ml-MLA4316938894": {
   "score": 30,

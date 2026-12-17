@@ -41140,8 +41140,8 @@
  },
  "ml-MLA4328746498": {
   "condition": 1,
-  "reform_usd": null,
-  "reform_notes": "No aplica: es un aviso publicitario para comprar sucesiones, no una propiedad real en venta.",
+  "reform_usd": 0,
+  "reform_notes": "No aplica: la publicación es un aviso comercial de compra de sucesiones, no un inmueble real en venta.",
   "patio": "none",
   "patio_m2_est": null,
   "patio_seen": false,
@@ -41156,15 +41156,48 @@
   "highlights": [],
   "red_flags": [
    "No es una propiedad en venta",
-   "Aviso clasificado spam de compra de herencias",
-   "Datos de superficie totalmente ficticios"
+   "Aviso clasificado de compra de herencias/litigios",
+   "Fotos genéricas publicitarias sin inmueble real"
   ],
-  "summary": "Ojo que esto no es una casa a la venta, es un aviso publicitario de alguien que busca comprar sucesiones y partes indivisas.",
+  "summary": "Ojo que esto no es una casa a la venta, es un aviso de alguien que busca comprar sucesiones y partes indivisas.",
   "photos_key": "709f0326a8e4",
   "analyst": "gemini:gemini-flash-latest",
   "analysed_at": "2026-12-17",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-17T21:39:14Z"
+  "ts": "2026-12-17T22:02:57Z"
+ },
+ "zp-60982511": {
+  "condition": 3,
+  "reform_usd": 12000,
+  "reform_notes": "Reparación de humedad cimientos/paredes exteriores, pintura general y actualización de cocina/baño de época.",
+  "patio": "large",
+  "patio_m2_est": 68,
+  "patio_seen": true,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 4,
+  "quiet": 4,
+  "vertical_potential": 1,
+  "apto_credito": null,
+  "highlights": [
+   "Subdivisión por geodesia sin expensas ni consorcio",
+   "68 m2 descubiertos en planta baja con orientación Norte",
+   "Potencial real para construir en planta alta sobre losa"
+  ],
+  "red_flags": [
+   "Humedad de cimiento y descascaramiento visible en muros exteriores",
+   "Instalaciones y terminaciones de época (50 años)",
+   "Gran parte de la superficie descubierta es pasillo lateral angosto"
+  ],
+  "summary": "Es una excelente opción por geodesia en Florida para mudarse ya e ir haciendo reformas graduales, con un lindo patio baldosado y presupuesto de sobra dentro de los USD 20.000.",
+  "photos_key": "ad907655e547",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-17",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-17T22:05:20Z"
  }
 }
