@@ -41293,5 +41293,71 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-18T17:05:23Z"
+ },
+ "zp-60992166": {
+  "condition": 2,
+  "reform_usd": 22000,
+  "reform_notes": "Impermeabilización urgente de terraza para frenar filtraciones, picado de revoques y pintura general, actualización de instalación eléctrica y puesta a punto básica de baño y cocina.",
+  "patio": "medium",
+  "patio_m2_est": 32,
+  "patio_seen": true,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 3,
+  "quiet": 3,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Entrada totalmente independiente al frente",
+   "Patio en PB con mosaicos calcáreos y gran terraza propia de 92 m²",
+   "Excelente tipología antigua con techos altos y pisos de pinotea"
+  ],
+  "red_flags": [
+   "Humedades generalizadas por filtraciones de terraza y medianeras",
+   "Instalaciones sanitarias y eléctricas de época a renovar",
+   "Cocina y baño obsoletos que requieren modernización"
+  ],
+  "summary": "Típico PH de estilo chorizo en Chacarita con patio y terraza soñados, pero con filtraciones y achaques de época que van a dejar el presupuesto de 20.000 dólares muy al límite.",
+  "photos_key": "237b848153d0",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-18",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-18T20:56:50Z"
+ },
+ "zp-60992905": {
+  "condition": 3,
+  "reform_usd": 18000,
+  "reform_notes": "Reciclado completo de cocina y baños, modernización de cañerías e instalación eléctrica, pulido de pinotea y pintura integral.",
+  "patio": "small",
+  "patio_m2_est": 10,
+  "patio_seen": true,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": true,
+  "natural_light": 2,
+  "quiet": 2,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Terraza propia transitable de gran superficie",
+   "Pisos de madera y aberturas de estilo conservados",
+   "Conectividad inmejorable junto a estación Lacroze y Subte B"
+  ],
+  "red_flags": [
+   "El patio de planta baja está techado con cerramiento (sin tierra ni cielo abierto)",
+   "Instalaciones originales de 66 años a renovar por completo",
+   "Ubicado en un nodo de tránsito neurálgico y muy ruidoso"
+  ],
+  "summary": "Tiene una terraza bárbara y entra en el presupuesto de obra, pero el patio de abajo está techado y no ofrece el verde ni el aire que busca la pareja.",
+  "photos_key": "df5ef9287d27",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-18",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-18T20:58:09Z"
  }
 }
