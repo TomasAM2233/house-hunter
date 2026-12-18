@@ -41246,5 +41246,52 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-18T02:40:33Z"
+ },
+ "ml-MLA2404082209": {
+  "condition": 3,
+  "reform_usd": 40000,
+  "reform_notes": "Reciclado integral de cocina, baños en suite y toilette/servicio, reemplazo de pisos flotantes, pintura integral y adecuación de aberturas.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 3,
+  "quiet": 4,
+  "vertical_potential": null,
+  "apto_credito": true,
+  "highlights": [
+   "Planta generosa con dependencia",
+   "Dormitorios en suite",
+   "Tranquilidad al ser contrafrente"
+  ],
+  "red_flags": [
+   "No tiene cochera (requisito excluyente)",
+   "Sin balcón utilizable desde el living (solo dos mínimos en dormitorios)",
+   "Estética anticuada y expensas muy elevadas"
+  ],
+  "summary": "No cumple con los requisitos: no tiene cochera, carece de un balcón social aprovechable y necesita una reforma profunda para quedar moderno.",
+  "modern": 2,
+  "balcony": "small",
+  "balcony_m2_est": 2.0,
+  "view": 2,
+  "view_notes": "Contrafrente bajo (piso 3) a patio interno tipo andaluz con árboles, sin apertura ni visuales largas.",
+  "floor_est": 3,
+  "front": "contrafrente",
+  "garage": false,
+  "amenities": [
+   "seguridad",
+   "baulera",
+   "terraza común"
+  ],
+  "expensas_ars": 450373,
+  "photos_key": "f69fbf2640cd",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-18",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-18T17:05:23Z"
  }
 }
