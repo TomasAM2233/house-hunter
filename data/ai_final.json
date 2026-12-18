@@ -9484,72 +9484,68 @@
   "ts": "2026-11-02T08:29:09Z"
  },
  "zp-59556502": {
-  "score": 52,
-  "brief": "Casa de lote propio en Florida Este, una figurita difícil por este precio. El patio es medio chico y angosto (12 m²), pero compensa con terraza y m² cubiertos. Está a 7 cuadras del tren y 10 de Maipú. Necesita unos USD 12.000 en arreglos.",
+  "score": 43,
+  "brief": "Casa sólida de 123 m² en Florida a 7 cuadras del tren, pero el patio en PB es muy chico (apenas ~12 m²) y pide USD 213.990 (arriba de tu tope de 210.000), requiriendo además USD 12.000 en refacciones.",
   "reasons": [
-   "Es lote propio, no PH, lo que aumenta mucho su valor de reventa y libertad para construir (+10 puntos)",
-   "El patio es muy pequeño para lo que buscás, casi un aire y luz grande (-5 puntos)",
-   "El precio supera tus USD 210.000 ideales, aunque es negociable (-3 puntos)"
+   "Precio de USD 213.990 supera tu presupuesto base y con los USD 12.000 de reformas necesarias trepa a USD 226.000.",
+   "El patio a nivel suelo es diminuto (~12 m², casi un aire y luz); la terraza no compensa tu prioridad de patio.",
+   "Lote propio con FOT 1.0 casi agotado (quedan solo 29 m² libres por normativa), acotando la revalorización."
   ],
   "investment": {
    "score": 5,
-   "why": "Pagás el m² de tierra un 17% arriba del promedio de la zona (USD 1.001 vs USD 852). Al ser lote propio en Florida Este, el valor lo sostiene la escasez de casas individuales bajo los USD 250k, más que el potencial de construcción (FOT 1.0).",
+   "why": "El terreno implícito cotiza a USD 1.001/m² frente a los USD 852/m² de media zonal, pagando sobreprecio por la tierra. Con 123 m² cubiertos sobre un lote de 152 m², el FOT permite construir solo 29 m² más, reduciendo el upside de desarrollo.",
    "value_10y_pct": 82,
    "upside": [
-    "Lote propio en zona de alta demanda",
-    "Posibilidad de ampliar 29 m² adicionales según FOT",
-    "Ubicación en Florida Este, siempre revalorizada"
+    "Ubicación consolidada en Florida Este a 7 cuadras de la estación",
+    "Estructura sólida sobre lote propio que permite refacción sin demoler",
+    "Terraza transitable con potencial para quincho o estudio ligero"
    ],
    "risks": [
-    "Depreciación de la construcción de 55 años",
-    "Precio de compra por encima del valor del terreno puro",
-    "Patio chico que limita el perfil de compradores familiares"
+    "Terreno implícito por encima del valor de reposición de la zona",
+    "Falta de cochera y patio muy chico que reducen la demanda futura de familias",
+    "Construcción de más de 50 años que seguirá depreciándose sin margen de lote"
    ]
   },
   "questions": [
    {
-    "q": "¿Es apto crédito y tiene planos aprobados de la dependencia y el cuarto de terraza?",
-    "impact": "Si no es apto crédito o faltan planos, el valor de reventa cae y el puntaje baja 10 puntos."
+    "q": "¿Cuáles son las medidas exactas del patio en PB y cuántas horas de sol directo recibe?",
+    "impact": "Si es utilizable y supera los 25 m² +4; si es un pasillo sombrío de 12 m² -4"
    },
    {
-    "q": "¿Cuál es el ancho exacto del patio?",
-    "impact": "Si tiene menos de 3 metros de ancho, se siente como un pasillo y resta 5 puntos."
+    "q": "¿Es apta crédito y están todos los m² cubiertos y la terraza asentados en plano?",
+    "impact": "Si está todo 100% en regla y apto crédito +4; si tiene m² sin declarar o sucesión pendiente -7"
    },
    {
-    "q": "¿Hay humedad de cimientos o filtraciones en los techos?",
-    "impact": "Si hay problemas estructurales o de techos, la reforma sube de USD 12k a 20k y resta 8 puntos."
+    "q": "¿Cuál es la causa de la humedad en muros y en qué estado está la impermeabilización de la terraza?",
+    "impact": "Si requiere rehacer techos o aislación de cimientos -6; si es solo pintura vieja +2"
    },
    {
-    "q": "¿Cómo están las instalaciones de luz y gas?",
-    "impact": "Si hay que hacerlas a nuevo, son USD 5.000 extra de inversión y resta 4 puntos."
+    "q": "¿Los propietarios aceptarían una contraoferta por debajo de USD 200.000?",
+    "impact": "Si negocian a USD 195.000 compensando las reformas +6; si el precio es rígido -3"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué se vende la propiedad?",
+    "q": "¿La instalación eléctrica y la de gas están actualizadas según normativa vigente?",
     "impact": ""
    },
    {
-    "q": "¿La sucesión está terminada y lista para escriturar?",
+    "q": "¿Es factible reformar el frente para generar un espacio de guardacoche?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta agresiva cerca de los USD 200.000?",
+    "q": "¿Qué plazos de escrituración y posesión manejan los vendedores?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es el ruido de los vecinos linderos?",
-    "impact": ""
-   },
-   {
-    "q": "¿Qué antigüedad real tienen las cañerías de la cocina?",
+    "q": "¿Cuánto pagan de ABL de Vicente López y ARBA bimestral?",
     "impact": ""
    }
   ],
-  "input_key": "e49b7654192a",
-  "model": "gemini-3-flash-preview",
-  "at": "2026-12-17",
-  "ts": "2026-12-17T21:55:28Z"
+  "input_key": "a27e2049ee17",
+  "model": "gemini-flash-latest",
+  "at": "2026-12-18",
+  "ts": "2026-12-18T01:08:12Z"
  },
  "ap-20581118": {
   "score": 43,
@@ -21512,72 +21508,71 @@
   "ts": "2026-11-13T03:52:30Z"
  },
  "zp-59628759": {
-  "score": 41,
-  "brief": "Casa lote propio con cochera a 3 cuadras del tren Mitre en Florida. Pide USD 227.000 (arriba de tu meta de 210k) y el patio en PB es diminuto (15 m²), volcando el aire libre a la terraza. Requiere USD 15.000 de puesta a punto.",
+  "score": 38,
+  "brief": "Casa en lote propio a 3 cuadras del tren, pero cara (USD 227.000) y con patio diminuto de ~15 m². Requiere USD 15.000 para actualizar baño y cocina. Suma cochera y terraza, pero el lote chico limita la reventa.",
   "reasons": [
-   "La ubicación a 3 cuadras del tren Mitre y ser lote propio con garaje compensan parte del precio elevado.",
-   "El patio en planta baja es de apenas 15 m², un punto muy flojo para tu prioridad de espacio verde al suelo.",
-   "Al precio pedido de USD 227.000 hay que sumar USD 15.000 de reforma, superando el techo deseado sin una negociación firme."
+   "Tener lote propio con cochera y 3 dormitorios a pasos del tren defiende mejor el valor funcional que lo estimado por el algoritmo (+5 puntos)",
+   "El patio de solo 15 m² es casi un pulmón y choca con la búsqueda de verde en una casa (-2 puntos)"
   ],
   "investment": {
    "score": 4,
-   "why": "El terreno implícito cotiza a USD 1.062/m² frente a USD 852/m² de la zona, pagando sobreprecio por una construcción de 50 años. El lote de 144 m² en R2 casi agotó su FOT (quedan ~19 m²), limitando el potencial de desarrollo o reventa a desarrolladores.",
+   "why": "Se paga un terreno implícito de USD 1.062/m² contra USD 852/m² promedio en la zona, con un lote chico de 144 m² y FOT 1.0 casi agotado. Con 50 años encima y USD 15.000 a poner en obra, la depreciación presiona la rentabilidad futura.",
    "value_10y_pct": 77,
    "upside": [
-    "Ser casa sobre lote propio en Florida mantiene demanda constante de familias.",
-    "Excelente conectividad: a 300 metros de la estación Juan B. Justo.",
-    "Permite modernizar cocina y baño dentro de un presupuesto estándar para revalorizar."
+    "Lote propio individual sin copropietarios ni expensas",
+    "Ubicación cómoda a 3 cuadras de la estación Juan B. Justo",
+    "Terraza utilizable para compensar el poco espacio verde"
    ],
    "risks": [
-    "Lote chico (144 m²) que compite en desventaja con casas con jardín real.",
-    "Construcción antigua que perderá valor relativo frente al suelo si no se recicla a fondo.",
-    "Supera los USD 210.000, achicando el mercado comprador a futuro si suben las tasas o cae el crédito."
+    "Patio de apenas 15 m², atípico y castigado en casas de la zona",
+    "Precio de salida de USD 227.000 por encima del presupuesto óptimo",
+    "Potencial constructivo casi nulo por FOT R2"
    ]
   },
   "questions": [
    {
-    "q": "¿Qué medidas exactas y orientación tiene el patio de planta baja?",
-    "impact": "Si tiene más de 25 m² utilizables +5; si son menos de 12 m² o pozo de aire -5"
+    "q": "¿Qué dimensiones exactas y luminosidad real tiene el patio de la planta baja?",
+    "impact": "Si tiene más de 30 m² aprovechables +6; si es un patio interno sombrío de 15 m² o menos -6"
    },
    {
-    "q": "¿El plano municipal refleja los 125 m² cubiertos y la distribución actual?",
-    "impact": "Si está 100% en regla y apto crédito +4; si hay metros clandestinos sin declarar -8"
+    "q": "¿Es apta crédito con planos registrados y coincidentes con lo construido?",
+    "impact": "Si es 100% apta crédito +4; si tiene metros sin declarar o planos desactualizados -7"
    },
    {
-    "q": "¿En qué estado se encuentran cañerías de agua, gas y tablero eléctrico?",
-    "impact": "Si fueron renovadas recientemente +5; si son originales de 50 años -6 por mayor costo de obra"
+    "q": "¿En qué estado se encuentran las cañerías y la instalación eléctrica?",
+    "impact": "Si fueron renovadas recientemente +5; si son originales de 50 años a cambiar urgente -8"
    },
    {
-    "q": "¿Tienen filtraciones los techos o la losa de la terraza?",
-    "impact": "Si la membrana/cubierta está impecable +3; si hay humedad de cubierta -6"
+    "q": "¿Presenta humedad de cimientos en planta baja o filtraciones bajo la terraza?",
+    "impact": "Si está completamente seca +3; si requiere hidrófugos o tratamiento de cimientos -6"
    },
    {
-    "q": "¿Cuál es el margen de negociación sobre los USD 227.000?",
-    "impact": "Si aceptan oferta cercana a USD 200.000 +8; si no bajan de USD 220.000 -5"
+    "q": "¿Están dispuestos a aceptar una oferta cercana a los USD 200.000?",
+    "impact": "Si aceptan oferta en ese rango +8; si el precio es rígido en USD 227.000 -4"
    }
   ],
   "general_questions": [
    {
-    "q": "¿La propiedad cuenta con título perfecto y sucesión/escritura lista para transferir?",
+    "q": "¿La venta está condicionada a la compra de otra propiedad o está desocupada?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el motivo de venta y cuál es el plazo de entrega requerido?",
+    "q": "¿Cuánto pagan de ABL de Vicente López y ARBA bimestral?",
     "impact": ""
    },
    {
-    "q": "¿Qué monto pagan actualmente de ARBA y tasas municipales de Vicente López?",
+    "q": "¿La terraza cuenta con acceso cómodo por escalera fija y soporta peso para quincho liviano?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es el entorno inmediato y el perfil de los vecinos de la cuadra?",
+    "q": "¿Cuál es el motivo de venta y hace cuánto tiempo está publicada?",
     "impact": ""
    }
   ],
-  "input_key": "dcae31aaedb7",
-  "model": "gemini-3.7-flash",
-  "at": "2026-12-14",
-  "ts": "2026-12-14T03:03:50Z"
+  "input_key": "b13dfbc101bb",
+  "model": "gemini-flash-latest",
+  "at": "2026-12-18",
+  "ts": "2026-12-18T01:09:24Z"
  },
  "ml-MLA4026026394": {
   "score": 41,
@@ -33104,5 +33099,69 @@
   "model": "gemini-3-flash-preview",
   "at": "2026-12-17",
   "ts": "2026-12-17T21:57:51Z"
+ },
+ "zp-60982513": {
+  "score": 41,
+  "brief": "Cumple los requisitos (geodesia independiente, losa para ampliar, patio norte y a 3,7 cdas de Maipú), pero pide USD 240.000 (tu tope) por 80 m² a refaccionar (~USD 12.000). Queda cara frente al mercado para entrar y revender.",
+  "reasons": [
+   "Subdivisión por geodesia con lote independiente y losa libre para construir sin lidiar con consorcio (+7).",
+   "Excelente ubicación a menos de 4 cuadras de Av. Maipú, 5 del tren y patio con buena luz Norte (+5).",
+   "Precio en el techo de USD 240.000 más obra de modernización obligada, dejando escaso margen de reventa."
+  ],
+  "investment": {
+   "score": 4,
+   "why": "Piden USD 240.000 por 80 m² de 50 años en lote de 148 m², implicando un valor de tierra de USD 1.302/m² frente a ~USD 786/m² promedio de la zona. Con refacciones el costo total supera los USD 252.000, comprimiendo la rentabilidad a 10 años.",
+   "value_10y_pct": 64,
+   "upside": [
+    "Subdivisión por geodesia que permite construir en planta alta sin autorización de vecinos",
+    "Ubicación codiciada a 3,7 cuadras de Maipú y estación de tren",
+    "Orientación Norte que valoriza los espacios descubiertos"
+   ],
+   "risks": [
+    "Precio de salida elevado para una propiedad que requiere modernización de cocina, baño y cañerías",
+    "Lote chico donde parte de los 68 m² descubiertos corresponden a circulación lateral",
+    "Ticket total superior a USD 250.000 que reduce el universo de compradores futuros"
+   ]
+  },
+  "questions": [
+   {
+    "q": "¿La subdivisión por geodesia está inscripta con plano de mensura aprobado y escritura apta crédito?",
+    "impact": "Si está 100% en regla y apta crédito +4; si faltan trámites de subdivisión -10"
+   },
+   {
+    "q": "¿La losa soporta estructuralmente construir una segunda planta completa sin refuerzos de cimientos?",
+    "impact": "Si está lista para construir arriba +5; si requiere encadenados y refuerzo -6"
+   },
+   {
+    "q": "¿Cuál es el origen de la humedad y descascaramiento visible en muros perimetrales?",
+    "impact": "Si es solo pintura deteriorada +2; si es humedad ascendente de cimientos -7"
+   },
+   {
+    "q": "¿Qué dimensiones reales y libres tienen el patio de adelante y el del fondo descontando el pasillo?",
+    "impact": "Si el patio del fondo tiene más de 35 m² utilizables +3; si es casi todo pasillo -5"
+   }
+  ],
+  "general_questions": [
+   {
+    "q": "¿Aceptan una oferta agresiva cercana a los USD 210.000 contemplando las reformas a realizar?",
+    "impact": ""
+   },
+   {
+    "q": "¿Las instalaciones de agua, gas y electricidad fueron renovadas o son originales de hace 50 años?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuál es el motivo de venta y qué plazos manejan para la escrituración y posesión?",
+    "impact": ""
+   },
+   {
+    "q": "¿Los 80 m² cubiertos coinciden exactamente con lo registrado en el plano catastral?",
+    "impact": ""
+   }
+  ],
+  "input_key": "170b2e84209e",
+  "model": "gemini-3.7-flash",
+  "at": "2026-12-18",
+  "ts": "2026-12-18T01:11:07Z"
  }
 }
