@@ -21501,71 +21501,68 @@
   "ts": "2026-11-13T03:52:30Z"
  },
  "zp-59628759": {
-  "score": 38,
-  "brief": "Casa en lote propio a 3 cuadras del tren, pero cara (USD 227.000) y con patio diminuto de ~15 m². Requiere USD 15.000 para actualizar baño y cocina. Suma cochera y terraza, pero el lote chico limita la reventa.",
+  "score": 40,
+  "brief": "Casa en lote propio a 3 cuadras del tren, con garage y terraza. En contra: supera tu presupuesto base (USD 227.000 + 15k de obra), el patio es diminuto (~15 m²) y el terreno implícito está caro para la zona.",
   "reasons": [
-   "Tener lote propio con cochera y 3 dormitorios a pasos del tren defiende mejor el valor funcional que lo estimado por el algoritmo (+5 puntos)",
-   "El patio de solo 15 m² es casi un pulmón y choca con la búsqueda de verde en una casa (-2 puntos)"
+   "Patio en planta baja muy chico (~15 m²), apenas suficiente según tu requisito prioritario de jardín.",
+   "Precio inicial por encima de USD 210.000 sumado a USD 15.000 necesarios para actualizar cocina y baño.",
+   "Lote propio con garage y buena luz a 3 cuadras del tren Mitre compensa parcialmente los puntos flojos."
   ],
   "investment": {
    "score": 4,
-   "why": "Se paga un terreno implícito de USD 1.062/m² contra USD 852/m² promedio en la zona, con un lote chico de 144 m² y FOT 1.0 casi agotado. Con 50 años encima y USD 15.000 a poner en obra, la depreciación presiona la rentabilidad futura.",
+   "why": "El terreno implícito cotiza a USD 1.062/m² frente a un promedio zonal de USD 852/m². Al tener 50 años y estar el FOT casi agotado (solo restan ~19 m² construibles), la depreciación constructiva reduce la retención de valor a 10 años al 77% sin un margen claro de revalorización.",
    "value_10y_pct": 77,
    "upside": [
-    "Lote propio individual sin copropietarios ni expensas",
-    "Ubicación cómoda a 3 cuadras de la estación Juan B. Justo",
-    "Terraza utilizable para compensar el poco espacio verde"
+    "Lote propio sin expensas ni servidumbres de PH.",
+    "Excelente conectividad a 300 metros de estación Juan B. Justo.",
+    "Terraza transitable con potencial para quincho liviano."
    ],
    "risks": [
-    "Patio de apenas 15 m², atípico y castigado en casas de la zona",
-    "Precio de salida de USD 227.000 por encima del presupuesto óptimo",
-    "Potencial constructivo casi nulo por FOT R2"
+    "Terreno sobrevaluado respecto a los comparables del barrio.",
+    "FOT casi al tope: nulo margen para ampliar metros vendibles en planta.",
+    "Poco espacio descubierto en PB, factor que penaliza reventa en casas familiares."
    ]
   },
   "questions": [
    {
-    "q": "¿Qué dimensiones exactas y luminosidad real tiene el patio de la planta baja?",
-    "impact": "Si tiene más de 30 m² aprovechables +6; si es un patio interno sombrío de 15 m² o menos -6"
+    "q": "¿El patio en planta baja tiene realmente solo 15 m² o hay más jardín no visible?",
+    "impact": "Si tiene más de 30 m² verdes +6; si es un patio interno chico de 15 m² o menos se mantiene."
    },
    {
-    "q": "¿Es apta crédito con planos registrados y coincidentes con lo construido?",
-    "impact": "Si es 100% apta crédito +4; si tiene metros sin declarar o planos desactualizados -7"
+    "q": "¿La propiedad tiene planos municipales aprobados y es apta crédito bancario?",
+    "impact": "Si está 100% apta crédito +4; si faltan planos o no es apta -8."
    },
    {
-    "q": "¿En qué estado se encuentran las cañerías y la instalación eléctrica?",
-    "impact": "Si fueron renovadas recientemente +5; si son originales de 50 años a cambiar urgente -8"
+    "q": "¿Qué estado real tienen cañerías de agua, gas y tablero eléctrico?",
+    "impact": "Si están renovadas +5; si hay que hacerlas a nuevo -6 por sumar costo a la reforma."
    },
    {
-    "q": "¿Presenta humedad de cimientos en planta baja o filtraciones bajo la terraza?",
-    "impact": "Si está completamente seca +3; si requiere hidrófugos o tratamiento de cimientos -6"
-   },
-   {
-    "q": "¿Están dispuestos a aceptar una oferta cercana a los USD 200.000?",
-    "impact": "Si aceptan oferta en ese rango +8; si el precio es rígido en USD 227.000 -4"
+    "q": "¿Hay filtraciones o humedad en techos o medianeras de la planta baja?",
+    "impact": "Si requiere impermeabilización mayor -5; si está seca +2."
    }
   ],
   "general_questions": [
    {
-    "q": "¿La venta está condicionada a la compra de otra propiedad o está desocupada?",
+    "q": "¿Cuál es el margen de negociación real sobre los USD 227.000?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto pagan de ABL de Vicente López y ARBA bimestral?",
+    "q": "¿El inmueble está desocupado o la venta está condicionada a una reubicación?",
     "impact": ""
    },
    {
-    "q": "¿La terraza cuenta con acceso cómodo por escalera fija y soporta peso para quincho liviano?",
+    "q": "¿Qué orientación cardinal exacta tiene el patio trasero?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el motivo de venta y hace cuánto tiempo está publicada?",
+    "q": "¿Cuánto abonan de ARBA y tasas municipales de Vicente López?",
     "impact": ""
    }
   ],
-  "input_key": "b13dfbc101bb",
+  "input_key": "83d3a73d4cf6",
   "model": "gemini-flash-latest",
-  "at": "2026-12-18",
-  "ts": "2026-12-18T01:09:24Z"
+  "at": "2026-12-19",
+  "ts": "2026-12-19T22:40:51Z"
  },
  "ml-MLA4026026394": {
   "score": 41,
@@ -26362,68 +26359,68 @@
   "ts": "2026-11-21T04:32:20Z"
  },
  "zp-60743618": {
-  "score": 45,
-  "brief": "PH de 133 m² totales (95 cubiertos) en Olivos a USD 220.000. Supera el precio ideal pero incluye cochera, 50 m² de jardín y terraza. Está sobre presupuesto y el terreno implícito es caro frente a la zona.",
+  "score": 48,
+  "brief": "PH en Olivos a 12 cuadras de Maipú. Destaca por su jardín propio de 50 m² con verde y cochera. Piden USD 220.000 (supera el ideal de 210.000) y requiere USD 15.000 de reforma en cocina/baños. No figura como apto crédito.",
   "reasons": [
-   "El precio de USD 220.000 supera ligeramente el límite estricto de Tomás (USD 210.000), aunque es negociable.",
-   "El análisis de inversión muestra un terreno implícito alto (USD 1.338/m²) en comparación con el promedio de la zona.",
-   "La ubicación está a 12 cuadras de Maipú, en el límite de la distancia tolerada por sus preferencias."
+   "El jardín verde de 50 m² con cochera en Olivos aporta más valor cotidiano del que ponderó el algoritmo (+12 pts)",
+   "El precio de USD 220.000 es negociable dentro del margen aceptable, aunque requiere USD 15.000 de actualización (+5 pts)",
+   "La distancia a Maipú (12,4 cuadras) y la falta de confirmación de apto crédito limitan la apreciación (+2 pts)"
   ],
   "investment": {
    "score": 4,
-   "why": "El terreno implícito resulta caro (USD 1.338/m²) frente a los valores de la zona (~USD 693/m²), lo que castiga la rentabilidad a largo plazo. Sin embargo, cuenta con un gran jardín propio y cochera, elementos muy cotizados en Olivos que sostienen razonablemente bien la reventa.",
-   "value_10y_pct": 61,
+   "why": "El terreno implícito (USD 1.338/m²) está por encima del promedio de la zona (USD 693/m²) al ser un lote compartido de PH. Al tener 37 años y requerir USD 15.000 de reformas, la construcción se deprecia rápido. Su valor proyectado a 10 años ronda el 62% del precio pedido hoy.",
+   "value_10y_pct": 62,
    "upside": [
-    "Gran jardín propio de 50 m² y terraza con parrilla en Olivos.",
-    "Cochera propia, un diferencial escaso para este tipo de propiedades.",
-    "Demanda sostenida en la zona para propiedades con verde."
+    "Jardín propio arbolado de 50 m² con cochera en zona residencial de Olivos",
+    "Posibilidad de optimizar la terraza propia e integrar espacios en planta alta",
+    "Margen para negociar el precio de lista de USD 220.000"
    ],
    "risks": [
-    "Precio de publicación por encima del tope ideal de Tomás.",
-    "Terreno implícito pagado por encima del promedio del entorno.",
-    "Antigüedad de 37 años que requerirá mantenimiento general además de la reforma."
+    "Sobreprecio por m² de terreno implícito en comparación con el mercado local",
+    "Gastos de reciclado total de cocina, baños e instalaciones (USD 15.000)",
+    "No ser apto crédito reduce la liquidez de reventa"
    ]
   },
   "questions": [
    {
-    "q": "¿El precio de USD 220.000 es negociable o escuchan ofertas de contado por debajo?",
-    "impact": "si aceptan bajar a USD 210.000 o menos +5; si no bajan -3"
+    "q": "¿Es apto crédito bancario y cuenta con los planos de subdivisión al día?",
+    "impact": "Si es apto crédito +6 pts; si no lo es -3 pts"
    },
    {
-    "q": "¿El PH es completamente independiente o comparte espacios comunes y gastos con otras unidades?",
-    "impact": "si es totalmente independiente sin expensas +3; si hay expensas altas o conflictos de lote -5"
+    "q": "¿Cuál es la distribución exacta en PB y si el jardín es 100% propio por reglamento?",
+    "impact": "Si el jardín es exclusivo en escritura +4 pts; si es espacio común de uso exclusivo sin aclarar -6 pts"
    },
    {
-    "q": "¿Los planos están totalmente aprobados y al día para escriturar de forma inmediata?",
-    "impact": "si está todo en regla y apto crédito +3; si hay metros sin declarar -8"
+    "q": "¿En qué estado están las cañerías, electricidad y el techo de la planta alta?",
+    "impact": "Si están hechos a nuevo +5 pts; si hay que cambiarlos de cero -8 pts"
    },
    {
-    "q": "¿Cuál es el estado real de las cañerías, la instalación eléctrica y el techo de la planta alta?",
-    "impact": "si hay que hacer instalaciones de cero -7; si está reciclado o sano +3"
+    "q": "¿Hay filtraciones o problemas de humedad por la silla salvaescaleras o antigüedad?",
+    "impact": "Si no hay humedad +3 pts; si hay humedad estructural -10 pts"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué motivo se mudan los propietarios actuales?",
+    "q": "¿Paga expensas o gastos compartidos con la otra unidad?",
     "impact": ""
    },
    {
-    "q": "¿Qué artefactos o mobiliario quedan en la propiedad al momento de la venta?",
+    "q": "¿Cuál es el motivo de la venta y qué plazo de entrega manejan?",
     "impact": ""
    },
    {
-    "q": "¿Cuáles son los montos aproximados de ABL y ARBA?",
+    "q": "¿Aceptan una oferta formal por USD 200.000?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto demoran los propietarios en concretar la mudanza una vez realizada la reserva?",
+    "q": "¿Cómo es la relación y delimitación con el resto de los PHs del lote?",
     "impact": ""
    }
   ],
-  "input_key": "7a31d0fed745",
-  "model": "gemini-flash-lite-latest",
-  "at": "2026-12-18",
-  "ts": "2026-12-18T07:27:33Z"
+  "input_key": "b019eac45ba6",
+  "model": "gemini-3.6-flash",
+  "at": "2026-12-19",
+  "ts": "2026-12-19T22:43:36Z"
  },
  "ml-MLA2268835311": {
   "score": 34,
