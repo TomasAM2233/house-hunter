@@ -29118,71 +29118,68 @@
   "ts": "2026-12-05T11:22:30Z"
  },
  "zp-60606874": {
-  "score": 62,
-  "brief": "Excelente precio de USD 179.000 (USD 2.131/m²) con cochera cubierta en Barrio Norte. En contra: primer piso al frente ruidoso, sin vista despejada, expensas de $394.000 y no apto crédito. Subte D a 7 cuadras.",
+  "score": 53,
+  "brief": "Muy buen precio (USD 179.000) por 84 m² con cochera en Palermo, pero al ser 1° piso al frente no cumple la 'buena vista' requerida y suma ruido urbano. Además, las expensas son pesadas ($395.000).",
   "reasons": [
-   "Bajo por piso 1 al frente sobre calle transitada, con vista urbana encajonada y potencial ruido.",
-   "Expensas elevadas (~$394.000 ARS) que restan atractivo tanto para renta como para reventa.",
-   "No apto crédito, recortando demanda compradora."
+   "Es 1° piso al frente, incumpliendo el requisito obligatorio de buena vista y sumando riesgo de ruido.",
+   "Expensas elevadas (~$395.000/mes) que castigan la renta y recortan candidatos a reventa.",
+   "Excelente valor de compra (USD 2.131/m² con cochera incluida frente a USD 2.766 de la zona)."
   ],
   "investment": {
-   "score": 8,
-   "why": "Precio de USD 179.000 (USD 2.131/m²) con cochera cubierta en Palermo/Barrio Norte está 23% abajo de la media zonal (USD 2.766/m²). La cochera suma unos USD 20.000-25.000 de valor clave en la zona.",
-   "value_10y_pct": 115,
+   "score": 7,
+   "why": "A USD 2.131/m² está 23% abajo del promedio barrial (USD 2.766/m²), con cochera propia que vale USD 20.000 en la zona. El primer piso al frente y expensas de $395.000 frenan la liquidez, pero el precio de entrada es muy defensivo.",
+   "value_10y_pct": 120,
    "upside": [
-    "Cochera propia cubierta en zona con altísimo déficit de estacionamiento",
-    "Precio/m² competitivo con buen margen de resguardo de capital",
-    "Barrio de alta liquidez para alquiler a largo plazo o temporal"
+    "Precio por m² con cochera muy competitivo para el límite Palermo/Barrio Norte",
+    "Demanda de alquiler permanente o temporario alta en la zona si se moderniza",
+    "Cochera cubierta fija que defiende el valor de reventa"
    ],
    "risks": [
-    "Expensas altas que licúan la rentabilidad nola de alquiler",
-    "Piso 1 al frente con menor apreciación relativa que pisos altos"
+    "Piso bajo sobre calle transitada con vista limitada a edificios enfrente",
+    "Expensas de casi $400k que comen rentabilidad de alquiler",
+    "No apto crédito, lo que achica el universo comprador a futuro"
    ]
   },
   "questions": [
    {
-    "q": "¿La cochera es fija, cubierta y de fácil maniobra, o es espacio guardacoches / rotativa?",
-    "impact": "Si es espacio guardacoches o incómoda resta 5 a 8 puntos"
+    "q": "¿La cochera es fija y cubierta o es espacio guardacoche rotativo?",
+    "impact": "+3 puntos si es fija cubierta de fácil maniobra; -8 si es móvil o rotativa"
    },
    {
-    "q": "¿Cuál es el nivel de ruido real en el living y dormitorios en horario pico al ser piso 1 al frente?",
-    "impact": "Si el ruido es elevado resta 5 puntos"
+    "q": "¿Cómo es el nivel de ruido y la luz efectiva en el living y dormitorios al ser primer piso?",
+    "impact": "-6 puntos si resulta ruidoso u oscuro; +3 si tiene doble vidrio y buena luz"
    },
    {
-    "q": "¿Las expensas de $394.000 incluyen extraordinarias o corresponden a liquidación ordinaria habitual?",
-    "impact": "Si son ordinarias puras resta 3 puntos por costo mensual elevado"
+    "q": "¿El espacio exterior es balcón corrido a la calle, patio de aire y luz, o ambos?",
+    "impact": "-5 puntos si no tiene balcón al frente; +4 si suma patio privado aprovechable"
    },
    {
-    "q": "¿Qué superficie exacta tiene el patio/balcón y cuál es su orientación e iluminación natural?",
-    "impact": "Patio amplio y aprovechable suma 3 puntos; si es oscuro resta 3"
-   },
-   {
-    "q": "¿Existe posibilidad real de tramitar el apto crédito o es por un tema de escrituración/reglamento rígido?",
-    "impact": "Si es apto crédito suma 3 puntos"
+    "q": "¿Cuál es la composición real de las expensas ($394.000) y cuánto corresponde a extraordinarias?",
+    "impact": "+4 puntos si más de $100.000 son extraordinarias transitorias; -4 si son ordinarias puras"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Motivo de venta y si aceptan una contraoferta agresiva pago contado?",
+    "q": "¿Hay obras estructurales previstas en el edificio (cañerías, gas, fachadas)?",
     "impact": ""
    },
    {
-    "q": "¿El edificio tiene liquidación de expensas al día y no posee deudas acumuladas?",
+    "q": "¿La baulera y la cochera figuran como unidades complementarias en la escritura?",
     "impact": ""
    },
    {
-    "q": "¿Hay obras de mantenimiento extraordinarias aprobadas o previstas en el consorcio?",
+    "q": "¿Por qué motivo venden y qué margen de contraoferta tienen sobre los USD 179.000?",
     "impact": ""
    },
    {
-    "q": "¿El edificio cuenta con encargado con vivienda o servicio de limpieza contratado?",
+    "q": "¿Qué antigüedad tienen las instalaciones eléctricas y cañerías del departamento?",
     "impact": ""
    }
   ],
-  "input_key": "692119d934dd",
-  "model": "gemini-3.6-flash",
+  "input_key": "7927116d4089",
+  "model": "gemini-flash-latest",
   "at": "2026-12-20",
-  "ts": "2026-12-20T07:15:30Z"
+  "ts": "2026-12-20T16:00:54Z"
  },
  "ml-MLA4235090178": {
   "score": 75,
@@ -33554,5 +33551,69 @@
   "model": "gemini-3.6-flash",
   "at": "2026-12-19",
   "ts": "2026-12-19T20:36:39Z"
+ },
+ "ml-MLA2326745479": {
+  "score": 58,
+  "brief": "Dúplex impecable de 4 amb sin reformas pendientes y con lindo jardín. En contra: supera los USD 210.000, está a casi 14 cuadras de Maipú y el lote de 374 m² parece un error de carga que infla las métricas.",
+  "reasons": [
+   "Precio de USD 221.000 excede el límite ideal de USD 210.000 de Tomás (-4 puntos).",
+   "Los 374 m² totales parecen un error de carga para un dúplex de 90 m² cubiertos (el lote real rondaría 150-180 m²), lo que distorsiona la métrica de inversión (-5 puntos).",
+   "Ubicación al límite del radio deseado: casi 14 cuadras a Maipú y al tren Mitre (-3 puntos)."
+  ],
+  "investment": {
+   "score": 6,
+   "why": "Al tratarse de un dúplex, la superficie de 374 m² informada suele ser del terreno total compartido y no propia, limitando la incidencia real del lote y el potencial constructivo. Sin embargo, su estado impecable y apto crédito aseguran buena liquidez de reventa.",
+   "value_10y_pct": 98,
+   "upside": [
+    "Estado impecable listo para entrar, ahorrando costos y desvíos de obra",
+    "Tipología familiar muy demandada (3 dormitorios, jardín y cochera)",
+    "Apto crédito bancario, ampliando el universo de compradores futuros"
+   ],
+   "risks": [
+    "Superficie de lote y derechos constructivos condicionados al régimen de subdivisión/PH",
+    "Ubicación cercana a Uzal/Panamericana, con menor apreciación que Olivos céntrico",
+    "Un solo baño completo para tres dormitorios en planta alta"
+   ]
+  },
+  "questions": [
+   {
+    "q": "¿Cuáles son las medidas reales del lote propio y cuántos m² corresponden al jardín?",
+    "impact": "Si el lote propio es de 374 m² reales +6; si es un lote estándar de ~150 m² se mantiene el puntaje actual"
+   },
+   {
+    "q": "¿Es subdivisión en PH o lote propio independiente?",
+    "impact": "Si es lote propio independiente +4; si es PH con restricciones constructivas -3"
+   },
+   {
+    "q": "¿Están los planos 100% aprobados y coincide con la superficie declarada para crédito hipotecario?",
+    "impact": "Si no está apto crédito real o faltan planos -8; si está perfecto para escriturar +2"
+   },
+   {
+    "q": "¿Hay espacio técnico para construir un segundo baño completo en planta alta?",
+    "impact": "Si es viable sumar un baño en suite/completo +3; si la distribución lo imposibilita -2"
+   }
+  ],
+  "general_questions": [
+   {
+    "q": "¿Cuál es el motivo de venta y qué margen de negociación existe sobre los USD 221.000?",
+    "impact": ""
+   },
+   {
+    "q": "¿La guardilla y galería del fondo están declaradas en planos?",
+    "impact": ""
+   },
+   {
+    "q": "¿El portón y la pérgola de la cochera invaden línea municipal o están dentro del lote?",
+    "impact": ""
+   },
+   {
+    "q": "¿Tienen definida la propiedad de reemplazo o la operación está condicionada a reubicación?",
+    "impact": ""
+   }
+  ],
+  "input_key": "c241515853aa",
+  "model": "gemini-flash-latest",
+  "at": "2026-12-20",
+  "ts": "2026-12-20T15:59:27Z"
  }
 }
