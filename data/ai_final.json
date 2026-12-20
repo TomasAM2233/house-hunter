@@ -30067,83 +30067,71 @@
   "ts": "2026-12-05T19:50:33Z"
  },
  "zp-59883736": {
-  "score": 28,
-  "brief": "PH en Pb al frente en Palermo de 102 m² tot. (72 cub.) a USD 199.500. Ubicación excelente a 6 cuadras del subte D. Mal negocio por terreno carísimo y sobreprecio. Patio techado precario y humedad.",
+  "score": 32,
+  "brief": "PH al frente en Palermo por USD 199.500. A favor: entrada propia y 102 m² totales (con sótano de 18 m²). En contra: patio de apenas 12 m² hoy techado, a reciclar con humedad visible (86 años) y a 6,6 cuadras del subte D.",
   "reasons": [
-   "Se ajusta ligeramente al subir por estar dentro del presupuesto y en zona muy buscada (Palermo), mejorando la evaluación inicial del algoritmo.",
-   "El puntaje de inversión sigue siendo pésimo por pagar un terreno hiperinflado en PH compartido que destruye el valor a futuro.",
-   "Requiere una reforma importante de USD 15.000 para levantar el estado general de 86 años de antigüedad y quitar cerramientos ilegales."
+   "La ubicación en Palermo Hollywood y la entrada independiente le dan mejor liquidez y valor de reventa que lo estimado por el algoritmo (+7 puntos).",
+   "El valor del m² reciclado en esta zona ronda los USD 2.300, lo que da margen si se compra bajo (+6 puntos)."
   ],
   "investment": {
-   "score": 2,
-   "why": "Se paga un terreno implícito desproporcionado (USD 2.132/m²) para una zona donde vale mucho menos, y la construcción de 86 años está totalmente amortizada. En 10 años se retiene menos de la mitad del valor pagado.",
-   "value_10y_pct": 47,
+   "score": 5,
+   "why": "Estar en Palermo Hollywood al frente sostiene la demanda y permite revender bien una vez reciclado. No obstante, 18 m² son bajo tierra (sótano) y reformar caños e impermeabilizar 86 años de antigüedad superará los USD 20.000, acotando el retorno.",
+   "value_10y_pct": 95,
    "upside": [
-    "Excelente ubicación comercial y residencial en Palermo con alta demanda permanente.",
-    "Superficie total razonable de 102 m² con sótano útil."
+    "Palermo Hollywood sostiene alta demanda para reventa o alquiler",
+    "Entrada independiente al frente sin pasillo común",
+    "Sótano de 18 m² aprovechable como estudio o playroom si está seco"
    ],
    "risks": [
-    "Sobreprecio evidente en el valor del terreno implícito en PH.",
-    "Imposibilidad de construir hacia arriba y antigüedad alta que requerirá mantenimiento constante.",
-    "Patio hoy invadido por cerramientos precarios que restan metros descubiertos reales."
+    "Costos de reciclado imprevistos por instalaciones de 86 años",
+    "Patio chico y cerrado que limita el atractivo familiar",
+    "Humedad estructural en sótano y muros de planta baja"
    ]
   },
   "questions": [
    {
-    "q": "¿Los planos están al 100% aprobados incluyendo el sótano y el cerramiento del patio?",
-    "impact": "si hay metros sin declarar -5; si está todo al día +2"
+    "q": "¿El cerramiento del patio se puede retirar fácilmente y qué medidas libres quedan?",
+    "impact": "si se abre fácil y queda buen espacio +4; si es un pozo de aire oscuro e inviable -6"
    },
    {
-    "q": "¿El PH es apto crédito hipotecario?",
-    "impact": "si no es apto crédito -5; si es apto +2"
+    "q": "¿El sótano de 18 m² presenta humedad de cimientos o filtraciones de napas/lluvia?",
+    "impact": "si está totalmente seco y ventilado +4; si tiene humedad activa o olor a encierro -8"
    },
    {
-    "q": "¿Cuál es el estado real de cañerías, gas y electricidad (instalaciones de época)?",
-    "impact": "si hay que hacer todo a nuevo -5; si fueron recicladas +3"
+    "q": "¿Las cañerías e instalación eléctrica son de época o fueron cambiadas?",
+    "impact": "si fueron renovadas hace poco +5; si son originales de 86 años -6"
    },
    {
-    "q": "¿Tiene problemas de humedad de cimientos o techos en los dormitorios?",
-    "impact": "si hay humedad estructural -6; si está seco +2"
+    "q": "¿Hay otra unidad construida arriba o este sector es techo libre?",
+    "impact": "si no tiene vecinos arriba +4; si está superpuesto con otra unidad -6"
    },
    {
-    "q": "¿Cuáles son los gastos de expensas mensuales?",
-    "impact": "si son muy altas -3; si no paga o son mínimas +2"
-   },
-   {
-    "q": "¿El segundo acceso por pasillo común se usa activamente o se puede cerrar?",
-    "impact": "si resta privacidad -2; si no afecta +0"
+    "q": "¿Todos los m² construidos y el sótano figuran en el plano de mensura y subdivisión?",
+    "impact": "si los planos están 100% en regla y es apto crédito +5; si hay metros sin declarar -5"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Por qué razón se mudan los propietarios y cuál es su margen para negociar el precio de oferta?",
+    "q": "¿Cuánto abona de expensas o gastos comunes con las otras unidades?",
     "impact": ""
    },
    {
-    "q": "¿Qué documentación y títulos de propiedad tienen listos para la escritura?",
+    "q": "¿Cuál es el motivo de la venta y qué plazo de entrega manejan?",
     "impact": ""
    },
    {
-    "q": "¿Qué mobiliario, artefactos o equipos de aire acondicionado quedan en la propiedad?",
+    "q": "¿Hay reglamento de copropiedad que limite usos comerciales o profesionales?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es la convivencia con las demás unidades del lote y qué se decide en las reuniones de consorcio?",
-    "impact": ""
-   },
-   {
-    "q": "¿Cuáles son los impuestos (ABL y Arba) bimestrales aproximados?",
-    "impact": ""
-   },
-   {
-    "q": "¿Hay filtraciones históricas en el sótano durante tormentas fuertes?",
+    "q": "¿Están al día los papeles e impuestos para escriturar?",
     "impact": ""
    }
   ],
-  "input_key": "56f71642271c",
-  "model": "gemini-flash-lite-latest",
-  "at": "2026-12-18",
-  "ts": "2026-12-18T07:27:58Z"
+  "input_key": "510eafcc2d30",
+  "model": "gemini-3.7-flash",
+  "at": "2026-12-20",
+  "ts": "2026-12-20T20:28:13Z"
  },
  "zp-60880183": {
   "score": 32,
@@ -32648,76 +32636,76 @@
   "ts": "2026-12-17T22:07:58Z"
  },
  "zp-60965676": {
-  "score": 48,
-  "brief": "Chalet en 1 planta a USD 1.146/m² con 80 m² libres y cochera, pero pide USD 220.000 (supera tus 210k) más USD 15.000 de obra. A 10 cuadras de Maipú, techo de tejas que no permite construir arriba fácil y sin fotos del jardín.",
+  "score": 53,
+  "brief": "Chalet en 1 planta en Olivos con cochera y 192 m² totales. Supera el presupuesto (USD 220k + 15k de obra) y está a 10,6 cuadras de Maipú. Techo de tejas no permite construir arriba y no hay fotos del jardín prometido.",
   "reasons": [
-   "Pide USD 220.000 más USD 15.000 en reformas de cocina y baños noventosos, rozando tu tope de USD 240.000.",
-   "El techo de tejas sin losa anula la posibilidad de construir hacia arriba de forma económica.",
-   "No hay fotos del jardín anunciado de 50 m², dejando en duda su real aprovechamiento y estado."
+   "Precio de USD 220.000 excede el tope de USD 210.000 y con USD 15.000 de reformas llega a USD 235.000",
+   "Techo de tejas sin losa anula la posibilidad de construir hacia arriba de forma económica",
+   "No hay fotos del jardín de 50 m² en la publicación, lo que exige verificar su estado y dimensiones reales"
   ],
   "investment": {
-   "score": 5,
-   "why": "El terreno implícito a USD 904/m² está en línea con la zona (USD 886/m²) y retiene el 96% del valor a 10 años. No obstante, el techo de tejas encarece cualquier ampliación en altura y el precio no ofrece descuento de entrada.",
+   "score": 6,
+   "why": "El terreno implícito cotiza a USD 904/m², alineado a los USD 886/m² de la zona. Como casa de una planta con cochera y lote propio en Olivos retiene bien el valor y se vende fácil bajo USD 250k, aunque la imposibilidad de construir arriba sin rehacer techos limita la plusvalía.",
    "value_10y_pct": 96,
    "upside": [
-    "Lote propio de 192 m² con FOT 1.0 en zona R2",
-    "Tipología de casa en una planta con cochera muy buscada por familias y adultos mayores",
-    "Rápida salida hacia Av. Paraná y accesos principales"
+    "Lote propio de 192 m² con FOT 1.0 en zona R2 de Olivos",
+    "Tipología de casa en una planta con cochera, muy buscada para reventa",
+    "Bajo costo por m² total (USD 1.146/m²)"
    ],
    "risks": [
-    "Techo de tejas que exige rehacer estructura si se quiere construir en planta alta",
-    "Cercanía a media cuadra de Paraná que puede generar tránsito y ruido",
-    "Sobreprecio inicial respecto a tu presupuesto que reduce el margen de reventa"
+    "Techo de tejas que encarece cualquier ampliación en planta alta",
+    "Cercanía a calle Paraná (media cuadra) con tránsito y ruido constante",
+    "Actualizaciones de cocina y baños de los 90 necesarias para no depreciar la unidad"
    ]
   },
   "questions": [
    {
-    "q": "¿Podés enviarme fotos y medidas exactas del jardín para constatar que sea tierra libre y a nivel?",
-    "impact": "Si es jardín verde real mantiene puntaje; si es patio de cemento o pulmón chico -8 puntos"
+    "q": "¿Qué medidas reales y estado tiene el jardín, y por qué no lo mostraron en fotos?",
+    "impact": "Si es un jardín verde real de 50 m² utilizable +3; si está cubierto por tinglados o es menor a 30 m² -8"
    },
    {
-    "q": "¿Es apta crédito con planos municipales 100% al día?",
-    "impact": "Si es apto crédito +4 puntos; si no califica o adeuda planos -6 puntos"
+    "q": "¿El techo es de tejas sobre losa de hormigón o sobre tirantería de madera?",
+    "impact": "Si tiene losa que soporte segunda planta +6; si es solo madera/chapa/teja sin soporte estructural 0"
    },
    {
-    "q": "¿En qué estado se encuentran la tirantería de madera, las tejas y la aislación del techo?",
-    "impact": "Si está perfecto +2 puntos; si hay filtraciones o madera afectada -7 puntos"
+    "q": "¿La propiedad es apta crédito y tiene los 112 m² cubiertos totalmente aprobados en plano?",
+    "impact": "Si es apta crédito con planos 100% al día +4; si tiene m² sin declarar o sucesión pendiente -8"
    },
    {
-    "q": "¿En la reforma de los 90 se cambiaron cañerías de agua, gas e instalación eléctrica por completo?",
-    "impact": "Si están cambiadas mantiene; si quedan caños de plomo/hierro -5 puntos por costo extra"
+    "q": "¿Cómo se siente el ruido de Paraná desde el living y los dormitorios?",
+    "impact": "Si es silencioso +2; si se escucha tráfico intenso de Paraná -5"
    },
    {
-    "q": "¿Llega ruido constante del tránsito de Paraná o de las líneas de colectivo a la casa?",
-    "impact": "Si es silenciosa +2 puntos; si es ruidosa -5 puntos"
+    "q": "¿Las cañerías de agua, gas y la instalación eléctrica se cambiaron en la reforma de los 90?",
+    "impact": "Si están renovadas y funcionando bien +3; si son originales de 60 años -7"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Aceptan una oferta por debajo de USD 210.000?",
+    "q": "¿Cuál es el margen de negociación del precio considerando que precisa modernización?",
     "impact": ""
    },
    {
-    "q": "¿La venta está condicionada a la compra de otro inmueble por parte de los dueños?",
+    "q": "¿La venta está condicionada a la reubicación de los propietarios?",
     "impact": ""
    },
    {
-    "q": "¿Los 112 m² cubiertos coinciden exactamente con lo registrado en el plano municipal?",
+    "q": "¿Tienen planos de subdivisión o linderos para constatar que no haya servidumbres?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto pagan de ABL de Vicente López y ARBA mensualmente?",
+    "q": "¿Cuánto pagan de ARBA y tasa municipal (ABL) de Vicente López?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es la dinámica de seguridad en esa cuadra puntual de José María Paz?",
+    "q": "¿Hay humedad de cimientos en las paredes perimetrales o del fondo?",
     "impact": ""
    }
   ],
-  "input_key": "51877a629fa9",
+  "input_key": "c4cba8cc33a3",
   "model": "gemini-flash-latest",
   "at": "2026-12-20",
-  "ts": "2026-12-20T16:25:31Z"
+  "ts": "2026-12-20T20:24:52Z"
  },
  "tk-14347195": {
   "score": 51,
