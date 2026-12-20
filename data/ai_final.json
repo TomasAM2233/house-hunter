@@ -32636,48 +32636,44 @@
   "ts": "2026-12-17T22:07:58Z"
  },
  "zp-60965676": {
-  "score": 53,
-  "brief": "Chalet en 1 planta en Olivos con cochera y 192 m² totales. Supera el presupuesto (USD 220k + 15k de obra) y está a 10,6 cuadras de Maipú. Techo de tejas no permite construir arriba y no hay fotos del jardín prometido.",
+  "score": 50,
+  "brief": "Chalet independiente de 192 m² en una planta a 10 cuadras de Maipú. Supera el presupuesto base (USD 220.000 + USD 15.000 de obra) y el techo de tejas impide construir arriba, pero tiene cochera, lote propio y 50 m² de jardín a verificar.",
   "reasons": [
-   "Precio de USD 220.000 excede el tope de USD 210.000 y con USD 15.000 de reformas llega a USD 235.000",
-   "Techo de tejas sin losa anula la posibilidad de construir hacia arriba de forma económica",
-   "No hay fotos del jardín de 50 m² en la publicación, lo que exige verificar su estado y dimensiones reales"
+   "Supera el techo deseable de USD 210.000 y suma USD 15.000 de reforma indispensable en cocina y baños noventosos.",
+   "El algoritmo computó patio completo pero no hay fotos del jardín en la publicación, siendo un dato crítico a constatar.",
+   "Estructura con techo de tejas sin losa que anula la posibilidad económica de crecer en altura (prioridad de Tomás)."
   ],
   "investment": {
    "score": 6,
-   "why": "El terreno implícito cotiza a USD 904/m², alineado a los USD 886/m² de la zona. Como casa de una planta con cochera y lote propio en Olivos retiene bien el valor y se vende fácil bajo USD 250k, aunque la imposibilidad de construir arriba sin rehacer techos limita la plusvalía.",
+   "why": "Lote propio de 192 m² en zona R2 con valor de tierra implícito de USD 904/m², alineado al barrio (USD 886/m²). La tipología de casa en una planta por menos de USD 250.000 tiene demanda sostenida, aunque el techo de tejas encarece ampliaciones.",
    "value_10y_pct": 96,
    "upside": [
-    "Lote propio de 192 m² con FOT 1.0 en zona R2 de Olivos",
-    "Tipología de casa en una planta con cochera, muy buscada para reventa",
-    "Bajo costo por m² total (USD 1.146/m²)"
+    "Casa en lote propio de casi 200 m² por valor inferior a USD 250.000, segmento con alta liquidez.",
+    "Distribución en planta baja muy buscada por familias y adultos mayores.",
+    "FOT remanente para expandirse hacia atrás sin necesidad de demoler."
    ],
    "risks": [
-    "Techo de tejas que encarece cualquier ampliación en planta alta",
-    "Cercanía a calle Paraná (media cuadra) con tránsito y ruido constante",
-    "Actualizaciones de cocina y baños de los 90 necesarias para no depreciar la unidad"
+    "José María Paz tiene tránsito regular de colectivos y vehículos hacia Paraná.",
+    "Techo de tejas que exige rehacer estructura completa para construir una segunda planta.",
+    "Falta de fotos del fondo: riesgo de encontrar medianeras invasivas o patio deteriorado."
    ]
   },
   "questions": [
    {
-    "q": "¿Qué medidas reales y estado tiene el jardín, y por qué no lo mostraron en fotos?",
-    "impact": "Si es un jardín verde real de 50 m² utilizable +3; si está cubierto por tinglados o es menor a 30 m² -8"
+    "q": "¿Cómo está compuesto y en qué estado real se encuentra el jardín de 50 m²?",
+    "impact": "Si es jardín verde libre y privado +4; si es un patio seco o muy encajonado -6."
    },
    {
-    "q": "¿El techo es de tejas sobre losa de hormigón o sobre tirantería de madera?",
-    "impact": "Si tiene losa que soporte segunda planta +6; si es solo madera/chapa/teja sin soporte estructural 0"
+    "q": "¿El inmueble es apto crédito bancario y cuenta con planos de obra al día?",
+    "impact": "Si es apto crédito con planos conformes a obra +3; si no es apto crédito -8."
    },
    {
-    "q": "¿La propiedad es apta crédito y tiene los 112 m² cubiertos totalmente aprobados en plano?",
-    "impact": "Si es apta crédito con planos 100% al día +4; si tiene m² sin declarar o sucesión pendiente -8"
+    "q": "¿En qué estado se encuentran la tirantería del techo de tejas y las cañerías de agua y gas?",
+    "impact": "Si requiere rehacer cubiertas o instalaciones de caños -7; si están impecables +2."
    },
    {
-    "q": "¿Cómo se siente el ruido de Paraná desde el living y los dormitorios?",
-    "impact": "Si es silencioso +2; si se escucha tráfico intenso de Paraná -5"
-   },
-   {
-    "q": "¿Las cañerías de agua, gas y la instalación eléctrica se cambiaron en la reforma de los 90?",
-    "impact": "Si están renovadas y funcionando bien +3; si son originales de 60 años -7"
+    "q": "¿Cuál es el nivel de ruido del tránsito sobre José María Paz durante el día?",
+    "impact": "Si resulta ruidosa en dormitorios -5; si está bien aislada +2."
    }
   ],
   "general_questions": [
@@ -32686,26 +32682,22 @@
     "impact": ""
    },
    {
-    "q": "¿La venta está condicionada a la reubicación de los propietarios?",
+    "q": "¿La venta está condicionada a la reubicación de los propietarios o es de posesión inmediata?",
     "impact": ""
    },
    {
-    "q": "¿Tienen planos de subdivisión o linderos para constatar que no haya servidumbres?",
+    "q": "¿Existen deudas pendientes de ARBA o tasas municipales de Vicente López?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto pagan de ARBA y tasa municipal (ABL) de Vicente López?",
-    "impact": ""
-   },
-   {
-    "q": "¿Hay humedad de cimientos en las paredes perimetrales o del fondo?",
+    "q": "¿El tercer ambiente/escritorio ventila al exterior y cuenta con placard?",
     "impact": ""
    }
   ],
-  "input_key": "c4cba8cc33a3",
+  "input_key": "cc69063f4851",
   "model": "gemini-flash-latest",
   "at": "2026-12-20",
-  "ts": "2026-12-20T20:24:52Z"
+  "ts": "2026-12-20T20:50:21Z"
  },
  "tk-14347195": {
   "score": 51,
@@ -33603,5 +33595,68 @@
   "model": "gemini-flash-latest",
   "at": "2026-12-20",
   "ts": "2026-12-20T15:59:27Z"
+ },
+ "zp-60999416": {
+  "score": 30,
+  "brief": "Supera tu presupuesto (USD 220.000) y necesita USD 15.000 de obra. Gran jardín y cochera en PB, pero living y dormitorios están en PA. Queda a 12 cuadras de Maipú, no es apto crédito y el valor de reventa a futuro es flojo.",
+  "reasons": [
+   "Precio inicial arriba de tu tope de USD 210.000 para una unidad de 37 años que requiere reciclado integral de cocina y baños.",
+   "Distribución invertida poco práctica: el living y la cocina están en planta alta, desconectados del jardín en planta baja.",
+   "Ecuación de inversión desfavorable: pagás USD 1.338/m² de terreno implícito en un PH interno cuando la zona promedia USD 693/m²."
+  ],
+  "investment": {
+   "score": 3,
+   "why": "El terreno implícito ronda los USD 1.338/m², casi el doble de la media barrial (USD 693/m²), para un lote compartido. La construcción de 37 años absorbe casi todo el valor y seguirá depreciándose, estimando una retención patrimonial cercana al 62% en una década.",
+   "value_10y_pct": 62,
+   "upside": [
+    "Jardín propio amplio con verde y cochera en una zona residencial buscada de Olivos.",
+    "Margen para modernizar cocina y baños y ganar valor estético dentro de la unidad."
+   ],
+   "risks": [
+    "Sobreprecio inicial para un PH interno que no permite construir hacia arriba.",
+    "Distribución con área social en planta alta y dormitorios arriba que reduce drásticamente el público comprador.",
+    "No figura como apto crédito y los 37 años de antigüedad demandan recambio de cañerías."
+   ]
+  },
+  "questions": [
+   {
+    "q": "¿El acceso desde la calle es por pasillo común compartido o tiene entrada independiente directa?",
+    "impact": "Si es por pasillo largo compartido -12; si tiene entrada vehicular/peatonal propia al frente +5"
+   },
+   {
+    "q": "¿Está aprobada toda la superficie cubierta (95 m²) por plano y el reglamento permite apto crédito?",
+    "impact": "Si es 100% apto crédito y planos al día +6; si hay metros clandestinos -8"
+   },
+   {
+    "q": "¿Cómo es la conexión real entre la cocina/estar en planta alta y el jardín en planta baja (escalera exterior o interna)?",
+    "impact": "Si tiene acceso cómodo directo al jardín desde el área social +4; si hay que dar toda la vuelta por adentro -5"
+   },
+   {
+    "q": "¿Cuál es el estado de las cañerías de agua, gas y la instalación eléctrica?",
+    "impact": "Si fueron renovadas hace poco +4; si son originales de hace 37 años -6"
+   }
+  ],
+  "general_questions": [
+   {
+    "q": "¿Pagan expensas comunes o comparten gastos de mantenimiento/bomba con otras unidades del lote?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuántas unidades funcionales componen el lote y cómo es la convivencia?",
+    "impact": ""
+   },
+   {
+    "q": "¿El precio es conversable hasta entrar dentro de los USD 200.000 - 205.000?",
+    "impact": ""
+   },
+   {
+    "q": "¿Tienen planos de subdivisión y reglamento de copropiedad disponibles para revisar?",
+    "impact": ""
+   }
+  ],
+  "input_key": "b019eac45ba6",
+  "model": "gemini-flash-latest",
+  "at": "2026-12-20",
+  "ts": "2026-12-20T20:51:51Z"
  }
 }
