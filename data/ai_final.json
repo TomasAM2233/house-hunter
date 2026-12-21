@@ -33617,67 +33617,67 @@
   "ts": "2026-12-20T20:51:51Z"
  },
  "ml-MLA2418130141": {
-  "score": 56,
-  "brief": "Lote propio de 129 m² en Olivos por USD 185.000, reciclado en 2019 y apto crédito. Lo en contra: el patio en PB es muy chico (8 m²) y el 2° dormitorio está en la terraza, requiriendo salir al exterior para acceder.",
+  "score": 50,
+  "brief": "Lote propio en excelente punto de Olivos por USD 185.000, reciclado en 2019. En contra: el patio en PB es diminuto (8 m²), el 2º dormitorio está aislado en la terraza y no tiene cochera pese a lo que calculó el algoritmo.",
   "reasons": [
-   "Excelente ubicación en Olivos sobre lote propio a precio razonable y apto crédito.",
-   "El patio en planta baja es apenas un pulmón/lavadero de 8 m², lejos del patio amplio que busca.",
-   "Distribución incómoda: el 2° dormitorio está desintegrado en la terraza."
+   "El 2º dormitorio está en la terraza con acceso descubierto exterior: distribución muy poco funcional que achica el público comprador (-5 pts)",
+   "El patio en PB es apenas un aire y luz de 8 m² con lavadero; la terraza no compensa tu preferencia de jardín/patio verde (-4 pts)",
+   "El algoritmo sumó puntos por cochera pero la propiedad no tiene espacio para auto (-2 pts)"
   ],
   "investment": {
    "score": 6,
-   "why": "El lote propio en Olivos a USD 1.434/m² total sostiene su valor por ubicación (4 cuadras de Maipú). El valor implícito del terreno (USD 1.058/m²) está alineado con la zona. Su mayor potencial radica en ampliar hasta 129 m² cubiertos (FOT 1.0), integrando la planta alta con escalera interna.",
-   "value_10y_pct": 91,
+   "why": "Un lote propio en Olivos a 5 cuadras de Maipú por USD 185.000 defiende bien el valor de la tierra (USD 1.058/m² implícito). Sin embargo, la planta atípica con dormitorio desconectado arriba y sin garaje limita la reventa rápida.",
+   "value_10y_pct": 92,
    "upside": [
-    "Lote propio en zona residencial muy cotizada de Olivos",
-    "Capacidad constructiva remanente de ~61 m² según FOT R2",
-    "Instalaciones recicladas a nuevo en 2019 (cañerías y electricidad)"
+    "Lote propio bajo USD 200.000 en zona muy demandada de Olivos",
+    "Instalaciones de agua, gas y electricidad renovadas en 2019",
+    "Posibilidad de techar/conectar o ampliar en planta alta bajo FOT R2"
    ],
    "risks": [
-    "Distribución actual poco funcional que acota el público comprador",
-    "Patio en PB muy pequeño que no se puede agrandar",
-    "Costo de obra para vincular el dormitorio de terraza por escalera interna"
+    "Distribución disfuncional (dormitorio en azotea sin baño arriba)",
+    "Sin entrada de auto en una zona donde se valora mucho",
+    "Patio en planta baja casi inexistente"
    ]
   },
   "questions": [
    {
-    "q": "¿El segundo dormitorio en la terraza figura en los planos aprobados de la casa?",
-    "impact": "Si no está declarado ni figura en planos, puede trabar el apto crédito (-8 puntos)."
+    "q": "¿El 2º dormitorio en la terraza tiene planos aprobados y figura en la escritura como superficie cubierta?",
+    "impact": "Si no está declarado y no es apta crédito -10; si tiene planos al día neutro"
    },
    {
-    "q": "¿Es factible construir una escalera interna para conectar el living con el dormitorio de planta alta?",
-    "impact": "Si es técnicamente viable y económico, mejora mucho la funcionalidad (+6 puntos)."
+    "q": "¿Existe posibilidad arquitectónica de conectar internamente la planta baja con la terraza sin perder el living?",
+    "impact": "Si es viable conectar por escalera interna +4; si es inviable -3"
    },
    {
-    "q": "¿El techo de la terraza o el dormitorio superior tienen filtraciones o humedad?",
-    "impact": "Si requiere rehacer la impermeabilización del techo de la terraza, requiere gasto extra (-5 puntos)."
+    "q": "¿Hay baño o instalación sanitaria en la planta alta junto al 2º dormitorio?",
+    "impact": "Si tiene al menos un toilette arriba +3; si hay que bajar al patio para ir al baño de noche -4"
    },
    {
-    "q": "¿El patio de PB recibe algo de sol directo o es puramente un pulmón de aire y luz?",
-    "impact": "Si es un pozo oscuro sin luz, resta atractivo (-3 puntos)."
+    "q": "¿Cómo está impermeabilizada la losa/terraza y si hubo filtraciones hacia la planta baja?",
+    "impact": "Si requiere rehacer membrana y cielorrasos -5; si está impecable neutro"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Tienen el plano de mensura y subdivisión/escritura listo para presentar al banco?",
+    "q": "¿Cuáles son las medidas exactas del frente y fondo del lote?",
     "impact": ""
    },
    {
-    "q": "¿Cuánto se paga de ABL (Vicente López) y ARBA?",
+    "q": "¿Está desocupada o sujeta a reubicación de los propietarios?",
     "impact": ""
    },
    {
-    "q": "¿Qué artefactos quedan en la casa (aires acondicionados, tiro balanceado)?",
+    "q": "¿Cuánto pagan de ARBA y tasas municipales de Vicente López?",
     "impact": ""
    },
    {
-    "q": "¿Por qué motivo vende el propietario y qué plazo de entrega requiere?",
+    "q": "¿El valor publicado admite contraoferta razonable en efectivo?",
     "impact": ""
    }
   ],
-  "input_key": "2552d66e7c6f",
-  "model": "gemini-3.6-flash",
+  "input_key": "3bbae88fd524",
+  "model": "gemini-flash-latest",
   "at": "2026-12-21",
-  "ts": "2026-12-21T02:32:11Z"
+  "ts": "2026-12-21T20:06:36Z"
  }
 }
