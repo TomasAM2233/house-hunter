@@ -7960,68 +7960,68 @@
   "ts": "2026-11-02T03:09:23Z"
  },
  "zp-59965117": {
-  "score": 54,
-  "brief": "En USD 240.000 está al límite y suma USD 12.000 de reformas. A favor: 206 m² a 4,5 cuadras de Maipú por USD 1.165/m² total y buen terreno implícito. En contra: ocultan fotos del jardín, pileta, dormitorios y baño principal.",
+  "score": 51,
+  "brief": "Chalet en excelente zona de Olivos con 130 m² cubiertos, 3 dormitorios y playroom. Está en el tope de tu presupuesto (USD 240.000) y ocultan fotos clave del fondo con pileta y dormitorios, pero el lote y la ubicación a 4,5 cdas de Maipú rinden.",
   "reasons": [
-   "El precio de publicación está en el límite máximo negociable ($240k vs $210k deseado)",
-   "Excelente relación terreno/ubicación en Olivos con terreno implícito debajo del mercado (+8 pts)",
-   "Falta de fotos clave (fondo, dormitorios, baño principal) genera incertidumbre sobre el costo real de reforma (-4 pts)"
+   "Precio en el techo absoluto de tolerancia (USD 240.000), requiriendo negociar fuerte para no desfasar tu presupuesto con los ~USD 12.000 de reforma.",
+   "Excelente ubicación residencial en Olivos (4,5 cdas de Maipú y 2 de Paraná) que sostiene el valor de reventa mejor que el promedio.",
+   "Falta de fotos del jardín, la pileta y los dormitorios, lo que suele esconder metros más chicos de lo descripto o vicios constructivos."
   ],
   "investment": {
-   "score": 7,
-   "why": "El terreno implícito de USD 679/m² está bastante por debajo de los USD 845/m² promedio de la zona. Al estar en zona R2 permite construir hasta 76 m² adicionales, manteniendo un valor sólido a 10 años.",
+   "score": 6,
+   "why": "El terreno implícito cotiza a USD 679/m² frente a los USD 845/m² de la zona, respaldando el capital. Sin embargo, al tener ya 3 plantas no admite crecimiento vertical y el precio inicial de USD 240.000 deja poco margen para capturar ganancia a corto plazo.",
    "value_10y_pct": 105,
    "upside": [
-    "Terreno implícito cotizado por debajo de la media de Olivos",
-    "Potencial de ampliación de hasta 76 m² cubiertos (FOT 1.0)",
-    "Ubicación cotizada a 4,5 cuadras de Av. Maipú"
+    "Ubicación prémium en Olivos residencial con demanda constante de familias",
+    "Lote propio con cochera para dos autos chicos y pileta ya construida",
+    "Tierra con valor por m² inferior a la media de la zona"
    ],
    "risks": [
-    "Precio de venta en el techo del presupuesto de Tomás",
-    "Antigüedad de 40 años que requiere renovar cañerías e instalación eléctrica",
-    "Posible sobrecosto si la pileta o el fondo tienen problemas estructurales ocultos"
+    "Precio de salida en USD 240.000 que reduce el universo de compradores para reventa rápida",
+    "Construcción de 40 años que requerirá renovación de cañerías e instalaciones",
+    "Capacidad constructiva vertical ya agotada con las tres plantas existentes"
    ]
   },
   "questions": [
    {
-    "q": "¿El jardín con pileta es 100% propio y exclusivo a nivel del suelo?",
-    "impact": "Si no es exclusivo o tiene un acceso raro -15; si es jardín propio plano +5"
+    "q": "¿Cuáles son las medidas exactas del jardín libre descontando la pileta de 2x4?",
+    "impact": "Si el verde real libre supera los 40 m² +4 puntos; si el espejo de agua y patio ocupan casi todo sin césped -6 puntos."
    },
    {
-    "q": "¿Cuál es el estado real de techos, baño principal y dormitorios que no salen en fotos?",
-    "impact": "Si hay humedad grave o techos a rehacer -12; si solo requieren pintura +3"
+    "q": "¿Por qué no hay fotos de los dormitorios y del baño principal en planta alta y cuál es su estado real?",
+    "impact": "Si están de época pero sanos neutro; si hay humedad de techos o baños para rehacer de cero -7 puntos."
    },
    {
-    "q": "¿Los 130 m² cubiertos y el playroom están 100% declarados en plano?",
-    "impact": "Si hay m² sin declarar que traban crédito -15; si los planos están al día +5"
+    "q": "¿Es apto crédito bancario y están los 130 m² (incluido el playroom) declarados en plano?",
+    "impact": "Si tiene planos al día y es apto crédito +4 puntos; si el playroom no figura o no es apto crédito -8 puntos."
    },
    {
-    "q": "¿La propiedad es apta crédito bancario?",
-    "impact": "Si no es apta crédito -8; si es apta crédito +4"
-   },
-   {
-    "q": "¿La pileta tiene sistema de filtrado funcionando y está sin fisuras?",
-    "impact": "Si hay que rehacer la pileta -6; si funciona perfecto +3"
+    "q": "¿Qué estado tienen las cañerías de agua, gas y la instalación eléctrica tras 40 años?",
+    "impact": "Si fueron renovadas recientemente +5 puntos; si son originales de plomo/hierro -6 puntos."
    }
   ],
   "general_questions": [
    {
-    "q": "¿Aceptan una propuesta formal más cercana a USD 210.000-220.000?",
+    "q": "¿Cuál es la disposición de los vendedores para aceptar una contraoferta cercana a USD 215.000?",
     "impact": ""
    },
    {
-    "q": "¿Cuáles son los gastos fijos de ARBA y ABL?",
+    "q": "¿Se trata de una subdivisión formal en PH con la otra unidad o es un lote totalmente independiente?",
     "impact": ""
    },
    {
-    "q": "¿Motivo de la venta y plazos para entregar la posesión y escriturar?",
+    "q": "¿La pileta cuenta con sistema de filtro y bomba en funcionamiento o requiere obras?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuál es la situación dominial y los plazos previstos para escriturar y entregar la posesión?",
     "impact": ""
    }
   ],
-  "input_key": "1728a06593f8",
-  "model": "gemini-3.6-flash",
+  "input_key": "24fb58729fe1",
+  "model": "gemini-flash-latest",
   "at": "2026-12-21",
-  "ts": "2026-12-21T02:33:50Z"
+  "ts": "2026-12-21T06:38:00Z"
  },
  "tk-8518475": {
   "score": 38,
@@ -9494,68 +9494,68 @@
   "ts": "2026-11-02T08:29:09Z"
  },
  "zp-59556502": {
-  "score": 48,
-  "brief": "Casa en lote propio de 152 m² por USD 213.990 en Florida Este (a 7 cdas del tren). El punto más flojo es el patio chico de 12 m² tipo pasillo. Estado habitable con USD 12.000 de reforma por humedad y pintura. Lote con potencial.",
+  "score": 46,
+  "brief": "Casa sobre lote propio en Florida Este a 7 cdas del tren. Buen metraje cubierto (123 m²), pero supera el tope de USD 210.000 y el patio es mínimo (~12 m², casi un pulmón), compensando algo con terraza.",
   "reasons": [
-   "Lote propio en Florida a precio accesible con posibildad de expandir en terraza.",
-   "El patio es de solo 12 m² y tipo pasillo, lo que castiga un requisito clave de Tomás.",
-   "Precio inicial encima del techo de USD 210.000, aunque negociable dentro de rango."
+   "Es lote propio en Florida Este por menos de USD 215.000, algo escaso en el mercado, lo que amerita subir respecto al algoritmo (+5)",
+   "El patio a nivel suelo es diminuto (~12 m²), un punto flojo clave según la prioridad de Tomás (-3)",
+   "Precio inicial arriba de los USD 210.000 fijados como tope (+4.000 a negociar) y requiere ~USD 12.000 de puesta a punto (+4)"
   ],
   "investment": {
-   "score": 5,
-   "why": "El valor del terreno implícito (USD 1.001/m²) está un poco por encima de la media de la zona (USD 852/m²). La casa tiene 55 años y no paga sobreprecio de obra nueva, con 29 m² construibles por FOT para capitalizar a futuro.",
-   "value_10y_pct": 82,
+   "score": 6,
+   "why": "El lote propio en Florida Este sostiene muy bien la tierra (USD 1.001/m² implícito vs 852/m² de zona). Con FOT 1.0 y losa transitable se puede ganar valor modernizando y ampliando, aunque el lote chico (152 m²) limita su atractivo comercial.",
+   "value_10y_pct": 84,
    "upside": [
-    "Lote propio accesible en Florida Este fácil de revender",
-    "Posibilidad de ampliar 29 m² en terraza sin sobrepasar FOT R2",
-    "Dependencia adaptable a alquiler temporal o consultorio independiente"
+    "Lote propio en Florida Este, zona de alta demanda y excelente reventa",
+    "Posibilidad real de ampliar sobre la terraza respetando retiros",
+    "Distribución con dependencia y baño que permite estudio independiente o consultorio"
    ],
    "risks": [
-    "Patio chico que reduce el atractivo para familias que buscan parque",
-    "Depreciación de metros cubiertos antiguos sin refaccionar a fondo",
-    "Riesgo de vicios ocultos de humedad por la antigüedad de 55 años"
+    "Patio en PB muy chico para casa, lo que ahuyenta familias que buscan verde",
+    "Poco margen bajo FOT (quedan ~29 m² oficiales por construir)",
+    "Sin cochera en lote angosto, difícil de incorporar sin resignar living"
    ]
   },
   "questions": [
    {
-    "q": "¿Es apta crédito hipotecario y están los 123 m² y cuarto de terraza registrados en plano?",
-    "impact": "Si es apta crédito y planos al día +6; si no es apta crédito o tiene metros no declarados -7"
+    "q": "¿Qué medidas exactas tiene el patio en planta baja y cuánta luz directa recibe?",
+    "impact": "si mide más de 25 m² utilizables +5; si es solo un pasillo angosto de menos de 12 m² -6"
    },
    {
-    "q": "¿De dónde proviene la humedad visible en muros exteriores y patio?",
-    "impact": "Si es solo revoque o pintura superficial +3; si requiere submuración o cambiar caños de pared -8"
+    "q": "¿La propiedad es apta crédito hipotecario y los 123 m² figuran en el plano municipal?",
+    "impact": "si no es apta crédito o hay metros clandestinos -8; si está 100% en regla +4"
    },
    {
-    "q": "¿El patio recibe luz solar directa o queda totalmente en sombra por muros vecinos?",
-    "impact": "Si entra buena luz de tarde +3; si es un pulmón sombreado y húmedo -4"
+    "q": "¿Hay filtraciones en la losa de la terraza o humedad de cimientos en la medianera?",
+    "impact": "si requiere impermeabilización mayor o capa aisladora -6; si está seca +3"
    },
    {
-    "q": "¿Cómo se encuentran las instalaciones de gas y electricidad en la dependencia?",
-    "impact": "Si están normalizadas +2; si hay que hacerlas a nuevo -5"
+    "q": "¿Cuál es la disposición de los propietarios para negociar el precio a USD 200.000-205.000?",
+    "impact": "si cierran en USD 200.000 entra en presupuesto ideal (+7); si están inflexibles -5"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Aceptan una propuesta por USD 200.000 a USD 205.000 para entrar en presupuesto?",
+    "q": "¿Por qué motivo se vende la casa y qué plazo de entrega/escrituración manejan?",
     "impact": ""
    },
    {
-    "q": "¿Cuáles son los valores mensuales de ABL y ARBA?",
+    "q": "¿Las renovaciones de cañerías de cocina y baño incluyeron reemplazo total hasta la red o solo tramos?",
     "impact": ""
    },
    {
-    "q": "¿Qué motivo tienen para vender y cuál es el plazo estimado de entrega?",
+    "q": "¿Cómo es el entorno de vecinos linderos hacia el fondo y ambos costados (alturas, ruidos)?",
     "impact": ""
    },
    {
-    "q": "¿Quedan los aires acondicionados y estufas existentes en la propiedad?",
+    "q": "¿Cuál es el costo mensual de Arba y tasa municipal de Vicente López?",
     "impact": ""
    }
   ],
-  "input_key": "e170969fe076",
-  "model": "gemini-3.6-flash",
+  "input_key": "a27e2049ee17",
+  "model": "gemini-3.7-flash",
   "at": "2026-12-21",
-  "ts": "2026-12-21T02:34:40Z"
+  "ts": "2026-12-21T06:39:16Z"
  },
  "ap-20581118": {
   "score": 43,
