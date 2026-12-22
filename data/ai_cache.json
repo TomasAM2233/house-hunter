@@ -41733,5 +41733,104 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-22T18:20:14Z"
+ },
+ "zp-61019430": {
+  "condition": 2,
+  "reform_usd": 18000,
+  "reform_notes": "Tratamiento urgente de humedad ascendente en mampostería, pintura integral, actualización de instalación eléctrica/gas y reacondicionamiento de baño y cocina.",
+  "patio": "medium",
+  "patio_m2_est": 18,
+  "patio_seen": true,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": true,
+  "natural_light": 2,
+  "quiet": 4,
+  "vertical_potential": 0,
+  "apto_credito": false,
+  "highlights": [
+   "Terraza de uso exclusivo de 50 m2 con espacio cerrado y parrilla",
+   "Sin expensas y ubicado en muy buena zona de Almagro Norte",
+   "Gran metraje cubierto con techos altos y entrepisos"
+  ],
+  "red_flags": [
+   "Humedad de cimientos evidente con pintura descascarada en planta baja",
+   "Poca entrada de luz natural directa por ser un PH interno",
+   "Instalaciones viejas (propiedad de 95 años) y patio central techado sin planos actualizados"
+  ],
+  "summary": "Tiene el patio en PB y la terraza que buscan, pero van a quemar casi todo el presupuesto de USD 20.000 en picar paredes y solucionar la humedad antes de poder habitarlo.",
+  "photos_key": "1bc07c1dbe74",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-22",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-22T22:36:20Z"
+ },
+ "ml-MLA2427032829": {
+  "condition": 3,
+  "reform_usd": 10000,
+  "reform_notes": "Plastificado de pisos de madera, actualización de cocina/baño y pintura general.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": true,
+  "pasillo_ph": false,
+  "natural_light": 4,
+  "quiet": 4,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Terraza propia de 40 m2 con parrilla",
+   "Excelente luminosidad y vista a pulmón",
+   "Ubicación cotizada en Recoleta"
+  ],
+  "red_flags": [
+   "No tiene patio propio a nivel del suelo (excluyente para el comprador)",
+   "Acceso únicamente por 2 pisos de escalera",
+   "Detalles de desgaste en pisos y carpinterías viejas"
+  ],
+  "summary": "Olvidate: es un segundo piso por escalera con terraza arriba pero sin patio en planta baja, por lo que no cumple con su requisito excluyente.",
+  "photos_key": "db8fea4c2d1d",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-22",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-22T22:38:40Z"
+ },
+ "zp-61020495": {
+  "condition": 2,
+  "reform_usd": 25000,
+  "reform_notes": "Tratamiento urgente de humedad de cimientos y techos, picado de revoques, pintura general y renovación de instalaciones eléctricas y cañerías viejas.",
+  "patio": "large",
+  "patio_m2_est": 66,
+  "patio_seen": true,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 3,
+  "quiet": 3,
+  "vertical_potential": 1,
+  "apto_credito": null,
+  "highlights": [
+   "Lote propio de 8.66 x 21 m en muy buena zona de Florida",
+   "Excelente espacio verde propio en planta baja (jardín al frente y patio interno)",
+   "Gran metraje cubierto con estructura noble para redistribuir"
+  ],
+  "red_flags": [
+   "Humedad avanzada en revoques de paredes interiores y techos",
+   "Instalaciones de época (80 años) que requieren actualización",
+   "El costo mínimo de reacondicionamiento supera los USD 20.000 del presupuesto"
+  ],
+  "summary": "Es una casa chorizo tradicional sobre lote propio con un lindo jardín en Florida, pero con los USD 20.000 te quedás corto para arreglar la humedad de raíz y dejarla habitable.",
+  "photos_key": "63068b7b5d25",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-22",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-22T22:40:40Z"
  }
 }
