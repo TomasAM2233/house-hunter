@@ -37037,8 +37037,8 @@
  },
  "tk-14584238": {
   "condition": 4,
-  "reform_usd": 3000,
-  "reform_notes": "Pintura general de mantenimiento, revisión de aislaciones en la terraza e instalaciones básicas; está lista para entrar a vivir.",
+  "reform_usd": 5000,
+  "reform_notes": "La propiedad está impecable. El presupuesto es para pintura general y actualizaciones estéticas menores.",
   "patio": "none",
   "patio_m2_est": null,
   "patio_seen": false,
@@ -37051,22 +37051,22 @@
   "vertical_potential": 0,
   "apto_credito": null,
   "highlights": [
-   "Muy buen estado general listo para habitar",
-   "Terraza propia de 100 m²",
-   "Entrada totalmente independiente al frente"
+   "Terraza propia de 100 m2",
+   "Entrada totalmente independiente",
+   "Estado de conservación excelente"
   ],
   "red_flags": [
-   "No tiene patio en planta baja (es primer piso por escalera)",
-   "Unidad superpuesta sobre PB en calle Laprida con tránsito",
-   "Espacio aéreo condicionado al régimen de subdivisión PH"
+   "No tiene patio a nivel del suelo (es planta alta)",
+   "Ubicada sobre Laprida, calle de alto tránsito",
+   "Es un PH, no una casa de lote propio"
   ],
-  "summary": "Es un PH en planta alta muy luminoso y con tremenda terraza propia, pero queda descartado para la pareja al no tener patio ni jardín a nivel del suelo.",
-  "photos_key": "79f3e35086bc",
-  "analyst": "gemini:gemini-flash-latest",
-  "analysed_at": "2026-12-21",
+  "summary": "Es un PH en planta alta impecable y con una terraza increíble, pero no cumple con el requisito excluyente de tener patio o jardín a nivel del suelo.",
+  "photos_key": "25cdb116e938",
+  "analyst": "gemini:gemini-3-flash-preview",
+  "analysed_at": "2026-12-22",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-21T20:31:40Z"
+  "ts": "2026-12-22T04:20:31Z"
  },
  "zp-60872735": {
   "condition": 3,
@@ -41491,5 +41491,161 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-22T02:36:28Z"
+ },
+ "ml-MLA2421641061": {
+  "condition": 4,
+  "reform_usd": 5000,
+  "reform_notes": "El departamento ya está reciclado. Se recomienda invertir en aberturas de PVC con DVH (doble vidriado) para mitigar el ruido del primer piso.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 4,
+  "quiet": 2,
+  "vertical_potential": null,
+  "apto_credito": false,
+  "highlights": [
+   "Reciclado moderno y prolijo",
+   "Orientación Norte (sol directo)",
+   "Ubicación estratégica cerca del Alto Palermo"
+  ],
+  "red_flags": [
+   "No tiene cochera (incumple requisito obligatorio)",
+   "Primer piso sobre calle transitada (ruido)",
+   "Expensas muy elevadas para un edificio sin amenities"
+  ],
+  "summary": "Está impecable y muy bien puesto, pero no tiene la cochera que buscan y al ser un primer piso sobre Billinghurst van a sufrir el ruido de la calle.",
+  "modern": 4,
+  "balcony": "medium",
+  "balcony_m2_est": 3,
+  "view": 3,
+  "view_notes": "Vista urbana a la calle Billinghurst; agradable por el arbolado pero muy baja altura (piso 1).",
+  "floor_est": 1,
+  "front": "frente",
+  "garage": false,
+  "amenities": [],
+  "expensas_ars": 545000,
+  "photos_key": "f6dbeca3ded4",
+  "analyst": "gemini:gemini-3-flash-preview",
+  "analysed_at": "2026-12-22",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-22T04:22:19Z"
+ },
+ "ml-MLA4363641976": {
+  "condition": 3,
+  "reform_usd": 35000,
+  "reform_notes": "Requiere reciclado total de cocina y baños, actualización de instalación eléctrica, pulido de pisos y pintura general para alcanzar un estándar moderno.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 3,
+  "quiet": 4,
+  "vertical_potential": null,
+  "apto_credito": true,
+  "highlights": [
+   "Ubicación de categoría",
+   "Seguridad presencial 24hs",
+   "Semipiso con buena distribución"
+  ],
+  "red_flags": [
+   "No tiene cochera (obligatorio para el cliente)",
+   "Balcón francés (sin superficie para estar)",
+   "Expensas muy elevadas para los servicios que ofrece"
+  ],
+  "summary": "Ni se gasten: es un departamento antiguo que no cumple con la cochera, el balcón es solo una baranda y está totalmente de época.",
+  "modern": 2,
+  "balcony": "french",
+  "balcony_m2_est": 0,
+  "view": 2,
+  "view_notes": "Al ser contrafrente en un quinto piso en esa zona, la vista es a un pulmón de manzana probablemente cerrado y con edificios cercanos.",
+  "floor_est": 5,
+  "front": "contrafrente",
+  "garage": false,
+  "amenities": [
+   "seguridad 24hs",
+   "laundry",
+   "baulera"
+  ],
+  "expensas_ars": 406000,
+  "photos_key": "86729dfdce29",
+  "analyst": "gemini:gemini-3-flash-preview",
+  "analysed_at": "2026-12-22",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-22T04:22:46Z"
+ },
+ "zp-61008990": {
+  "condition": 3,
+  "reform_usd": 18000,
+  "reform_notes": "Actualización de cocina y baño, pulido de parquet, pintura general y revisión urgente de instalación de gas (calefón con hollín).",
+  "patio": "medium",
+  "patio_m2_est": 32.5,
+  "patio_seen": true,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 3,
+  "quiet": 4,
+  "vertical_potential": 1,
+  "apto_credito": null,
+  "highlights": [
+   "Lote propio en excelente zona de Olivos",
+   "Patio real a nivel y terraza transitable",
+   "Estructura sólida con potencial de ampliación"
+  ],
+  "red_flags": [
+   "Calefón con signos de mala combustión (peligro)",
+   "Humedad de cimientos visible en base de paredes",
+   "Instalaciones originales de 40 años de antigüedad"
+  ],
+  "summary": "Es un chalet típico de Olivos con lote propio y patio real, ideal para reciclar con el presupuesto justo y ganar metros a futuro.",
+  "photos_key": "d1f7795c5d7a",
+  "analyst": "gemini:gemini-3-flash-preview",
+  "analysed_at": "2026-12-22",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-22T04:23:53Z"
+ },
+ "zp-61009421": {
+  "condition": 5,
+  "reform_usd": 1500,
+  "reform_notes": "La propiedad está reciclada a nuevo. El presupuesto estimado es solo para equipamiento básico (aires acondicionados) o detalles de iluminación que falten.",
+  "patio": "small",
+  "patio_m2_est": 10,
+  "patio_seen": false,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": true,
+  "natural_light": 4,
+  "quiet": 4,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Reciclado integral a estrenar",
+   "Terraza de 30m2 con parrilla",
+   "Sin expensas y dueño directo"
+  ],
+  "red_flags": [
+   "Patio de PB muy pequeño (10m2) tipo aire y luz",
+   "Escalera metálica calada poco amigable para mascotas",
+   "Termotanque expuesto en terraza sin protección"
+  ],
+  "summary": "Es un triplex impecable para entrar a vivir ya, aunque el patio de planta baja es mínimo; la verdadera vida al aire libre es en la terraza.",
+  "photos_key": "7403ddc371ae",
+  "analyst": "gemini:gemini-3-flash-preview",
+  "analysed_at": "2026-12-22",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-22T04:24:56Z"
  }
 }
