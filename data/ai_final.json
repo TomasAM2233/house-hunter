@@ -34145,80 +34145,68 @@
   "ts": "2026-12-23T03:46:21Z"
  },
  "ml-MLA4370502028": {
-  "score": 60,
-  "brief": "Lote propio en pasaje de Parque Chas a 5 cuadras del subte. Precio imbatible (USD 1.455/m²), pero el patio es chico (12m²) y hay humedad seria. Gran inversión: comprás tierra en CABA a valor de PH. Ideal para ampliar arriba y ganar valor.",
+  "score": 50,
+  "brief": "Lote propio de 10m de frente a 5 cuadras del subte B por USD 160.000. Precio bajísimo, pero el patio a nivel es apenas un aire y luz de 12 m² y requiere unos USD 22.000 en humedad severa y revoques.",
   "reasons": [
-   "Es lote propio en CABA por USD 160k, una rareza que el algoritmo subestima frente a un PH",
-   "Ubicación estratégica en pasaje ultra tranquilo pero cerca del subte B",
-   "Potencial de revalorización alto al reciclar y ampliar en altura"
+   "Es casa sobre lote propio (122 m²) a 5 cuadras del subte B por solo USD 160.000, una tipología y precio de entrada casi inexistentes en CABA.",
+   "El patio a nivel es mínimo (~12 m², interno), cumpliendo el requisito obligatorio con lo justo y quitándole luminosidad a los ambientes.",
+   "El estado exige resolver humedad severa de cimientos y techos, rozando o superando tu tope de reforma de USD 20.000."
   ],
   "investment": {
-   "score": 8,
-   "why": "Pagás USD 1.300/m² de terreno en una zona donde la tierra es escasa y demandada. Al ser lote propio y no PH, no compartís decisiones y todo el espacio aéreo es plusvalía pura.",
-   "value_10y_pct": 95,
+   "score": 6,
+   "why": "Comprás tierra propia en Parque Chas a ~USD 1.300/m² de terreno real (lote de 122 m²), a 5 cuadras del subte B. El valor lo sostiene el lote, aunque al revender como vivienda exigirá haber resuelto impecablemente la humedad.",
+   "value_10y_pct": 82,
    "upside": [
-    "Posibilidad de construir planta alta duplicando metros",
-    "Zona de alta demanda residencial y baja rotación",
-    "Precio de entrada muy por debajo del promedio de Parque Chas"
+    "Lote propio con 10 metros de frente cerca del subte B por menos de USD 200.000 terminado",
+    "Posibilidad de construir en planta alta sobre la losa/terraza",
+    "Ubicación en pasaje residencial con altísima demanda de tranquilidad"
    ],
    "risks": [
-    "Costo de reforma estructural por humedad puede escalar",
-    "El patio pequeño limita el público familiar si no se aprovecha la terraza",
-    "FOT restrictivo de la zona U23 que limita la altura máxima"
+    "Humedad estructural de cimientos que puede encarecer la obra más de lo presupuestado",
+    "Patio chico que limita el público comprador que busca casa con jardín verde",
+    "Limitaciones de altura por normativa propia de pasajes/Parque Chas (CUR)"
    ]
   },
   "questions": [
    {
-    "q": "¿La humedad de los dormitorios es de cimientos o de techos?",
-    "impact": "Si es de cimientos sin capa aisladora -10; si es solo filtración de techo +5"
+    "q": "¿Qué origen y gravedad tiene la humedad en dormitorios y techos, y hay filtraciones activas de la terraza?",
+    "impact": "Si requiere submuración o rehacer capas aisladoras (-8 puntos); si es condensación/revoque superficial (+4 puntos)."
    },
    {
-    "q": "¿Los 98 m² cubiertos y la terraza están 100% declarados en el plano?",
-    "impact": "Si hay m² sin declarar que impiden crédito -12; si está todo en regla +5"
+    "q": "¿Cuáles son las medidas exactas del patio interno a nivel del suelo?",
+    "impact": "Si tiene menos de 10 m² se acerca a un pozo de aire y luz (-6 puntos); si supera los 18 m² (+4 puntos)."
    },
    {
-    "q": "¿Es apta crédito hipotecario?",
-    "impact": "Si no es apta crédito -8 (achica mercado de reventa); si lo es +3"
+    "q": "¿La propiedad es apta crédito hipotecario bancario y tiene planos de obra registrados?",
+    "impact": "Si es apta crédito con planos al día (+5 puntos); si faltan planos o no califica (-4 puntos)."
    },
    {
-    "q": "¿Cuál es el estado real de las cañerías de agua y la instalación eléctrica?",
-    "impact": "Si hay que hacer todo a nuevo -5 (ya contemplado en reforma, pero suma riesgo)"
-   },
-   {
-    "q": "¿Qué orientación tiene el patio interno?",
-    "impact": "Si recibe sol directo al mediodía +3; si es sombrío -2"
+    "q": "¿Qué zonificación específica tiene el pasaje en el Código Urbanístico y cuántos metros se pueden edificar arriba?",
+    "impact": "Si permite construir una segunda planta completa (+5 puntos); si tiene restricción severa (-3 puntos)."
    }
   ],
   "general_questions": [
    {
-    "q": "¿Tienen el certificado de información catastral actualizado?",
+    "q": "¿Por qué motivo vende la parte propietaria y qué margen de negociación tiene el precio de USD 160.000?",
     "impact": ""
    },
    {
-    "q": "¿La propiedad es una sucesión ya finalizada para escriturar?",
+    "q": "¿El certificado catastral del GCBA ya fue solicitado o está en trámite para confirmar los m² reales?",
     "impact": ""
    },
    {
-    "q": "¿Hace cuánto que la casa está deshabitada?",
+    "q": "¿Cómo es el estado de las cañerías de agua, gas y la instalación eléctrica?",
     "impact": ""
    },
    {
-    "q": "¿Aceptan una oferta agresiva de contado?",
-    "impact": ""
-   },
-   {
-    "q": "¿Cómo es la seguridad del pasaje de noche?",
-    "impact": ""
-   },
-   {
-    "q": "¿Tienen presupuestos previos de empresas de impermeabilización?",
+    "q": "¿La propiedad está desocupada o sujeta a reubicación de los vendedores?",
     "impact": ""
    }
   ],
-  "input_key": "e0ea593ce07f",
-  "model": "gemini-3-flash-preview",
+  "input_key": "612516a554d5",
+  "model": "gemini-flash-latest",
   "at": "2026-12-23",
-  "ts": "2026-12-23T03:47:02Z"
+  "ts": "2026-12-23T17:45:40Z"
  },
  "zp-57423687": {
   "score": 42,
