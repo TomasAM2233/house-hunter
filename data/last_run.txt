@@ -5,11 +5,7 @@ zonaprop palermo-recoleta (None, None) page 1/58: 28 listings
 argenprop VL  page 1/1: 0 listings
 argenprop CABA  page 1/1: 0 listings
 argenprop deptos  page 1/1: 0 listings
-AI read zp-61019430: ok in 65s (gemini-3.6-flash)
 AI failed for zp-61021522: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-AI read ml-MLA2427032829: ok in 31s (gemini-3.6-flash)
-AI read zp-61020495: ok in 71s (gemini-3.6-flash)
-AI failed for ml-MLA2375350391: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
-AI time cap reached (10 min): the rest waits for the next run
-ALERT zp-61021522: Depto · P92 · 57/100 · USD 199,000 · Recoleta
-13461 listings, 211 on the shortlist (61 apartments), 6 waiting for AI
+AI failed for zp-61022156: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)
+Gemini didn't answer 4 times in a row: no more AI reads this run
+13469 listings, 212 on the shortlist (61 apartments), 7 waiting for AI
