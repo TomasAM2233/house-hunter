@@ -42067,5 +42067,71 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-23T03:39:46Z"
+ },
+ "zp-61026594": {
+  "condition": 3,
+  "reform_usd": 14000,
+  "reform_notes": "Resolver ventilación e iluminación de dormitorios ciegos (posibles claraboyas/tiros hacia la terraza), actualización de baño, cocina e instalación eléctrica.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": false,
+  "natural_light": 2,
+  "quiet": 2,
+  "vertical_potential": 0,
+  "apto_credito": true,
+  "highlights": [
+   "Terraza propia transitable de aprox. 47 m²",
+   "Ubicación estratégica en Villa Crespo cerca de Av. Corrientes",
+   "Sin expensas y disposición al frente"
+  ],
+  "red_flags": [
+   "No posee patio ni jardín en planta baja",
+   "Ambos dormitorios son totalmente ciegos (sin ventilación directa)",
+   "Planta baja expuesta directamente a la calle"
+  ],
+  "summary": "Queda descartado para esta pareja porque no tiene patio en planta baja y, para colmo, los dos dormitorios no tienen ventana al exterior.",
+  "photos_key": "f10036f9d766",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-23",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-23T22:24:14Z"
+ },
+ "zp-61028213": {
+  "condition": 1,
+  "reform_usd": 50000,
+  "reform_notes": "Reciclado integral absoluto: rehacer cubiertas, instalaciones completas de agua, luz y gas, baños, cocina inexistente, revoques por humedad y terminación de ambientes en planta alta.",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": false,
+  "corner": false,
+  "ph_stacked": false,
+  "pasillo_ph": true,
+  "natural_light": 1,
+  "quiet": 2,
+  "vertical_potential": 0,
+  "apto_credito": false,
+  "highlights": [
+   "Buena ubicación comercial en Villa Urquiza",
+   "Entrada independiente a la calle",
+   "Metraje total aprovechable a futuro"
+  ],
+  "red_flags": [
+   "Estado de ruina total con árboles creciendo en la mampostería",
+   "No posee patio abierto ni jardín en planta baja (solo patio interno techado)",
+   "Costo de obra supera ampliamente los USD 20.000 disponibles"
+  ],
+  "summary": "Descartalo de inmediato: es una ruina que requiere una reconstrucción total fuera de tu presupuesto y no tiene el patio propio que necesitás.",
+  "photos_key": "e3bc3e20a7bb",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2026-12-23",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-23T22:24:45Z"
  }
 }
