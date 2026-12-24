@@ -32288,67 +32288,72 @@
   "ts": "2026-12-17T21:58:21Z"
  },
  "ml-MLA2382347689": {
-  "score": 36,
-  "brief": "Carece de cochera y ascensor (2do por escalera). Aunque sale USD 187.000 (USD 2.253/m²), da a la ruidosa Av. Santa Fe, el balcón es interno y requiere USD 15.000 en reformas. No cumple tus filtros obligatorios.",
+  "score": 34,
+  "brief": "Falla en obligatorios: sin cochera (el algoritmo erró), sin buena vista (2° piso ruidoso sobre Santa Fe) y balcón a patio de luz. Suma 83 m² a USD 2.253/m² y subte a 1 cuadra, pero subir por escalera castiga fuerte la reventa.",
   "reasons": [
-   "Falta de cochera fija en zona demandada (-8 pts)",
-   "Segundo piso por escalera y gran ruido sobre Av. Santa Fe (-7 pts)",
-   "Falta de balcón al frente y vista abierta (-4 pts)"
+   "No tiene cochera (requisito obligatorio para vos, y el algoritmo le asignó puntaje erróneamente).",
+   "No tiene buena vista ni balcón útil: da al frente ruidoso de Santa Fe en piso bajo y el balcón es interno a un pozo de aire.",
+   "Segundo piso por escalera sin ascensor en edificio de 90 años, lo que limita severamente el público de reventa."
   ],
   "investment": {
    "score": 4,
-   "why": "El valor de USD 2.253/m² parece un 8% inferior a la zona, pero la falta de ascensor y de cochera frena fuerte la reventa. Estar sobre la avenida en un piso 2 resta un segmento enorme de compradores.",
-   "value_10y_pct": 90,
+   "why": "Aunque pide USD 2.253/m² (-8% vs promedio zonal), no compensa la falta de cochera, el ruido constante y subir 2 pisos por escalera. Su techo de reventa está muy condicionado.",
+   "value_10y_pct": 95,
    "upside": [
-    "Cerca del subte D y zona comercial",
-    "Expensas bajas por no tener ascensor ni encargados fijos"
+    "Ubicación con alta conectividad a 150 m del Subte D y Alto Palermo",
+    "Bajas expensas ($150.000) por carecer de ascensor y personal",
+    "Estilo de época con techos altos y pisos de pinotea buscado por un nicho"
    ],
    "risks": [
-    "Dificultad de reventa por piso 2 sin ascensor",
-    "Polución sonora constante por colectivos sobre Av. Santa Fe",
-    "Sin cochera en una zona donde estacionar es muy complejo"
+    "Segundo piso por escalera descarta familias con chicos y adultos mayores",
+    "Ausencia de cochera en una zona donde estacionar es casi imposible",
+    "Polución sonora permanente de Santa Fe en piso 2 sin retiro"
    ]
   },
   "questions": [
    {
-    "q": "¿El balcón tiene metros reales aprovechables y buena luz, o es solo un pulmón de manzana/aire y luz cerrado?",
-    "impact": "Si es amplio e ilumina bien, suma hasta 4 puntos."
+    "q": "¿Qué cerramientos tiene sobre Santa Fe y cuánto atenúan el ruido de colectivos?",
+    "impact": "Si tiene DVH de alta prestación reduce el impacto negativo (+3 puntos); si tiene aberturas originales de madera es invivible (-5 puntos)."
    },
    {
-    "q": "¿Es apto crédito bancario según reglamento y planos?",
-    "impact": "Si es apto crédito, suma 5 puntos por mayor liquidez de reventa."
+    "q": "¿Hay cocheras disponibles en alquiler o venta en un radio de 50 metros y a qué valor?",
+    "impact": "Tener opción de compra/alquiler inmediata alivia la falta de garaje (+4 puntos)."
    },
    {
-    "q": "¿Qué nivel de insonorización tienen los cerramientos hacia Av. Santa Fe?",
-    "impact": "Si tiene DVH de alta calidad que aísle el ruido, suma 4 puntos."
+    "q": "¿Cuáles son las medidas exactas del balcón al patio de aire y qué luz real recibe?",
+    "impact": "Si es inutilizable o muy oscuro resta 3 puntos adicionales."
    },
    {
-    "q": "¿Hay cocheras en alquiler o venta fijas en el edificio contiguo?",
-    "impact": "Si hay opción de alquiler accesible al lado, mitiga en parte la falta de cochera propia (+3 puntos)."
+    "q": "¿Es apto crédito bancario con planos actualizados?",
+    "impact": "Si es apto crédito amplía la liquidez de salida (+3 puntos); si no, resta 2 puntos."
+   },
+   {
+    "q": "¿Cómo están las montantes de gas, agua y electricidad en el edificio de 90 años?",
+    "impact": "Obras pendientes graves o corte de gas bajan 5 puntos."
    }
   ],
   "general_questions": [
    {
-    "q": "¿Cuál es la situación reglamentaria para el uso del patio interno y la colocación de parrilla?",
+    "q": "¿El edificio tuvo adecuación reciente a la normativa de Metrogas?",
     "impact": ""
    },
    {
-    "q": "¿Hay obras o expensas extraordinarias aprobadas para el mantenimiento de fachada o escalera?",
+    "q": "¿El reglamento de copropiedad permite alquiler temporal tipo Airbnb?",
     "impact": ""
    },
    {
-    "q": "¿Está al día la liquidación de expensas y el pago de ABL?",
+    "q": "¿Tienen fondo de reserva constituido o previsión de arreglos en fachada/escalera?",
     "impact": ""
    },
    {
-    "q": "¿Cómo es la presión de agua y la antigüedad de los caños de gas y plomería en el edificio?",
+    "q": "¿Cuál es el motivo de venta y qué margen de negociación sobre los USD 187.000 aceptan?",
     "impact": ""
    }
   ],
-  "input_key": "2429fa9b0a11",
-  "model": "gemini-3.6-flash",
-  "at": "2026-12-14",
-  "ts": "2026-12-14T06:58:47Z"
+  "input_key": "56904e320d8e",
+  "model": "gemini-flash-latest",
+  "at": "2026-12-24",
+  "ts": "2026-12-24T22:23:36Z"
  },
  "zp-60953497": {
   "score": 54,
