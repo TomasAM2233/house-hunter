@@ -38906,13 +38906,13 @@
  },
  "tk-14797904": {
   "condition": 3,
-  "reform_usd": 10000,
-  "reform_notes": "Actualización de cocina y baños, pintura general e impermeabilización de terraza.",
-  "patio": "none",
-  "patio_m2_est": null,
-  "patio_seen": false,
+  "reform_usd": 15000,
+  "reform_notes": "Actualización de cocina y baños, pintura general y adecuación de instalaciones de electricidad y gas.",
+  "patio": "small",
+  "patio_m2_est": 6,
+  "patio_seen": true,
   "terrace": true,
-  "corner": false,
+  "corner": true,
   "ph_stacked": false,
   "pasillo_ph": false,
   "natural_light": 3,
@@ -38920,22 +38920,22 @@
   "vertical_potential": 0,
   "apto_credito": null,
   "highlights": [
-   "Entrada independiente al frente sin expensas",
+   "Entrada independiente al frente y sin expensas",
    "Terraza propia de uso exclusivo",
-   "Excelente ubicación en Villa Urquiza"
+   "Buena ubicación residencial en Villa Urquiza"
   ],
   "red_flags": [
-   "Falta total de fotos del interior y del patio",
-   "Según texto el patio mide 3x2m (solo 6 m2, tipo aire y luz)",
-   "Fachada y estructura con 60 años de antigüedad que requiere revisión"
+   "El patio de planta baja es minúsculo (3x2 m, tipo aire y luz)",
+   "Pisos de granito y acabados de 60 años que requieren modernización",
+   "Ampliaciones en terraza sujetas a autorización de la copropiedad"
   ],
-  "summary": "Ojo que no publicaron fotos del interior ni del patio, y por lo que dice el texto es un espacio de 6 m² que no llega a ser un jardín usable.",
-  "photos_key": "1cb95f7b6b1c",
+  "summary": "Es una buena opción al frente con terraza propia y entrada independiente, pero el patio en planta baja es apenas un pulmón de 6 m² que seguro les quedará muy chico.",
+  "photos_key": "13ee53badbe9",
   "analyst": "gemini:gemini-3.6-flash",
-  "analysed_at": "2026-12-08",
+  "analysed_at": "2026-12-24",
   "prompt_version": 2,
   "note_key": "",
-  "ts": "2026-12-08T23:18:10Z"
+  "ts": "2026-12-24T03:39:50Z"
  },
  "ml-MLA4287950314": {
   "condition": 2,
@@ -42133,5 +42133,50 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-23T22:24:45Z"
+ },
+ "ml-MLA4239949512": {
+  "condition": 5,
+  "reform_usd": 0,
+  "reform_notes": "Está reciclado a nuevo con muy buen gusto y materiales de calidad; no requiere reformas.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 2,
+  "quiet": 4,
+  "vertical_potential": null,
+  "apto_credito": true,
+  "highlights": [
+   "Reciclado a nuevo impecable con DVH y excelentes terminaciones",
+   "Excelente distribución con 2 dormitorios en suite y toilette",
+   "Muy silencioso por ser interno, aislado del ruido de Scalabrini Ortiz"
+  ],
+  "red_flags": [
+   "No tiene cochera (incumple requisito obligatorio)",
+   "Disposición interna con vista nula a pulmón cerrado y poca luz",
+   "Balcón testimonial de apenas 1 m²"
+  ],
+  "summary": "Aunque el departamento está reciclado a nuevo de revista, descartalo de entrada porque no tiene cochera, no tiene vista y el balcón es casi inexistente.",
+  "modern": 5,
+  "balcony": "small",
+  "balcony_m2_est": 1.0,
+  "view": 1,
+  "view_notes": "Vista interna a pared y pulmón de aire y luz del edificio.",
+  "floor_est": 3,
+  "front": "interno",
+  "garage": false,
+  "amenities": [
+   "encargado con vivienda"
+  ],
+  "expensas_ars": 225000,
+  "photos_key": "b001e3312e9b",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-24",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-24T03:36:36Z"
  }
 }
