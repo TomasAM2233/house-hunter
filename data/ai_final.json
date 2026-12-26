@@ -33540,68 +33540,67 @@
   "ts": "2026-12-20T15:59:27Z"
  },
  "zp-60999416": {
-  "score": 40,
-  "brief": "PH de 133 m² (95 cub) con jardín verde de 50 m², terraza y cochera a 12 cuadras de Maipú. Piden USD 220.000 (excede el presupuesto ideal de 210k) y exige USD 15.000 de reformas. Distribución atípica con living arriba.",
+  "score": 33,
+  "brief": "PH con cochera y 50 m² de jardín en PB, pero distribución incómoda (living y cocina en planta alta). Supera los USD 210.000 (pide 220k + 15k de reformas), a más de 12 cuadras de Maipú y sin apto crédito.",
   "reasons": [
-   "El excelente jardín de 50 m² con verde y la cochera propia mejoran la vivibilidad respecto a otros PH.",
-   "Supera el límite de USD 210.000 y requiere USD 15.000 de inversión en cocina y baños.",
-   "Ubicación a 12,4 cuadras de Maipú, más alejada del ideal de 6 cuadras."
+   "Tener jardín propio de 50 m² con cochera en Olivos aporta valor frente al cálculo inicial (+5 puntos).",
+   "La vida social (cocina/living) está en planta alta, separada del jardín de PB, lo que resulta incómodo en el día a día (-3 puntos).",
+   "Precio de entrada alto (USD 220.000 + USD 15.000 de obras) y no apto crédito, alejándolo del comprador típico (-2 puntos)."
   ],
   "investment": {
-   "score": 4,
-   "why": "El precio pedido de USD 220.000 implica un valor de terreno de USD 1.338/m², casi el doble del promedio de la zona (USD 693/m²). La antigüedad de 37 años y la falta de potencial para ampliar limitan la apreciación del inmueble.",
+   "score": 3,
+   "why": "El terreno implícito resulta de USD 1.338/m² (casi el doble que el promedio zonal de USD 693/m²) en un PH sin derechos aéreos. Con 37 años de antigüedad y USD 15.000 de obra necesaria, el costo total (USD 235.000) queda al tope del mercado para un 3 ambientes.",
    "value_10y_pct": 63,
    "upside": [
-    "Jardín propio amplio con verde y terraza con parrilla",
-    "Incluye espacio de cochera",
-    "Zona residencial consolidada en Olivos"
+    "Jardín verde privado y cochera propia en Olivos residencial",
+    "Terraza propia adicional que suma metros descubiertos aprovechables"
    ],
    "risks": [
-    "Sobreprecio en el valor implícito del lote",
-    "Distribución funcional poco convencional (living en planta alta)",
-    "Costo de actualización de baños e instalaciones no recuperable al 100%"
+    "Distribución invertida (área social en PA y parque en PB) difícil de vender",
+    "No califica para crédito hipotecario bancario tradicional",
+    "Precio por m² inflado para un PH a reciclar a 12 cuadras de Maipú"
    ]
   },
   "questions": [
    {
-    "q": "¿Es apto crédito hipotecario con planos y reglamento de copropiedad al día?",
-    "impact": "Si no es apto crédito -8; si está 100% en regla +2"
+    "q": "¿El acceso desde la calle y la cochera son totalmente independientes o comparte pasillo/portón vehicular con otras unidades?",
+    "impact": "Si comparte pasillo común -8; si es entrada al frente totalmente independiente +4"
    },
    {
-    "q": "¿El jardín de 50 m² es de uso exclusivo e integrando solo a esta unidad por plano?",
-    "impact": "Si no figurara como propio en plano -15; si es 100% propio en plano +2"
+    "q": "¿Es apto crédito bancario y los planos de subdivisión reflejan con exactitud los 95 m² cubiertos?",
+    "impact": "Si es apto crédito con planos al día +6; si tiene metros clandestinos -8"
    },
    {
-    "q": "¿Qué estado tienen las cañerías de agua, gas y el cableado eléctrico?",
-    "impact": "Si hay que cambiar cañerías o cableado -5; si están actualizados +4"
+    "q": "¿Cuál es el estado real de cañerías de agua, gas e instalación eléctrica?",
+    "impact": "Si requiere recambio integral de instalaciones -6; si fueron actualizadas hace menos de 10 años +4"
    },
    {
-    "q": "¿Hay antecedentes o signos de humedad de cimientos en planta baja?",
-    "impact": "Si presenta humedad estructural -8; si está seco +3"
+    "q": "¿Hay problemas de humedad de cimientos en la planta baja o filtraciones en la terraza hacia la planta alta?",
+    "impact": "Si presenta humedad estructural -7; si la estructura está sana y seca +3"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Paga expensas o es un PH totalmente independiente sin gastos comunes?",
+    "q": "¿Cuántas unidades funcionales componen el lote y si pagan expensas comunes?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es la orientación del jardín y de las habitaciones en planta alta?",
+    "q": "¿Aceptarían una contraoferta dentro del presupuesto de Tomás (USD 195.000 - 200.000)?",
     "impact": ""
    },
    {
-    "q": "¿Qué margen hay para negociar el precio por debajo de USD 210.000?",
+    "q": "¿Cuál es el motivo de venta y qué plazos de posesión y escrituración manejan?",
     "impact": ""
    },
    {
-    "q": "¿Motivo de venta y plazos estimados para escriturar y entregar la propiedad?",
+    "q": "¿El salvaescaleras instalado se retira antes de la entrega o queda en la propiedad?",
     "impact": ""
    }
   ],
-  "input_key": "7a31d0fed745",
-  "model": "gemini-3.6-flash",
+  "input_key": "b019eac45ba6",
+  "model": "gemini-flash-latest",
   "at": "2026-12-26",
-  "ts": "2026-12-26T16:49:52Z"
+  "ts": "2026-12-26T20:34:45Z"
  },
  "ml-MLA2418130141": {
   "score": 50,
