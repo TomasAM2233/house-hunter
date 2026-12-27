@@ -14425,68 +14425,72 @@
   "ts": "2026-11-07T03:27:56Z"
  },
  "zp-60494823": {
-  "score": 67,
-  "brief": "Precio imbatible (USD 776/m²) a 4 cuadras del Subte B. Tiene patio en PB y terraza con quincho, pero la reforma supera los USD 20.000 por humedad de cimientos y hay que chequear si los m² altos están en planos.",
+  "score": 65,
+  "brief": "Excelente precio de USD 111.000 (USD 776/m²) a 4 cuadras del subte B y 1 de Plaza Almagro. Tiene patio de ~22 m² y terraza propia con quincho, pero requiere reforma integral de ~USD 25.000 por humedad de cimientos e instalaciones viejas.",
   "reasons": [
-   "El valor de compra (USD 111k) deja un margen de revalorización extraordinario que el algoritmo subestima.",
-   "La obra necesaria (~USD 25.000) excede el límite de Tomás y requiere sanear humedad de cimientos compleja.",
-   "El quincho y el escritorio en planta alta probablemente no estén en plano, condicionando el apto crédito."
+   "La relación precio/ubicación es excelente: USD 111.000 a 4 cuadras del subte B deja margen amplio aun gastando más de USD 20.000 en obra (+4 puntos).",
+   "Excelente distribución exterior con patio a nivel de ~22 m² más terraza propia con quincho, combo muy codiciado (+3 puntos).",
+   "El estado general (2/5) exige obra pesada con humedad de cimientos visible, superando levemente el tope de USD 20.000 de Tomás (-3 puntos)."
   ],
   "investment": {
    "score": 8,
-   "why": "Comprar a USD 776/m² en Almagro a 4 cuadras del subte B es una anomalía positiva. Sumando USD 25k-30k de reciclado, el costo total ronda los USD 140k para un PH de 143 m² totales con patio y terraza, tipología que cotiza sobre USD 170k-185k.",
-   "value_10y_pct": 125,
+   "why": "Comprando a USD 111.000 y poniendo USD 25.000 de reforma, el costo total queda en ~USD 136.000 (menos de USD 1.000/m² total). Un PH de 143 m² con patio y terraza en Almagro reciclado cotiza entre USD 170.000 y 190.000.",
+   "value_10y_pct": 118,
    "upside": [
-    "Fuerte plusvalía potencial tras reciclar cocina, baños e instalaciones",
-    "Tipología con alta demanda y poca oferta: patio en PB más terraza propia con quincho",
-    "Ubicación estratégica: a 4 cuadras de estación Medrano (Subte B) y 1 de Plaza Almagro"
+    "Margen de revalorización inmediato tras reciclar cocina, baños y poner en valor patio y terraza.",
+    "Ubicación de alta demanda constante: 4 cuadras del subte B y 1 de Plaza Almagro.",
+    "Tipología buscada (estilo de época con techos altos y espacio descubierto propio sin expensas altas)."
    ],
    "risks": [
-    "Humedad de cimientos severa que puede disparar los costos de obra y plazos",
-    "Superficies cubiertas en terraza no declaradas que compliquen la venta apto crédito",
-    "Convivencia de consorcio en PH antiguo si hay techos o cañerías compartidas deterioradas"
+    "Humedad de cimientos severa que puede encarecer la obra civil si no se ataca de raíz.",
+    "Metros del quincho en planta alta potencialmente no declarados en plano de mensura/subdivisión.",
+    "Reglamento de copropiedad que limite ampliaciones o genere roces con vecinos de la PB."
    ]
   },
   "questions": [
    {
-    "q": "¿El quincho de la terraza y el toilette/escritorio están declarados en el plano de subdivisión?",
-    "impact": "Si figuran en plano y es 100% apto crédito +4; si son m² antirreglamentarios sin declarar -6"
+    "q": "¿El acceso es directo a la calle o comparte pasillo común con otras unidades?",
+    "impact": "Si es por pasillo largo descartaría por requisito obligatorio; si es al frente o entrada corta +3."
    },
    {
-    "q": "¿El ingreso es directo desde la calle o comparte pasillo común (y de qué dimensiones)?",
-    "impact": "Si tiene entrada directa a la calle +4; si es por pasillo largo y oscuro -10 (filtro obligatorio de Tomás)"
+    "q": "¿El quincho y la terraza figuran como superficie propia en la escritura y planos?",
+    "impact": "Si están en regla +4; si el quincho es clandestino o la terraza es común de uso exclusivo -6."
    },
    {
-    "q": "¿Qué diagnóstico técnico tiene la humedad de cimientos en planta baja?",
-    "impact": "Si requiere submuración o la obra pasa de USD 30.000 -7; si es solo tratamiento con inyecciones +2"
+    "q": "¿Cuál es el origen y profundidad de la humedad de cimientos en las paredes internas?",
+    "impact": "Si es superficial/fácil solución +3; si requiere submuración o afecta cimientos estructurales -8."
    },
    {
-    "q": "¿Cómo está la instalación de gas y si cuenta con servicio activo medidor?",
-    "impact": "Si el gas está cortado y requiere adecuación de consorcio -5; si está en regla y activo +2"
+    "q": "¿Es apto crédito bancario?",
+    "impact": "Si es apto crédito +3; si no lo es -2."
+   },
+   {
+    "q": "¿Cuántas unidades componen el consorcio y cuánto se paga de expensas?",
+    "impact": "Si son pocas unidades sin expensas +2; si hay expensas altas o consorcio conflictivo -4."
    }
   ],
   "general_questions": [
    {
-    "q": "¿Cuántas unidades funcionales integran el PH y cómo se dividen los gastos comunes?",
+    "q": "¿Los caños de agua, gas y el cableado eléctrico fueron renovados alguna vez o son originales de hace 60 años?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es la situación del título: sucesión en trámite o listo para escrituración directa?",
+    "q": "¿El suministro de gas está activo y cumple las normas actuales de Metrogas?",
     "impact": ""
    },
    {
-    "q": "¿Cuál es el margen de negociación del precio ante una propuesta de pago contado inmediato?",
+    "q": "¿Qué destino tienen las propiedades linderas y qué altura tienen para evaluar el sol en patio y terraza?",
     "impact": ""
    },
    {
-    "q": "¿Hay filtraciones activas desde la terraza o el quincho hacia los ambientes de planta baja?",
+    "q": "¿Cuál es el motivo de venta y cuál es el margen de negociación sobre los USD 111.000?",
     "impact": ""
    }
   ],
-  "input_key": "112bcb683acd",
+  "input_key": "c7444c88db9b",
   "model": "gemini-flash-latest",
-  "at": "2026-12-25",
-  "ts": "2026-12-25T22:20:19Z"
+  "at": "2026-12-27",
+  "ts": "2026-12-27T00:18:12Z"
  },
  "zp-59449291": {
   "score": 63,
