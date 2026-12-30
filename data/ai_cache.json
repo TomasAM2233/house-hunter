@@ -42698,5 +42698,142 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-29T19:09:30Z"
+ },
+ "ml-MLA2453308861": {
+  "condition": 3,
+  "reform_usd": 30000,
+  "reform_notes": "Reciclado a nuevo de cocina y baños, cambio de aberturas antiguas por DVH, actualización de placares y pulido de pisos.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 3,
+  "quiet": 4,
+  "vertical_potential": null,
+  "apto_credito": false,
+  "highlights": [
+   "Cañerías e instalación eléctrica hechas a nuevo",
+   "Pisos de parquet en buen estado",
+   "Ubicación estratégica en Recoleta"
+  ],
+  "red_flags": [
+   "No tiene cochera (exigencia obligatoria del comprador)",
+   "Expensas disparatadamente altas ($500.000 ARS)",
+   "Vista cerrada y estética anticuada que requiere obra importante"
+  ],
+  "summary": "No va para la pareja: no tiene cochera, la vista es floja y hay que gastar bastante en reformarlo para que quede moderno.",
+  "modern": 2,
+  "balcony": "small",
+  "balcony_m2_est": 2.5,
+  "view": 2,
+  "view_notes": "Vista a contrafrente/pulmón con pared y ventanas de edificios vecinos muy cercanos.",
+  "floor_est": 4,
+  "front": "contrafrente",
+  "garage": false,
+  "amenities": [
+   "baulera",
+   "ascensor"
+  ],
+  "expensas_ars": 500000,
+  "photos_key": "7dc0c7b09896",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-30",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-30T00:04:55Z"
+ },
+ "ml-MLA2396709145": {
+  "condition": 3,
+  "reform_usd": 30000,
+  "reform_notes": "Reciclar a nuevo el baño principal, baño de servicio y cocina; actualizar aberturas de aluminio y pintura general.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 2,
+  "quiet": 3,
+  "vertical_potential": null,
+  "apto_credito": false,
+  "highlights": [
+   "Excelente ubicación en Recoleta cerca de Av. Santa Fe",
+   "Pisos de madera de parquet en buen estado",
+   "Ambientes amplios con buena distribución y dependencia"
+  ],
+  "red_flags": [
+   "Incumple los 3 requisitos clave: sin balcón, sin cochera y vista ciega",
+   "Primer piso oscuro con ventanas directo a pared/patio interno",
+   "Baño y cocina anticuados que requieren reciclar"
+  ],
+  "summary": "Propiedad totalmente descartada para esta búsqueda: no tiene balcón ni cochera, la vista es una pared en un primer piso y requiere bastante obra para modernizarse.",
+  "modern": 2,
+  "balcony": "none",
+  "balcony_m2_est": null,
+  "view": 1,
+  "view_notes": "Vista directa a pared/patio interno a pocos metros en un primer piso.",
+  "floor_est": 1,
+  "front": "frente",
+  "garage": false,
+  "amenities": [
+   "seguridad 24hs"
+  ],
+  "expensas_ars": 360000,
+  "photos_key": "5b10e817e5db",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-30",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-30T00:05:33Z"
+ },
+ "ml-MLA4296026102": {
+  "condition": 3,
+  "reform_usd": 30000,
+  "reform_notes": "Cambio de aberturas por PVC, reemplazo de pisos cerámicos por madera/vinílico y remodelación total de cocina y baños no mostrados.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 4,
+  "quiet": 3,
+  "vertical_potential": null,
+  "apto_credito": false,
+  "highlights": [
+   "Gran balcón aterrazado de 35 m2 con parrilla propia",
+   "Piso 8 al frente con orientación Norte y muy buena luz",
+   "Excelente ubicación en lo mejor de Palermo"
+  ],
+  "red_flags": [
+   "No tiene cochera (requisito obligatorio del comprador)",
+   "Ocultan fotos de cocina y baños por lo que deben estar de época",
+   "Pisos cerámicos anticuados y aberturas viejas de aluminio"
+  ],
+  "summary": "Tiene un terraza genial con parrilla y mucha luz, pero al no tener cochera y requerir obra fuerte en baños y cocina, no encaja con lo que buscan.",
+  "modern": 2,
+  "balcony": "large",
+  "balcony_m2_est": 35,
+  "view": 4,
+  "view_notes": "Vista abierta al entorno urbano desde un octavo piso al frente.",
+  "floor_est": 8,
+  "front": "frente",
+  "garage": false,
+  "amenities": [
+   "Parrilla",
+   "Baulera"
+  ],
+  "expensas_ars": 400000,
+  "photos_key": "cb8dd258c8eb",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-30",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-30T00:07:45Z"
  }
 }
