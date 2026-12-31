@@ -42835,5 +42835,54 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2026-12-30T00:07:45Z"
+ },
+ "ml-MLA4316368430": {
+  "condition": 5,
+  "reform_usd": 0,
+  "reform_notes": "Propiedad nueva a estrenar (2021), no requiere reformas de actualización.",
+  "patio": null,
+  "patio_m2_est": null,
+  "patio_seen": null,
+  "terrace": null,
+  "corner": null,
+  "ph_stacked": null,
+  "pasillo_ph": null,
+  "natural_light": 2,
+  "quiet": 4,
+  "vertical_potential": null,
+  "apto_credito": false,
+  "highlights": [
+   "Edificio nuevo a estrenar (2021)",
+   "Patio/jardín propio de casi 30 m2",
+   "Silencioso al dar al contrafrente"
+  ],
+  "red_flags": [
+   "Es planta baja sin balcón en altura ni vista abierta",
+   "La cochera se comercializa aparte (no incluida)",
+   "Poca luz natural por ser planta baja con orientación Sur"
+  ],
+  "summary": "Es un departamento moderno a estrenar con jardín propio, pero no cumple con los requisitos indispensables de balcón, vista alta ni cochera incluida.",
+  "modern": 4,
+  "balcony": "none",
+  "balcony_m2_est": null,
+  "view": 2,
+  "view_notes": "Vista a patio/jardín propio de planta baja al contrafrente.",
+  "floor_est": 0,
+  "front": "contrafrente",
+  "garage": "optional",
+  "amenities": [
+   "gimnasio",
+   "laundry",
+   "SUM",
+   "terraza",
+   "parrilla"
+  ],
+  "expensas_ars": 480,
+  "photos_key": "5a9beaefb563",
+  "analyst": "gemini:gemini-3.6-flash",
+  "analysed_at": "2026-12-31",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2026-12-31T07:34:51Z"
  }
 }
