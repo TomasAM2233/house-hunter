@@ -12467,72 +12467,66 @@
   "ts": "2026-11-14T03:37:34Z"
  },
  "ml-MLA3403819680": {
-  "score": 62,
-  "brief": "Impresionante precio por pozo en Palermo Hollywood (USD 908/m²), pero es obra para 2027, la cochera no está incluida y el subte queda lejos.",
+  "score": 32,
+  "brief": "Aviso gancho de pozo: USD 125.000 es el precio base para 33 m² (1 amb), no por un 3 amb de 80 m². Entrega recién marzo 2027, cochera aparte (~USD 25k) y subte a 11 cuadras. No cumple tiempos ni metraje a ese valor.",
   "reasons": [
-   "Es un proyecto en pozo con entrega recién en marzo de 2027, lo cual no le sirve a Tomás que busca mudarse pronto.",
-   "El aviso muestra un precio base atractivo pero la cochera es opcional (se paga aparte), sumando costo oculto.",
-   "El subte más cercano (Dorrego) queda a casi 11 cuadras, superando su preferencia de estar cerca del transporte."
+   "Precio engañoso del aviso: USD 125k es la unidad mínima (33 m²); un 3 amb de 80 m² superará holgadamente los USD 230.000.",
+   "Obra en pozo con entrega en marzo 2027: choca de frente con la necesidad de mudarse pronto.",
+   "Cochera no incluida en el valor y ubicación a casi 11 cuadras del subte B (excede el radio de 7 cuadras)."
   ],
   "investment": {
-   "score": 8,
-   "why": "Comprar a USD 908/m² en una zona donde el promedio ronda los USD 3.052/m² deja un margen de apreciación enorme al terminarse la obra en 2027.",
-   "value_10y_pct": 135,
+   "score": 4,
+   "why": "El valor publicado de USD 758/m² es ficticio por ser un aviso multitienda; el m² real de pozo en Palermo Hollywood ronda los USD 2.600-3.000. Comprar en pozo a 3 años ata capital sin renta inmediata y con riesgo de sobrecosto o demoras.",
+   "value_10y_pct": 115,
    "upside": [
-    "Fuerte ganancia de capital por comprar en pozo muy por debajo del valor de la zona",
-    "Alta demanda para alquiler temporario o tradicional en Palermo Hollywood",
-    "Amenities premium que revalorizan el edificio"
+    "Palermo Hollywood mantiene alta demanda de alquiler tradicional y temporario.",
+    "Amenities completos (pileta, gym, terraza) que jerarquizan el edificio terminado."
    ],
    "risks": [
-    "Demoras en la construcción y entrega de la obra",
-    "Incertidumbre macroeconómica a mediano plazo en proyectos en pozo",
-    "Gastos adicionales por la compra de la cochera por separado"
+    "Demoras en la entrega más allá de marzo 2027 y ajustes de cuotas por CAC.",
+    "Expensas muy elevadas a futuro por la escala de amenities y seguridad 24 hs."
    ]
   },
   "questions": [
    {
-    "q": "¿Cuál es el precio exacto de la cochera opcional y si es fija y cubierta?",
-    "impact": "-6 puntos si encarece demasiado el presupuesto total"
+    "q": "¿Cuál es el valor real de lista para una unidad de 3 ambientes de al menos 80 m²?",
+    "impact": "Si supera USD 240.000 queda directamente descartado (-15 puntos)."
    },
    {
-    "q": "¿Qué metrajes exactos descubiertos/balcón/terraza tiene la unidad de 165 m² totales?",
-    "impact": "-4 puntos si el espacio útil no condice con lo esperado"
+    "q": "¿Cuánto cuesta sumar una cochera fija y cubierta en el subsuelo?",
+    "impact": "Si sale más de USD 25.000 o no quedan disponibles, inviable para el plan (-10 puntos)."
    },
    {
-    "q": "¿Cuál es la orientación exacta de la unidad y qué vista real tendrá a la calle Arévalo?",
-    "impact": "-3 puntos si da a pulmón oscuro o contrafrente ruidoso"
+    "q": "¿Qué piso y disposición tienen los 3 ambientes y cómo es la vista real?",
+    "impact": "Piso bajo a contrafrente cerrado resta 5 puntos; piso alto con vista abierta suma 4 puntos."
    },
    {
-    "q": "¿Qué penalidades o cláusulas de cobertura existen ante posibles demoras en la entrega de marzo de 2027?",
-    "impact": "-5 puntos si la constructora no ofrece garantías claras"
+    "q": "¿Cuál es la forma de pago (anticipo en USD y cuotas en pesos CAC o fijas en USD)?",
+    "impact": "Si exige 100% billete o financiamiento riesgoso, baja 5 puntos."
    }
   ],
   "general_questions": [
    {
-    "q": "¿Cuáles son las formas de pago y financiación durante la obra hasta 2027?",
+    "q": "¿Quién es la desarrolladora y qué obras previas finalizadas se pueden auditar?",
     "impact": ""
    },
    {
-    "q": "¿El precio publicado incluye algún tipo de bonificación por pago contado?",
+    "q": "¿El proyecto se estructura como fideicomiso al costo o con precio cerrado?",
     "impact": ""
    },
    {
-    "q": "¿De cuánto se estiman las expensas iniciales teniendo tantos amenities (pileta, SUM, seguridad 24hs)?",
+    "q": "¿Tienen permisos de obra y demolición aprobados y registrados en GCBA?",
     "impact": ""
    },
    {
-    "q": "¿Qué empresa constructora y desarrolladora está a cargo del proyecto?",
-    "impact": ""
-   },
-   {
-    "q": "¿Se aceptan permutas o sólo efectivo?",
+    "q": "¿Está previsto cobrar amenities o terrazas como m² cubiertos en el boleto?",
     "impact": ""
    }
   ],
-  "input_key": "7473f3bff23d",
-  "model": "gemini-flash-lite-latest",
-  "at": "2026-12-17",
-  "ts": "2026-12-17T22:06:38Z"
+  "input_key": "5a2dd3067667",
+  "model": "gemini-flash-latest",
+  "at": "2027-01-01",
+  "ts": "2027-01-01T00:02:20Z"
  },
  "ml-MLA3359606702": {
   "score": 68,
