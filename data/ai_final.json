@@ -8129,68 +8129,76 @@
   "ts": "2026-11-02T03:09:44Z"
  },
  "zp-58912051": {
-  "score": 49,
-  "brief": "Casa de 204 m² (140 m² cubiertos) a USD 240.000 (USD 1.176/m²). Excelente ubicación a 3,5 cdas del tren Cetrángolo. Requiere USD 12.000 en reformas. El precio está en el límite del presupuesto y requiere negociación.",
+  "score": 48,
+  "brief": "Casa en lote propio de 204 m² a 3,5 cuadras del tren Cetrángolo. Jardín y cochera suman mucho, pero los USD 240.000 piden el tope de tu presupuesto y requiere unos USD 12.000 en reformas de cocina y baños.",
   "reasons": [
-   "Precio de lista en el tope máximo negociable (USD 240.000), sumando refacciones excede el presupuesto.",
-   "Excelente relación con el transporte público (3,5 cuadras del tren Cetrángolo).",
-   "Excelente lote de 204 m² con potencial de ampliación de 64 m² por FOT R2."
+   "Lote propio de 204 m² en zona residencial de Olivos con cochera y patio, tipología con mucha más demanda y reventa que un PH (+5 puntos)",
+   "Ubicación excelente para transporte: a solo 3,5 cuadras de la estación Cetrángolo del Mitre (+3 puntos)",
+   "Precio en el techo estricto (USD 240.000) que sumado a la reforma de USD 12.000 supera los USD 250.000 de desembolso inicial (-2 puntos)"
   ],
   "investment": {
    "score": 6,
-   "why": "El terreno implícito de USD 892/m² está en línea con la zona (~USD 875/m²). El valor se sostiene bien por el tamaño del lote (204 m²) y la cercanía al tren, aunque se paga el tope del presupuesto por una estructura de 60 años.",
+   "why": "El terreno de 204 m² en Olivos representa casi el 75% del valor total (USD 892/m² implícito en línea con la zona). Aunque la construcción de 60 años pierde valor, el lote propio con FOT 1.0 y 64 m² libres para ampliar sostiene muy bien el capital.",
    "value_10y_pct": 96,
    "upside": [
-    "Lote propio de 204 m² a 3,5 cuadras de la estación del tren Mitre",
-    "Potencial para edificar hasta 64 m² adicionales según FOT R2 (1.0)",
-    "Valor por m² total competitivo de USD 1.176/m²"
+    "Lote propio en Olivos con posibilidad de edificar hasta 64 m² más por FOT R2",
+    "Demanda constante para casas individuales con jardín y garage cerca del tren",
+    "Potencial de revalorización alta modernizando cocina y baños con USD 12.000"
    ],
    "risks": [
-    "Precio pisotearía el tope de presupuesto sin una contraoferta agresiva",
-    "Antigüedad de 60 años requiere presupuesto inmediato de actualización",
-    "Posibles irregularidades de planos que limiten la venta apto crédito"
+    "Precio de salida de USD 240.000 cerca del límite de liquidez rápida (< USD 250k)",
+    "Cañerías e instalaciones eléctricas de 60 años que pueden encarecer la obra",
+    "Si no es apta crédito achica el universo de compradores para una futura reventa"
    ]
   },
   "questions": [
    {
-    "q": "¿La propiedad posee planos aprobados por los 140 m² cubiertos y es apta crédito?",
-    "impact": "Si no es apta crédito o tiene metros no declarados -8; si tiene todo al día +4"
+    "q": "¿Es apta crédito bancario y tiene los 140 m² declarados en plano?",
+    "impact": "Si es apta crédito +5; si tiene m² sin declarar o no califica -3"
    },
    {
-    "q": "¿En qué estado se encuentran los techos de teja y si hay humedad de cimientos?",
-    "impact": "Si requiere cambio de techo o tratamiento de cimientos -10; si está seco +3"
+    "q": "¿Cuál es el estado real de cañerías de agua, gas y tablero eléctrico?",
+    "impact": "Si están renovadas +4; si son de plomo/hierro a cambiar -5 por mayor costo"
    },
    {
-    "q": "¿Las instalaciones de agua, gas y electricidad son de época o fueron renovadas?",
-    "impact": "Si son originales de 60 años -6; si están recicladas +4"
+    "q": "¿Los techos de teja tienen filtraciones o mantenimiento reciente?",
+    "impact": "Si están impecables +2; si hay que rehacer impermeabilización o maderas -5"
    },
    {
-    "q": "¿El jardín y patio de 30 m² son 100% de uso exclusivo y al nivel del suelo?",
-    "impact": "Si es compartido -15; si es totalmente propio e independiente +3"
+    "q": "¿Cuántos metros cuadrados reales y descubiertos tiene el jardín/patio del fondo?",
+    "impact": "Si supera los 40 m² libres utilizables +3; si es chico o residual -4"
+   },
+   {
+    "q": "¿Qué margen real de negociación tiene el precio de USD 240.000?",
+    "impact": "Si aceptan oferta cercana a USD 215.000-220.000 +8; si es rígido 0"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Aceptan ofertas en torno a los USD 200.000 - 210.000?",
+    "q": "¿La propiedad está desocupada o condicionada a reubicación de los vendedores?",
     "impact": ""
    },
    {
-    "q": "¿Cuáles son los tiempos de escritura y entrega de posesión?",
+    "q": "¿Hay declaratoria de herederos o la documentación está lista para escriturar de inmediato?",
     "impact": ""
    },
    {
-    "q": "¿Qué artefactos (aires acondicionados, estufas) quedan con la casa?",
+    "q": "¿Qué orientación exacta tiene el jardín y cuántas horas de sol directo recibe?",
     "impact": ""
    },
    {
-    "q": "¿Motivo de la venta y estado dominial de la propiedad?",
+    "q": "¿Existe alguna servidumbre de paso o medianera con problemas con los linderos?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuál es el costo mensual de ABL y servicios en la cuadra?",
     "impact": ""
    }
   ],
-  "input_key": "f4aa580b43ed",
-  "model": "gemini-3.6-flash",
-  "at": "2026-12-29",
-  "ts": "2026-12-29T05:11:44Z"
+  "input_key": "b76f38a67078",
+  "model": "gemini-flash-latest",
+  "at": "2027-01-01",
+  "ts": "2027-01-01T18:41:43Z"
  },
  "ap-18470853": {
   "score": 45,
@@ -33827,72 +33835,72 @@
   "ts": "2026-12-23T03:47:34Z"
  },
  "zp-61020495": {
-  "score": 46,
-  "brief": "Lote propio de 189 m² con 168 m² cubiertos en Florida y gran espacio verde. Excede el presupuesto (USD 235.000) y requiere USD 25.000 de refacciones por humedad e instalaciones de 80 años. El desembolso inicial llega a USD 260.000.",
+  "score": 50,
+  "brief": "Lote propio de 8,66x21 en Florida a 8 cuadras de Maipú, con jardín y patio. En contra: pide USD 235.000 (casi tu tope de 240k) y la reforma de USD 25.000 supera tus 20k de presupuesto para entrar.",
   "reasons": [
-   "El precio pide USD 235.000 (excede la meta de USD 210.000) y la refacción ronda USD 25.000, superando el tope de reformas de USD 20.000.",
-   "Lote propio de 8,66 x 21 m en Florida con excelente espacio al aire libre, sin expensas ni pasillos.",
-   "Humedad avanzada de cimientos y techos con cañerías/electricidad de 80 años que requieren obra pesada."
+   "Precio de lista (USD 235.000) sumado a la reforma requerida (~USD 25.000) te deja en USD 260.000, superando tu techo financiero.",
+   "Tiene 80 años de antigüedad con signos de humedad y cañerías/electricidad de época, requiriendo obra pesada inmediata.",
+   "El FOT de la zona (R2, 1.0) está casi al límite con 168 m² construidos sobre 189 m² de lote, dejando poco margen para ampliar."
   ],
   "investment": {
    "score": 6,
-   "why": "El valor del terreno implícito (USD 939/m²) está alineado con la zona de Florida. Sin embargo, al pagar USD 235.000 más USD 25.000 de obra en una casa de 80 años, se absorbe todo el margen de ganancia a corto plazo salvo que se negocie una quita importante en la compra.",
-   "value_10y_pct": 98,
+   "why": "El lote propio de 189 m² en Florida sostiene el valor (terreno implícito USD 939/m² en línea con la zona). Sin embargo, a USD 235.000 más USD 25.000 de obra quedás en USD 260.000, reduciendo el público comprador a futuro.",
+   "value_10y_pct": 100,
    "upside": [
-    "Lote propio en Florida, tipología de altísima demanda y fácil reventa.",
-    "Distribución con 168 m² cubiertos que permite redistribuir y modernizar sin ampliar superficie.",
-    "Posibilidad de negociar fuerte el precio por el estado de las instalaciones."
+    "Lote propio clásico de 8,66 m de frente en excelente sector residencial de Florida.",
+    "Distribución en dos plantas con 4 dormitorios que admite modernización funcional.",
+    "Tierra con valor consolidado a menos de 8 cuadras de Maipú y del tren."
    ],
    "risks": [
-    "Sobrepaso del presupuesto total al sumar compra más refacción estructural.",
-    "Vicios ocultos de humedad de cimientos y techos que encarezcan la obra.",
-    "Crecimiento limitado por norma R2 (FOT 1.0, casi al límite de edificabilidad)."
+    "Costo de obra imprevisible por vicios ocultos dada la antigüedad de 80 años.",
+    "Poco FOT remanente (~21 m²) para expandir metros vendibles.",
+    "Precio total terminado supera los USD 250.000, achicando el mercado de reventa."
    ]
   },
   "questions": [
    {
-    "q": "¿Tiene humedad de cimientos activa en planta baja y rajaduras estructurales en los techos?",
-    "impact": "Si la humedad es grave y estructural -10 puntos; si es solo falta de pintura/impermeabilización +5 puntos"
+    "q": "¿Los 168 m² cubiertos y la planta alta están 100% declarados en planos municipales?",
+    "impact": "Si faltan planos o la planta alta es clandestina -8 puntos; si está todo en regla +3 puntos."
    },
    {
-    "q": "¿Los planos están actualizados con la planta alta construida y la casa es apta crédito?",
-    "impact": "Si no está en planos o no es apta crédito -8 puntos; si está 100% en regla y apta crédito +4 puntos"
+    "q": "¿El origen de las manchas de humedad es cimientos, filtración de terrazas o cañerías rotas?",
+    "impact": "Si es cimientos grave o losas con filtración estructural -6 puntos; si es pintura descascarada sin daño estructural +3 puntos."
    },
    {
-    "q": "¿Aceptan una oferta agresiva cercana a USD 200.000 para compensar la reforma?",
-    "impact": "Si aceptan oferta cercana a 200k +10 puntos; si el precio es inflexible -5 puntos"
+    "q": "¿La propiedad es formalmente apta crédito hipotecario?",
+    "impact": "Si no es apta crédito -4 puntos; si está lista para escriturar con crédito +3 puntos."
    },
    {
-    "q": "¿Cuál es el estado real de la red de agua, gas y electricidad?",
-    "impact": "Si hay que cambiar cañerías e instalación eléctrica completa -5 puntos; si están parcialmente renovadas +3 puntos"
+    "q": "¿Las cañerías de agua, gas y el cableado eléctrico fueron cambiados o son los originales de 80 años?",
+    "impact": "Si son originales a nuevo -5 puntos (mayor costo de reforma); si fueron renovados hace menos de 20 años +4 puntos."
+   },
+   {
+    "q": "¿Qué margen de contraoferta tienen sabiendo que requiere actualización integral?",
+    "impact": "Si aceptan oferta cercana a USD 200.000-210.000 +8 puntos; si no bajan de USD 230.000 -4 puntos."
    }
   ],
   "general_questions": [
    {
-    "q": "¿Cuál es el motivo de la venta y hace cuánto está publicada?",
+    "q": "¿El inmueble tiene sucesión terminada e inscripta o es venta directa?",
     "impact": ""
    },
    {
-    "q": "¿Hay deudas de ABL, ARBA o servicios pendientes?",
+    "q": "¿Qué destino tienen las propiedades linderas y qué altura tienen construida al lado?",
     "impact": ""
    },
    {
-    "q": "¿Está lista para escriturar de inmediato o está sujeta a sucesión/trámite judicial?",
+    "q": "¿Cuál es el valor bimestral de ARBA y la tasa municipal de Vicente López?",
     "impact": ""
    },
    {
-    "q": "¿Qué orientación tiene el patio interno y la terraza?",
-    "impact": ""
-   },
-   {
-    "q": "¿Cómo es la circulación y el nivel de ruido en la cuadra durante el día y la noche?",
+    "q": "¿La casa está desocupada o supeditada a reubicación de los propietarios?",
     "impact": ""
    }
   ],
-  "input_key": "7ad189760ae8",
-  "model": "gemini-3.6-flash",
+  "input_key": "376b888f0e12",
+  "model": "gemini-flash-latest",
   "at": "2027-01-01",
-  "ts": "2027-01-01T04:09:19Z"
+  "ts": "2027-01-01T18:39:32Z"
  },
  "zp-61017473": {
   "score": 55,
@@ -34688,67 +34696,64 @@
   "ts": "2027-01-01T04:11:58Z"
  },
  "zp-61041352": {
-  "score": 53,
-  "brief": "Lote propio de 10x25m en Olivos con 118 m² de jardín libre, garaje doble y 129 m² cubiertos. Requiere refacción (~USD 18.000). A 14 cuadras de Maipú. Pide USD 240.000, lo que exige una negociación agresiva hacia los USD 210.000.",
+  "score": 48,
+  "brief": "Lote propio de 10x25 con 118 m² de jardín y gran potencial. En contra: USD 240.000 toca tu techo máximo, exige USD 18.000 de reforma y queda a 14 cuadras de Maipú, casi al límite de tu radio.",
   "reasons": [
-   "Lote propio de 10x25 m en Olivos con terreno de 250 m² que conserva muy bien su valor frente a un PH",
-   "Jardín al fondo de 118 m² a nivel y gran capacidad de cochera",
-   "Precio de lista en USD 240.000 está en el tope negociable y requiere refacción integral de instalaciones"
+   "El lote propio de 250 m² con 10 m de frente y fondo libre de 118 m² supera ampliamente lo que ofrecen los PH en este rango (+6)",
+   "El precio de USD 240.000 está en tu límite absoluto y sumando la reforma básica supera los USD 258.000 (-5)",
+   "Está a 14 cuadras de Av. Maipú y a más de 18 del tren, muy lejos del ideal de 6 cuadras para caminar (-4)"
   ],
   "investment": {
-   "score": 7,
-   "why": "El valor radica en el lote propio de 250 m² con 10 metros de frente en una zona residencial consolidada de Olivos. Comprando con margen de negociación (cerca de USD 215.000) y refaccionando, la propiedad gana mucha liquidez y valor de reventa frente a la oferta de PHs.",
-   "value_10y_pct": 88,
+   "score": 6,
+   "why": "El valor de la tierra (250 m² a USD 563/m² implícito) defiende la inversión en Olivos, pero pagar USD 240.000 por una construcción de 40 años a reciclar limita el margen de ganancia inmediata.",
+   "value_10y_pct": 87,
    "upside": [
-    "Lote propio de 10 m de frente con 250 m² en Olivos",
-    "Potencial de amplios metros a construir o quincho/pileta en jardín",
-    "Alta demanda de reventa para casas individuales con jardín y garage"
+    "Lote propio estándar (10x25) en zona R2 que permite construir hasta 250 m² totales (121 m² libres)",
+    "Posibilidad de reciclar e independizar sector en planta alta para renta o estudio",
+    "Tipología de casa con cochera y jardín amplio que siempre tiene demanda familiar consolidada"
    ],
    "risks": [
-    "Costo de renovación de instalaciones (agua, gas, electricidad) de 40 años",
-    "Ubicación a 14 cuadras de Maipú, en el límite del rango aceptado"
+    "Precio de entrada alto para el estado original de cañerías e instalaciones eléctricas",
+    "Ubicación a 14 cuadras de Maipú que reduce el valor por m² terminado frente a Olivos este",
+    "Ticket total post-obra superior a USD 260.000, techo donde compite con casas listas para entrar"
    ]
   },
   "questions": [
    {
-    "q": "¿Es apta crédito hipotecario y tiene los planos actualizados con la planta alta?",
-    "impact": "Si no es apta crédito o restan metros por declarar -8; si está 100% en regla +5"
+    "q": "¿Están los planos actualizados con los 27 m² de la planta alta declarados y es apta crédito?",
+    "impact": "Si no tiene planos o no es apta crédito -8; si está 100% en regla +4"
    },
    {
-    "q": "¿Cuál es el estado real de los techos y de las tuberías de agua y gas?",
-    "impact": "Si requiere rehacer techos o cañerías completas -6; si están funcionales +3"
+    "q": "¿Qué antigüedad y estado tienen las cañerías de agua, desagües e instalación de gas?",
+    "impact": "Si requiere cambio integral de cañerías -5; si fueron renovadas +4"
    },
    {
-    "q": "¿Hay humedad de cimientos en muros interiores o perimetrales del patio?",
-    "impact": "Si presenta humedad grave de cimientos -7; si es solo pintura descascarada +2"
+    "q": "¿Hay problemas de humedad de cimientos en planta baja o filtraciones en techos?",
+    "impact": "Si hay humedad estructural grave -6; si son solo detalles de pintura +2"
    },
    {
-    "q": "¿Aceptan una oferta en torno a USD 210.000 - 215.000?",
-    "impact": "Si aceptan la negociación a USD 210.000 +10; si se plantan en USD 240.000 -8"
+    "q": "¿La cochera y el patio sufren anegamientos en días de lluvia intensa?",
+    "impact": "Si entra agua en garaje o jardín -7; si drena bien +2"
    }
   ],
   "general_questions": [
    {
-    "q": "¿Cuáles son los motivos de la venta y qué plazos manejan para la escritura y entrega?",
-    "impact": ""
+    "q": "¿Qué margen real de negociación tiene el precio de USD 240.000 ante una oferta de contado?",
+    "impact": "Permite saber si se acerca al presupuesto ideal de USD 210.000"
    },
    {
-    "q": "¿Qué gastos fijos de ARBA y Tasa Municipal paga actualmente?",
-    "impact": ""
+    "q": "¿El inmueble está desocupado o condicionado a reubicación de los vendedores?",
+    "impact": "Define los tiempos de posesión y obra"
    },
    {
-    "q": "¿Hay construcciones linderas en altura que resten luz o privacidad al jardín?",
-    "impact": ""
-   },
-   {
-    "q": "¿La estructura de la planta alta sobre el garage permite ampliaciones adicionales?",
-    "impact": ""
+    "q": "¿El espacio techado al fondo del patio está en condiciones estructurales de ser quincho?",
+    "impact": "Permite proyectar costos de terminación exterior"
    }
   ],
-  "input_key": "3399518cd35e",
-  "model": "gemini-3.6-flash",
+  "input_key": "d39460366b47",
+  "model": "gemini-flash-latest",
   "at": "2027-01-01",
-  "ts": "2027-01-01T04:15:11Z"
+  "ts": "2027-01-01T18:40:43Z"
  },
  "zp-61046506": {
   "score": 28,
@@ -35209,5 +35214,141 @@
   "model": "gemini-3.6-flash",
   "at": "2027-01-01",
   "ts": "2027-01-01T04:24:07Z"
+ },
+ "zp-61033898": {
+  "score": 42,
+  "brief": "Tríplex reciclado de 100 m² cubiertos a 7 cuadras del tren Florida por USD 185.000. En contra: no tiene patio real (solo pozo de aire de ~8 m² y terraza arriba), distribución incómoda en 3 plantas y sin cochera.",
+  "reasons": [
+   "El espacio exterior en PB es solo un patio interno/aire y luz de ~8 m²; depender de la terraza va contra tu prioridad de jardín a nivel.",
+   "Distribución en tríplex (3 plantas) sin cochera en Florida: producto incómodo que restringe fuerte la demanda al revender.",
+   "Al ser PH tipo tríplex en complejo, el terreno es indiviso y el potencial de construir hacia arriba es nulo."
+  ],
+  "investment": {
+   "score": 4,
+   "why": "No se compra tierra propia sino una fracción indivisa en un complejo de tríplex, lo que anula el upside de lote. La tipología de 3 plantas sin cochera ni verde a nivel sufre más depreciación y cuesta revenderla en Zona Norte frente a PHs tipo casa.",
+   "value_10y_pct": 89,
+   "upside": [
+    "Estado impecable para entrar a vivir sin gastar en obra inmediata",
+    "Buena ubicación a 7 cuadras de la estación Florida (Mitre)",
+    "Precio por m² (USD 1.423) dentro de valores lógicos de mercado"
+   ],
+   "risks": [
+    "Falta de cochera en zona residencial de Florida castiga la liquidez de salida",
+    "Público acotado: familias con chicos o adultos mayores descartan tríplex con tantas escaleras",
+    "Riesgo de m² ampliados en terraza no regularizados en el plano de subdivisión"
+   ]
+  },
+  "questions": [
+   {
+    "q": "¿Cuáles son las medidas exactas del patio de PB y qué luz recibe?",
+    "impact": "Si es solo un pozo de aire y luz inutilizable -5; si permite armar sector de estar al aire libre +2"
+   },
+   {
+    "q": "¿Está 100% regularizada en plano la superficie de la 3ra planta y terraza?",
+    "impact": "Si hay m² sin declarar que impidan crédito bancario -8; si está en regla +2"
+   },
+   {
+    "q": "¿Paga expensas o comparte gastos de bomba/luces comunes con los otros tríplex?",
+    "impact": "Si tiene expensas altas -4; si no paga nada +2"
+   },
+   {
+    "q": "¿Qué tal es la acústica respecto a las unidades pegadas en medianeras?",
+    "impact": "Si se escuchan ruidos cotidianos de los vecinos -5; si las paredes son dobles/aisladas +2"
+   }
+  ],
+  "general_questions": [
+   {
+    "q": "¿Las instalaciones de agua, gas y electricidad fueron cambiadas a nuevo en la reforma?",
+    "impact": ""
+   },
+   {
+    "q": "¿Hay cocheras en alquiler disponibles en la misma cuadra?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuál es el motivo de la venta y qué margen de negociación tiene el precio?",
+    "impact": ""
+   },
+   {
+    "q": "¿La venta está condicionada a la reubicación de los propietarios?",
+    "impact": ""
+   }
+  ],
+  "input_key": "bc7da21dfb0b",
+  "model": "gemini-flash-latest",
+  "at": "2027-01-01",
+  "ts": "2027-01-01T18:40:03Z"
+ },
+ "zp-61064335": {
+  "score": 46,
+  "brief": "Lote propio con 11 m de frente en Olivos a USD 1.339/m². Piden USD 225k (sobre tu tope de 210k) y con USD 18k de obra quedás al límite. Falta ver el patio real y el techo liviano complica ampliar arriba.",
+  "reasons": [
+   "Lote propio con 11 metros de frente en Olivos a valor de tierra razonable (USD 952/m² implícito), activo escaso que defiende valor.",
+   "La cubierta liviana/inclinada anula la chance de construir una segunda planta sobre losa sin rehacer la estructura.",
+   "Omisión total en fotos de baños, cocina y patio, lo que anticipa obra pesada que podría superar tus USD 20.000 de presupuesto."
+  ],
+  "investment": {
+   "score": 6,
+   "why": "El terreno implícito a USD 952/m² está en línea con la zona (USD 1.009/m²), ofreciendo soporte de valor. Al ser lote propio de 11 m de frente en Olivos y menos de USD 250k, tiene reventa fluida, aunque el desgaste edilicio y la falta de losa limitan la plusvalía a 10 años (96%).",
+   "value_10y_pct": 96,
+   "upside": [
+    "Lote propio de 11 metros de frente, muy buscado para refacción en una sola planta",
+    "Precio por m² total (USD 1.339) competitivo para casa en Olivos",
+    "Permite construir ~58 m² adicionales bajo zonificación R2"
+   ],
+   "risks": [
+    "Techo sin losa que encarece cualquier ampliación en altura",
+    "Instalaciones originales de 50 años que pueden demandar renovación integral no prevista",
+    "Patio chico (~28-40 m²) para ser lote propio, lo que acota el público comprador"
+   ]
+  },
+  "questions": [
+   {
+    "q": "¿Qué superficie y estado real tiene el patio descubierto?",
+    "impact": "Si tiene más de 40 m² utilizables y verdes +5; si es un pulmón de cemento de menos de 25 m² -6"
+   },
+   {
+    "q": "¿De qué material es el techo (losa de viguetas o chapa/madera)?",
+    "impact": "Si tiene losa transitable lista para construir arriba +6; si es chapa/madera sin capacidad portante se mantiene puntaje bajo en ampliación"
+   },
+   {
+    "q": "¿En qué estado se encuentran las cañerías de agua, gas y la instalación eléctrica?",
+    "impact": "Si están renovadas +6 (ahorra gran parte de los USD 18.000); si son originales de plomo/hierro -5"
+   },
+   {
+    "q": "¿Está la propiedad apta para crédito hipotecario y con planos al día?",
+    "impact": "Si es apta crédito y planos coinciden con los 110 m² +4; si hay metros sin declarar o sucesión pendiente -8"
+   },
+   {
+    "q": "¿Cuál es el margen real de negociación en el precio?",
+    "impact": "Si aceptan oferta cercana a USD 205.000 +8 (entra en tu presupuesto); si no bajan de USD 220.000 -4"
+   }
+  ],
+  "general_questions": [
+   {
+    "q": "¿Cuál es el motivo de la venta y qué plazos de escrituración y posesión manejan?",
+    "impact": ""
+   },
+   {
+    "q": "¿Hay humedad de cimientos visible en muros perimetrales o medianeras?",
+    "impact": ""
+   },
+   {
+    "q": "¿El garage cubierto quita luz natural a los ambientes sociales?",
+    "impact": ""
+   },
+   {
+    "q": "¿Qué tipo de construcciones linderas hay a los lados y al fondo (casas bajas o edificios)?",
+    "impact": ""
+   },
+   {
+    "q": "¿Cuánto abona de impuesto municipal (ABL) y ARBA mensualmente?",
+    "impact": ""
+   }
+  ],
+  "input_key": "e1c5e00e4164",
+  "model": "gemini-flash-latest",
+  "at": "2027-01-01",
+  "ts": "2027-01-01T18:42:16Z"
  }
 }
