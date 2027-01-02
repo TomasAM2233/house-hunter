@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01 19:16",
+ "generated_at": "2027-01-02 00:25",
  "status": {
   "zonaprop": {
    "ok": true,
    "count": 1842,
    "complete": false,
-   "at": "2027-01-01 18:58",
-   "mode": "partial",
+   "at": "2027-01-02 00:16",
+   "mode": "newest",
    "full_at": "2026-12-29 04:43"
   },
   "tokko": {
@@ -28,9 +28,9 @@
   "argenprop": {
    "ok": true,
    "count": 0,
-   "complete": true,
-   "at": "2027-01-01 18:58",
-   "mode": "full",
+   "complete": false,
+   "at": "2027-01-02 00:16",
+   "mode": "newest",
    "full_at": "2027-01-01 18:58"
   }
  },
@@ -61803,7 +61803,7 @@
    "pct": 91,
    "pct_score": 50.2,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -71304,7 +71304,7 @@
    "pct": 93,
    "pct_score": 51.6,
    "pct_n": 8415,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -77919,7 +77919,7 @@
    "flags": [],
    "pcts": {
     "m2": 74,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": 0,
     "land": 64,
     "kept": 62
@@ -79229,7 +79229,7 @@
    "pct": 82,
    "pct_score": 44.5,
    "pct_n": 8664,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -80139,7 +80139,7 @@
    "pct": 83,
    "pct_score": 44.9,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -87888,7 +87888,7 @@
    "pct": 77,
    "pct_score": 42.4,
    "pct_n": 8664,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -88180,7 +88180,7 @@
     "Toilette": "1",
     "Antigüedad": "50"
    },
-   "credit_pill": false,
+   "credit_pill": true,
    "publisher": "Avila's Personal Shopper Inmobiliario",
    "modified": "2026-12-30T12:34:33-0500",
    "kind": "depto",
@@ -88207,7 +88207,7 @@
    "pct": 68,
    "pct_score": 50.0,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -94779,7 +94779,7 @@
     "ppm2": 39,
     "build": null,
     "land": 54,
-    "kept": 40
+    "kept": 39
    },
    "build_m2": null,
    "land": {
@@ -110799,7 +110799,7 @@
    "pct": 100,
    "pct_score": 71.7,
    "pct_n": 8622,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geocode_query": "Eduardo Wilde 700, Vicente López, Vicente López, Buenos Aires",
    "geo": null,
@@ -111477,7 +111477,7 @@
     "m2": 86,
     "ppm2": 53,
     "build": 43,
-    "land": 49,
+    "land": 48,
     "kept": 75
    },
    "build_m2": 30,
@@ -114666,7 +114666,7 @@
    ],
    "pcts": {
     "m2": 74,
-    "ppm2": 28,
+    "ppm2": 27,
     "build": 74,
     "land": 36,
     "kept": 32
@@ -115727,7 +115727,7 @@
    "pct": 10,
    "pct_score": 24.6,
    "pct_n": 7930,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -129879,7 +129879,7 @@
    },
    "credit_pill": false,
    "publisher": "CARPANELLI NEGOCIOS INMOBILIARIOS",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T17:48:22-0500",
    "kind": "depto",
    "features_text": [],
    "first_seen": "2026-12-31",
@@ -129892,7 +129892,7 @@
    "pct": 98,
    "pct_score": 61.9,
    "pct_n": 5299,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -133466,7 +133466,7 @@
    "pct": 97,
    "pct_score": 61.2,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -133622,7 +133622,7 @@
    "pct": 98,
    "pct_score": 61.1,
    "pct_n": 8097,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -137283,7 +137283,7 @@
    "pct": 96,
    "pct_score": 60.4,
    "pct_n": 5299,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -138883,7 +138883,7 @@
     "Toilette": "1",
     "Antigüedad": "45"
    },
-   "credit_pill": true,
+   "credit_pill": false,
    "publisher": "GUILLENI PROPIEDADES",
    "modified": "2027-01-01T13:23:34-0500",
    "kind": "depto",
@@ -138910,7 +138910,7 @@
    "pct": 96,
    "pct_score": 60.2,
    "pct_n": 5331,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -154135,7 +154135,7 @@
    "pct": 93,
    "pct_score": 57.7,
    "pct_n": 1950,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -155589,6 +155589,167 @@
    "score_calc": 57.6
   },
   {
+   "id": "zp-61065403",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-3-ambientes-con-patio-en-venta-palermo-61065403.html",
+   "title": "Departamento 3 Ambientes con Patio en Venta - Palermo Soho",
+   "type": "departamento",
+   "price_usd": 110000,
+   "total_m2": 62.0,
+   "covered_m2": 55.0,
+   "ambientes": 3.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "garage": 0,
+   "age_years": 60.0,
+   "address": "Gurruchaga al 2100, Palermo",
+   "zone": "Palermo",
+   "address_exact": true,
+   "lat": -34.5856783,
+   "lng": -58.4233479,
+   "description": "Ofrecemos a la venta este departamento de 3 ambientes con patio ubicado en pb al frente, en la mejor zona de Palermo Soho, a metros de la reconocida parrilla Don Julio y de una gran variedad de propuestas gastronomicas. Este departamento es una excelente oportunidad para aquellos que buscan un hogar cómodo y muy bien ubicado en el vibrante Barrio de Palermo. A pocas cuadras de avenidas principales como Santa Fe y Scalabrini Ortiz, lo que ofrece excelente conectividad y acceso directo a redes de subte y colectivo. Cuenta con living comedor y cocina independiente con salida a un luminoso patio, el cual posee conexión para lavarropas. Dos dormitorios, cada uno con su placard empotrado, y un baño completo. Pisos de parquet en buen estado en living comedor y habitaciones. Todos los ambientes son luminosos y cuentan con ventilación natural. La calefacción es central por losa radiante y tiene aire acondicionado frio calor en una de sus habitaciones. El edificio tiene encargado con vivienda. Corredor Responsable: Alejandro Avila - cucicba 6220 / cmcpsi 6682Avila’s Personal Shopper InmobiliarioArmenia 2105 - Piso 5 - Palermo SohoTe. 4800. 3146aviso legal: La ficha, los planos y las imágenes son facilitadas por Avila’s al solo efecto de otorgar una rápida visualización del inmueble. Todas las medidas y superficies expuestas son meramente descriptivas y surgen de la información suministrada por el propietario, por lo cual se deja expresamente aclarado que pueden existir diferencias con las medidas exactas que surgen de la realidad y/o de la escritura. Y el valor consignado de expensas mensual está sujeto a verificación y/o ajuste.",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485948.jpg?isFirstImage=true",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485866.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485953.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485880.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485902.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485851.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485932.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485888.jpg"
+   ],
+   "tags": {
+    "Disposición": "Frente",
+    "Luminoso": null,
+    "Orientación": "N",
+    "Superficie total": "62",
+    "Superficie cubierta": "55",
+    "Ambientes": "3",
+    "Dormitorios": "2",
+    "Baño": "1",
+    "Antigüedad": "60"
+   },
+   "credit_pill": true,
+   "publisher": "Avila's Personal Shopper Inmobiliario",
+   "modified": "2026-12-30T12:44:35-0500",
+   "kind": "depto",
+   "features_text": [],
+   "first_seen": "2026-12-30",
+   "price_history": [
+    [
+     "2026-12-30",
+     110000
+    ]
+   ],
+   "pct": 93,
+   "pct_score": 57.6,
+   "pct_n": 5334,
+   "last_seen": "2027-01-02",
+   "active": true,
+   "geo": {
+    "region": "caba",
+    "ref": "subte Plaza Italia (D)",
+    "ref_blocks": 5.1,
+    "maipu_blocks": null,
+    "puente_blocks": 71.4,
+    "villa_blocks": null,
+    "station": {
+     "name": "Plaza Italia",
+     "line": "Subte D",
+     "blocks": 5.1,
+     "effective_blocks": 5.1
+    },
+    "park": {
+     "name": "Plaza Italia",
+     "m": 513
+    },
+    "zoning": null
+   },
+   "ai": null,
+   "score": 57.6,
+   "components": {
+    "price": {
+     "value": 1.0,
+     "points": 18.0,
+     "max": 18,
+     "why": "USD 110.000 efectivo, 2.000/m² cub."
+    },
+    "investment": {
+     "value": 0.85,
+     "points": 13.7,
+     "max": 16,
+     "why": "USD 2.000/m² cub. contra ~2.474 de la zona (-19%), reventa normal"
+    },
+    "modern": {
+     "value": 0.35,
+     "points": 5.6,
+     "max": 16,
+     "why": "sin IA; antigüedad 60.0 años"
+    },
+    "view": {
+     "value": 0.49,
+     "points": 5.9,
+     "max": 12,
+     "why": "piso 5"
+    },
+    "space": {
+     "value": 0.12,
+     "points": 1.4,
+     "max": 12,
+     "why": "62 m² tot, 55 cub, 3 amb"
+    },
+    "location": {
+     "value": 0.53,
+     "points": 5.3,
+     "max": 10,
+     "why": "plaza a 5 cdas (Plaza Italia), subte D a 5 cdas (Plaza Italia)"
+    },
+    "balcony": {
+     "value": 0.3,
+     "points": 1.8,
+     "max": 6,
+     "why": "no menciona balcón"
+    },
+    "garage": {
+     "value": 0.2,
+     "points": 0.8,
+     "max": 4,
+     "why": "no aclara cochera"
+    },
+    "light": {
+     "value": 0.75,
+     "points": 3.0,
+     "max": 4,
+     "why": "luminoso según aviso"
+    },
+    "credit": {
+     "value": 1,
+     "points": 2,
+     "max": 2,
+     "why": "apto crédito"
+    }
+   },
+   "discard": [
+    "62 m² (< 80)",
+    "no menciona cochera"
+   ],
+   "flags": [
+    "sin análisis IA",
+    "cochera sin confirmar",
+    "balcón sin confirmar"
+   ],
+   "pcts": {
+    "m2": 24,
+    "ppm2": 93,
+    "build": null,
+    "land": null,
+    "kept": null
+   },
+   "build_m2": null,
+   "land": null,
+   "score_calc": 57.6
+  },
+  {
    "id": "zp-60420469",
    "source": "zonaprop",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-2-dorm.-venta-olivos-maipu-uzal-60420469.html",
@@ -156480,7 +156641,7 @@
     "Baños": "2",
     "Antigüedad": "25"
    },
-   "credit_pill": false,
+   "credit_pill": true,
    "publisher": "NAVARRO TORRES BIENES RAÍCES",
    "modified": "2027-01-01T12:19:36-0500",
    "kind": "depto",
@@ -156495,7 +156656,7 @@
    "pct": 93,
    "pct_score": 57.4,
    "pct_n": 5331,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -156813,6 +156974,158 @@
    "pct": 97,
    "pct_score": 57.4,
    "pct_n": 8685
+  },
+  {
+   "id": "zp-61072986",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-departamento-palermo-semipiso-al-frente-61072986.html",
+   "title": "Venta Departamento Palermo Semipiso Al Frente Reciclado",
+   "type": "departamento",
+   "price_usd": 190000,
+   "total_m2": 85.0,
+   "covered_m2": 80.0,
+   "ambientes": 3.0,
+   "bedrooms": 2.0,
+   "bathrooms": 2.0,
+   "garage": 0,
+   "age_years": 25.0,
+   "address": "Guemes 4100, Recoleta",
+   "zone": "Recoleta",
+   "address_exact": true,
+   "lat": -34.58168411,
+   "lng": -58.42466736,
+   "description": "Departamento en venta en palermo al frente apto credito. cuarto piso. Muy luminoso. Amplio Living. Cocina y Lavadero independientes. 2 baños. 2 dormitorios. Calefacción a gas. Balcón aterraza corrido. expensas: 450. 000. excelente calidad constructiva. Acepta permuta. Servicios: Agua Corriente, Cloacas, Electricidad, Gas, Pavimento, Teléfono, Videocable. Otros Servicios: Bicicletero, Dependencia, Extractor Aire, Lobby, Recepción, Reciclado, Sistema contra incendio, Terraza del Edificio",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/07/29/86/720x532/2101677855.jpg?isFirstImage=true",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/07/29/86/720x532/2101677826.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/07/29/86/720x532/2101677850.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/07/29/86/720x532/2101677867.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/07/29/86/720x532/2101677841.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/07/29/86/720x532/2101677848.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/07/29/86/720x532/2101677844.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/07/29/86/720x532/2101677852.jpg"
+   ],
+   "tags": {
+    "Disposición": "Frente",
+    "Luminoso": "Muy luminoso",
+    "Orientación": "O",
+    "Superficie total": "85",
+    "Superficie cubierta": "80",
+    "Ambientes": "3",
+    "Dormitorios": "2",
+    "Baños": "2",
+    "Antigüedad": "25"
+   },
+   "credit_pill": false,
+   "publisher": "NAVARRO TORRES BIENES RAÍCES",
+   "modified": "2027-01-01T18:23:40-0500",
+   "kind": "depto",
+   "features_text": [],
+   "first_seen": "2027-01-02",
+   "price_history": [
+    [
+     "2027-01-02",
+     190000
+    ]
+   ],
+   "last_seen": "2027-01-02",
+   "active": true,
+   "geo": {
+    "region": "caba",
+    "ref": "subte Plaza Italia (D)",
+    "ref_blocks": 3.3,
+    "maipu_blocks": null,
+    "puente_blocks": 67.3,
+    "villa_blocks": null,
+    "station": {
+     "name": "Plaza Italia",
+     "line": "Subte D",
+     "blocks": 3.3,
+     "effective_blocks": 3.3
+    },
+    "park": {
+     "name": "Plaza Italia",
+     "m": 295
+    },
+    "zoning": null
+   },
+   "ai": null,
+   "score": 57.4,
+   "components": {
+    "price": {
+     "value": 0.64,
+     "points": 11.6,
+     "max": 18,
+     "why": "USD 190.000 efectivo, 2.375/m² cub."
+    },
+    "investment": {
+     "value": 0.66,
+     "points": 10.6,
+     "max": 16,
+     "why": "USD 2.375/m² cub. contra ~2.518 de la zona (-6%), reventa normal"
+    },
+    "modern": {
+     "value": 0.65,
+     "points": 10.4,
+     "max": 16,
+     "why": "sin IA; antigüedad 25.0 años, el aviso dice reciclado/moderno"
+    },
+    "view": {
+     "value": 0.43,
+     "points": 5.2,
+     "max": 12,
+     "why": "piso 4"
+    },
+    "space": {
+     "value": 0.24,
+     "points": 2.9,
+     "max": 12,
+     "why": "85 m² tot, 80 cub, 3 amb"
+    },
+    "location": {
+     "value": 0.73,
+     "points": 7.3,
+     "max": 10,
+     "why": "plaza a 3 cdas (Plaza Italia), subte D a 3 cdas (Plaza Italia)"
+    },
+    "balcony": {
+     "value": 0.6,
+     "points": 3.6,
+     "max": 6,
+     "why": "balcón según aviso"
+    },
+    "garage": {
+     "value": 0.2,
+     "points": 0.8,
+     "max": 4,
+     "why": "no aclara cochera"
+    },
+    "light": {
+     "value": 0.75,
+     "points": 3.0,
+     "max": 4,
+     "why": "luminoso según aviso"
+    },
+    "credit": {
+     "value": 1,
+     "points": 2,
+     "max": 2,
+     "why": "apto crédito"
+    }
+   },
+   "discard": [
+    "no menciona cochera",
+    "duplicado de zp-60986910"
+   ],
+   "flags": [
+    "sin análisis IA",
+    "cochera sin confirmar"
+   ],
+   "duplicate_of": "zp-60986910",
+   "score_calc": 57.4,
+   "pct": 92,
+   "pct_score": 57.4,
+   "pct_n": 5334
   },
   {
    "id": "zp-55995921",
@@ -161972,7 +162285,7 @@
    "pct": 96,
    "pct_score": 56.7,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -165147,7 +165460,7 @@
     "Cochera": "1",
     "Antigüedad": "45"
    },
-   "credit_pill": false,
+   "credit_pill": true,
    "publisher": "O´DUCH Negocios Inmobiliarios",
    "modified": "2026-12-31T11:48:10-0500",
    "kind": "casa",
@@ -165162,7 +165475,7 @@
    "pct": 96,
    "pct_score": 56.3,
    "pct_n": 8550,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -171316,167 +171629,6 @@
    "score_calc": 55.8
   },
   {
-   "id": "zp-61065403",
-   "source": "zonaprop",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-3-ambientes-con-patio-en-venta-palermo-61065403.html",
-   "title": "Departamento 3 Ambientes con Patio en Venta - Palermo Soho",
-   "type": "departamento",
-   "price_usd": 110000,
-   "total_m2": 62.0,
-   "covered_m2": 55.0,
-   "ambientes": 3.0,
-   "bedrooms": 2.0,
-   "bathrooms": 1.0,
-   "garage": 0,
-   "age_years": 60.0,
-   "address": "Gurruchaga al 2100, Palermo",
-   "zone": "Palermo",
-   "address_exact": true,
-   "lat": -34.5856783,
-   "lng": -58.4233479,
-   "description": "Ofrecemos a la venta este departamento de 3 ambientes con patio ubicado en pb al frente, en la mejor zona de Palermo Soho, a metros de la reconocida parrilla Don Julio y de una gran variedad de propuestas gastronomicas. Este departamento es una excelente oportunidad para aquellos que buscan un hogar cómodo y muy bien ubicado en el vibrante Barrio de Palermo. A pocas cuadras de avenidas principales como Santa Fe y Scalabrini Ortiz, lo que ofrece excelente conectividad y acceso directo a redes de subte y colectivo. Cuenta con living comedor y cocina independiente con salida a un luminoso patio, el cual posee conexión para lavarropas. Dos dormitorios, cada uno con su placard empotrado, y un baño completo. Pisos de parquet en buen estado en living comedor y habitaciones. Todos los ambientes son luminosos y cuentan con ventilación natural. La calefacción es central por losa radiante y tiene aire acondicionado frio calor en una de sus habitaciones. El edificio tiene encargado con vivienda. Corredor Responsable: Alejandro Avila - cucicba 6220 / cmcpsi 6682Avila’s Personal Shopper InmobiliarioArmenia 2105 - Piso 5 - Palermo SohoTe. 4800. 3146aviso legal: La ficha, los planos y las imágenes son facilitadas por Avila’s al solo efecto de otorgar una rápida visualización del inmueble. Todas las medidas y superficies expuestas son meramente descriptivas y surgen de la información suministrada por el propietario, por lo cual se deja expresamente aclarado que pueden existir diferencias con las medidas exactas que surgen de la realidad y/o de la escritura. Y el valor consignado de expensas mensual está sujeto a verificación y/o ajuste.",
-   "photos": [
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485948.jpg?isFirstImage=true",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485866.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485953.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485880.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485902.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485851.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485932.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/54/03/720x532/2101485888.jpg"
-   ],
-   "tags": {
-    "Disposición": "Frente",
-    "Luminoso": null,
-    "Orientación": "N",
-    "Superficie total": "62",
-    "Superficie cubierta": "55",
-    "Ambientes": "3",
-    "Dormitorios": "2",
-    "Baño": "1",
-    "Antigüedad": "60"
-   },
-   "credit_pill": false,
-   "publisher": "Avila's Personal Shopper Inmobiliario",
-   "modified": "2026-12-30T12:44:35-0500",
-   "kind": "depto",
-   "features_text": [],
-   "first_seen": "2026-12-30",
-   "price_history": [
-    [
-     "2026-12-30",
-     110000
-    ]
-   ],
-   "pct": 89,
-   "pct_score": 55.7,
-   "pct_n": 5322,
-   "last_seen": "2027-01-01",
-   "active": true,
-   "geo": {
-    "region": "caba",
-    "ref": "subte Plaza Italia (D)",
-    "ref_blocks": 5.1,
-    "maipu_blocks": null,
-    "puente_blocks": 71.4,
-    "villa_blocks": null,
-    "station": {
-     "name": "Plaza Italia",
-     "line": "Subte D",
-     "blocks": 5.1,
-     "effective_blocks": 5.1
-    },
-    "park": {
-     "name": "Plaza Italia",
-     "m": 513
-    },
-    "zoning": null
-   },
-   "ai": null,
-   "score": 55.7,
-   "components": {
-    "price": {
-     "value": 1.0,
-     "points": 18.0,
-     "max": 18,
-     "why": "USD 110.000 efectivo, 2.000/m² cub."
-    },
-    "investment": {
-     "value": 0.81,
-     "points": 13.0,
-     "max": 16,
-     "why": "USD 2.000/m² cub. contra ~2.474 de la zona (-19%), le faltan cosas que pide el comprador"
-    },
-    "modern": {
-     "value": 0.35,
-     "points": 5.6,
-     "max": 16,
-     "why": "sin IA; antigüedad 60.0 años"
-    },
-    "view": {
-     "value": 0.49,
-     "points": 5.9,
-     "max": 12,
-     "why": "piso 5"
-    },
-    "space": {
-     "value": 0.12,
-     "points": 1.4,
-     "max": 12,
-     "why": "62 m² tot, 55 cub, 3 amb"
-    },
-    "location": {
-     "value": 0.53,
-     "points": 5.3,
-     "max": 10,
-     "why": "plaza a 5 cdas (Plaza Italia), subte D a 5 cdas (Plaza Italia)"
-    },
-    "balcony": {
-     "value": 0.3,
-     "points": 1.8,
-     "max": 6,
-     "why": "no menciona balcón"
-    },
-    "garage": {
-     "value": 0.2,
-     "points": 0.8,
-     "max": 4,
-     "why": "no aclara cochera"
-    },
-    "light": {
-     "value": 0.75,
-     "points": 3.0,
-     "max": 4,
-     "why": "luminoso según aviso"
-    },
-    "credit": {
-     "value": 0.4,
-     "points": 0.8,
-     "max": 2,
-     "why": "no aclara"
-    }
-   },
-   "discard": [
-    "62 m² (< 80)",
-    "no menciona cochera"
-   ],
-   "flags": [
-    "sin análisis IA",
-    "cochera sin confirmar",
-    "balcón sin confirmar"
-   ],
-   "pcts": {
-    "m2": 24,
-    "ppm2": 93,
-    "build": null,
-    "land": null,
-    "kept": null
-   },
-   "build_m2": null,
-   "land": null,
-   "score_calc": 55.7
-  },
-  {
    "id": "zp-60300685",
    "source": "zonaprop",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-tres-ambientes-con-dependencia-en-palermo.-60300685.html",
@@ -171870,7 +172022,7 @@
    "pct": 96,
    "pct_score": 55.7,
    "pct_n": 8550,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -172230,7 +172382,7 @@
    "pct": 89,
    "pct_score": 55.7,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -172513,7 +172665,7 @@
    "pct": 89,
    "pct_score": 55.7,
    "pct_n": 5319,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -174159,188 +174311,6 @@
    "score_calc": 55.6
   },
   {
-   "id": "zp-60422049",
-   "source": "zonaprop",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-ph-2-dorm.-venta-vicente-lopez-maipu-rio-60422049.html",
-   "title": "PH 2 Dorm. Venta - Vicente López - Maipu/ Río",
-   "type": "ph",
-   "price_usd": 165000,
-   "total_m2": 111.0,
-   "covered_m2": 81.0,
-   "ambientes": 3.0,
-   "bedrooms": 2.0,
-   "bathrooms": 1.0,
-   "garage": 1.0,
-   "age_years": 7.0,
-   "address": "Aristóbulo Del Valle al 1700 Entre Chacabuco y Caseros, Vicente López",
-   "zone": "Vicente López",
-   "address_exact": true,
-   "lat": -34.5377631435,
-   "lng": -58.4799096483,
-   "description": "Muy lindo ph al Frente en planta baja en muy buena ubicación de Florida. Cuenta con Tres ambientes y garage para un auto, ubicado en excelente ubicación en Florida, cerca de varios medios de transporte. Dos dormitorios amplios con pisos de parquet. Cocina con comedor, living comedor y un baño completo. Patio y hermosa Terraza. Garage para un auto mediano con entrada independiente. Venta no condicionada, Escucha Ofertas!! Muy buena distribución y sin Expensas! Venta no condicionada. Código de propiedad: dho<span class='descripcionDatosAnunciante'><button class='btn btn-link js-verDatos' href='#'>Ver datos</button></span>Con más de 40 años de experiencia, en dic Propiedades entendemos el valor de tu búsqueda. Somos una empresa familiar liderada por sus dueños y respaldada por un equipo multidisciplinario de profesionales dedicados a concretar tus objetivos. Nuestros números avalan nuestro compromiso: • 1. 700 propiedades en comercialización. • 137. 000 tasaciones realizadas con precisión• 950. 000 m2 vendidos con éxito. • 35. 000 unidades de pozo comercializadas. Te esperamos de lunes a sábados en nuestras oficinas de caba y Zona Norte. ___ * * * ___________________________________________________________________________________* * ** * * Información Importante y Aviso Legal * * *La presente publicación es de carácter orientativo. Se deja constancia que toda la información, las medidas (totales y parciales), superficies (m²), antigüedad y valores de expensas consignados son aproximados y están sujetos a verificación, ajuste y/o ratificación con la documentación pertinente. El precio del inmueble y su disponibilidad pueden ser modificados sin previo aviso. Inmuebles en Construcción: Los detalles de terminación y fechas de entrega están sujetos a revisión técnica y contractual. Terrenos: La información sobre metros construibles es meramente orientativa; el interesado deberá realizar las consultas pertinentes ante los organismos correspondientes. Documentación: Los gastos expresados (expensas, abl, impuestos) refieren a la última información recabada y deben ser confirmados antes de cualquier operación. Material Gráfico: Las fotografías, planos y renders son de carácter ilustrativo, no vinculante ni contractual. dic propiedades S. A. Actúa exclusivamente en carácter de comercializadora de los inmuebles ofrecidos. La información provista no compromete contractualmente a la empresa. __________________________________________________________________________________Javier Del Coro Igarzabal | cmcpsi Mat. Nº 4499María Amparo Coello | cucicba Mat. Nº 5147dic propiedades S. A. |. ar",
-   "photos": [
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056496.jpg?isFirstImage=true",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056356.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056889.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056819.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056389.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056366.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056331.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056645.jpg"
-   ],
-   "tags": {
-    "Disposición": "Frente",
-    "Luminoso": "Muy luminoso",
-    "Orientación": "S",
-    "Superficie total": "111",
-    "Superficie cubierta": "81",
-    "Ambientes": "3",
-    "Dormitorios": "2",
-    "Baño": "1",
-    "Cochera": "1",
-    "Antigüedad": "7"
-   },
-   "credit_pill": true,
-   "publisher": "DIC PROPIEDADES S.A.",
-   "modified": "2026-12-31T04:44:12-0500",
-   "kind": "casa",
-   "features_text": [],
-   "first_seen": "2026-10-31",
-   "price_history": [
-    [
-     "2026-10-31",
-     165000
-    ]
-   ],
-   "pct": 96,
-   "pct_score": 55.6,
-   "pct_n": 8685,
-   "last_seen": "2027-01-01",
-   "active": true,
-   "geo": {
-    "region": "gba",
-    "ref": "Maipú",
-    "ref_blocks": 2.8,
-    "maipu_blocks": 2.8,
-    "puente_blocks": 3.5,
-    "villa_blocks": 37.7,
-    "station": {
-     "name": "Aristóbulo del Valle",
-     "line": "Belgrano Norte",
-     "blocks": 1.8,
-     "effective_blocks": 2.8
-    },
-    "park": {
-     "name": "plaza / parque",
-     "m": 227
-    },
-    "zoning": {
-     "code": "R2",
-     "name": "Residencial media baja densidad",
-     "fos": 0.6,
-     "fot": 1.0,
-     "height_m": 10.5,
-     "edge": null
-    }
-   },
-   "ai": null,
-   "score": 55.6,
-   "components": {
-    "price": {
-     "value": 0.67,
-     "points": 12.0,
-     "max": 18,
-     "why": "USD 165.000 efectivo, 1.486/m²"
-    },
-    "space": {
-     "value": 0.05,
-     "points": 0.8,
-     "max": 14,
-     "why": "111 m² tot, 81 cub, 3 amb"
-    },
-    "location": {
-     "value": 0.72,
-     "points": 10.1,
-     "max": 14,
-     "why": "3 cuadras a Maipú, 2 a est. Aristóbulo del Valle (Belgrano Norte), plaza a 2 cdas (plaza / parque)"
-    },
-    "condition": {
-     "value": 0.7,
-     "points": 7.7,
-     "max": 11,
-     "why": "sin IA; antigüedad 7.0 años"
-    },
-    "patio": {
-     "value": 0.4,
-     "points": 3.6,
-     "max": 9,
-     "why": "menciona patio/jardín"
-    },
-    "investment": {
-     "value": 0.57,
-     "points": 10.2,
-     "max": 18,
-     "why": "terreno implícito USD 620/m² (zona ~USD 894/m²), en 10 años la construcción pierde ~USD 14.386, valor estimado a 10 años ~106% del precio, PH: lote compartido, estimado"
-    },
-    "vertical": {
-     "value": 0.15,
-     "points": 0.6,
-     "max": 4,
-     "why": "heurística: PH"
-    },
-    "credit": {
-     "value": 1,
-     "points": 6,
-     "max": 6,
-     "why": "apto crédito"
-    },
-    "garage": {
-     "value": 1,
-     "points": 3,
-     "max": 3,
-     "why": "1 cochera"
-    },
-    "quiet": {
-     "value": 0.38,
-     "points": 0.8,
-     "max": 2,
-     "why": "cerca de avenida"
-    },
-    "light": {
-     "value": 0.75,
-     "points": 0.8,
-     "max": 1,
-     "why": "luminoso según aviso"
-    }
-   },
-   "discard": [
-    "a 2.8 cuadras de Maipú (muy cerca)",
-    "a 3.5 cuadras de Puente Saavedra"
-   ],
-   "flags": [
-    "sin análisis IA"
-   ],
-   "pcts": {
-    "m2": 50,
-    "ppm2": 52,
-    "build": null,
-    "land": 82,
-    "kept": 85
-   },
-   "build_m2": null,
-   "land": {
-    "land_m2": 89,
-    "implied": 620,
-    "market": 894,
-    "building": 109810,
-    "building_h": 95424,
-    "value_h": 174990,
-    "kept": 1.061,
-    "age_assumed": false
-   },
-   "score_calc": 55.6
-  },
-  {
    "id": "zp-60420451",
    "source": "zonaprop",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-chalet-2-dorm.-venta-olivos-roche-60420451.html",
@@ -175456,7 +175426,7 @@
    },
    "credit_pill": false,
    "publisher": "NAVARRO TORRES BIENES RAÍCES",
-   "modified": "2026-12-31T09:26:37-0500",
+   "modified": "2027-01-01T18:17:47-0500",
    "kind": "depto",
    "features_text": [],
    "first_seen": "2026-12-31",
@@ -175469,7 +175439,7 @@
    "pct": 88,
    "pct_score": 55.5,
    "pct_n": 5319,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -180935,7 +180905,7 @@
     "Baños": "2",
     "Antigüedad": "25"
    },
-   "credit_pill": false,
+   "credit_pill": true,
    "publisher": "NAVARRO TORRES BIENES RAÍCES",
    "modified": "2026-12-31T09:27:43-0500",
    "kind": "depto",
@@ -180950,7 +180920,7 @@
    "pct": 87,
    "pct_score": 55.1,
    "pct_n": 5319,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -182721,7 +182691,7 @@
    "pct": 87,
    "pct_score": 55.0,
    "pct_n": 5316,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -183628,14 +183598,30 @@
    },
    "discard": [
     "a 2.8 cuadras de Maipú (muy cerca)",
-    "a 3.5 cuadras de Puente Saavedra",
-    "duplicado de zp-60422049"
+    "a 3.5 cuadras de Puente Saavedra"
    ],
    "flags": [
     "sin análisis IA"
    ],
-   "duplicate_of": "zp-60422049",
-   "score_calc": 54.9
+   "score_calc": 54.9,
+   "pcts": {
+    "m2": 50,
+    "ppm2": 52,
+    "build": null,
+    "land": 82,
+    "kept": 84
+   },
+   "build_m2": null,
+   "land": {
+    "land_m2": 89,
+    "implied": 620,
+    "market": 894,
+    "building": 109810,
+    "building_h": 95424,
+    "value_h": 174990,
+    "kept": 1.061,
+    "age_assumed": false
+   }
   },
   {
    "id": "zp-60922862",
@@ -184989,7 +184975,7 @@
    "pct": 95,
    "pct_score": 54.7,
    "pct_n": 8685,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -204274,7 +204260,7 @@
    },
    "credit_pill": false,
    "publisher": "CARPANELLI NEGOCIOS INMOBILIARIOS",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T14:48:14-0500",
    "kind": "casa",
    "features_text": [],
    "first_seen": "2026-12-31",
@@ -204287,7 +204273,7 @@
    "pct": 94,
    "pct_score": 53.4,
    "pct_n": 8645,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -207200,7 +207186,7 @@
    "pct": 94,
    "pct_score": 53.2,
    "pct_n": 7680,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -214701,7 +214687,7 @@
    "pct": 94,
    "pct_score": 52.8,
    "pct_n": 8616,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -216131,7 +216117,7 @@
    "pct": 94,
    "pct_score": 52.7,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -218214,7 +218200,7 @@
    },
    "credit_pill": false,
    "publisher": "CARPANELLI NEGOCIOS INMOBILIARIOS",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T17:48:22-0500",
    "kind": "casa",
    "features_text": [],
    "first_seen": "2026-12-31",
@@ -218227,7 +218213,7 @@
    "pct": 94,
    "pct_score": 52.6,
    "pct_n": 8645,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -226087,6 +226073,172 @@
    "score_calc": 52.1
   },
   {
+   "id": "zp-60422049",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-ph-2-dorm.-venta-vicente-lopez-maipu-rio-60422049.html",
+   "title": "PH 2 Dorm. Venta - Vicente López - Maipu/ Río",
+   "type": "ph",
+   "price_usd": 165000,
+   "total_m2": 111.0,
+   "covered_m2": 81.0,
+   "ambientes": 3.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "garage": 1.0,
+   "age_years": 7.0,
+   "address": "Aristóbulo Del Valle al 1700 Entre Chacabuco y Caseros, Vicente López",
+   "zone": "Vicente López",
+   "address_exact": true,
+   "lat": -34.5377631435,
+   "lng": -58.4799096483,
+   "description": "Muy lindo ph al Frente en planta baja en muy buena ubicación de Florida. Cuenta con Tres ambientes y garage para un auto, ubicado en excelente ubicación en Florida, cerca de varios medios de transporte. Dos dormitorios amplios con pisos de parquet. Cocina con comedor, living comedor y un baño completo. Patio y hermosa Terraza. Garage para un auto mediano con entrada independiente. Venta no condicionada, Escucha Ofertas!! Muy buena distribución y sin Expensas! Venta no condicionada. Código de propiedad: dho<span class='descripcionDatosAnunciante'><button class='btn btn-link js-verDatos' href='#'>Ver datos</button></span>Con más de 40 años de experiencia, en dic Propiedades entendemos el valor de tu búsqueda. Somos una empresa familiar liderada por sus dueños y respaldada por un equipo multidisciplinario de profesionales dedicados a concretar tus objetivos. Nuestros números avalan nuestro compromiso: • 1. 700 propiedades en comercialización. • 137. 000 tasaciones realizadas con precisión• 950. 000 m2 vendidos con éxito. • 35. 000 unidades de pozo comercializadas. Te esperamos de lunes a sábados en nuestras oficinas de caba y Zona Norte. ___ * * * ___________________________________________________________________________________* * ** * * Información Importante y Aviso Legal * * *La presente publicación es de carácter orientativo. Se deja constancia que toda la información, las medidas (totales y parciales), superficies (m²), antigüedad y valores de expensas consignados son aproximados y están sujetos a verificación, ajuste y/o ratificación con la documentación pertinente. El precio del inmueble y su disponibilidad pueden ser modificados sin previo aviso. Inmuebles en Construcción: Los detalles de terminación y fechas de entrega están sujetos a revisión técnica y contractual. Terrenos: La información sobre metros construibles es meramente orientativa; el interesado deberá realizar las consultas pertinentes ante los organismos correspondientes. Documentación: Los gastos expresados (expensas, abl, impuestos) refieren a la última información recabada y deben ser confirmados antes de cualquier operación. Material Gráfico: Las fotografías, planos y renders son de carácter ilustrativo, no vinculante ni contractual. dic propiedades S. A. Actúa exclusivamente en carácter de comercializadora de los inmuebles ofrecidos. La información provista no compromete contractualmente a la empresa. __________________________________________________________________________________Javier Del Coro Igarzabal | cmcpsi Mat. Nº 4499María Amparo Coello | cucicba Mat. Nº 5147dic propiedades S. A. |. ar",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056496.jpg?isFirstImage=true",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056356.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056889.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056819.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056389.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056366.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056331.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/20/49/720x532/2085056645.jpg"
+   ],
+   "tags": {
+    "Disposición": "Frente",
+    "Luminoso": "Muy luminoso",
+    "Orientación": "S",
+    "Superficie total": "111",
+    "Superficie cubierta": "81",
+    "Ambientes": "3",
+    "Dormitorios": "2",
+    "Baño": "1",
+    "Cochera": "1",
+    "Antigüedad": "7"
+   },
+   "credit_pill": false,
+   "publisher": "DIC PROPIEDADES S.A.",
+   "modified": "2026-12-31T04:44:12-0500",
+   "kind": "casa",
+   "features_text": [],
+   "first_seen": "2026-10-31",
+   "price_history": [
+    [
+     "2026-10-31",
+     165000
+    ]
+   ],
+   "pct": 93,
+   "pct_score": 52.0,
+   "pct_n": 8685,
+   "last_seen": "2027-01-02",
+   "active": true,
+   "geo": {
+    "region": "gba",
+    "ref": "Maipú",
+    "ref_blocks": 2.8,
+    "maipu_blocks": 2.8,
+    "puente_blocks": 3.5,
+    "villa_blocks": 37.7,
+    "station": {
+     "name": "Aristóbulo del Valle",
+     "line": "Belgrano Norte",
+     "blocks": 1.8,
+     "effective_blocks": 2.8
+    },
+    "park": {
+     "name": "plaza / parque",
+     "m": 227
+    },
+    "zoning": {
+     "code": "R2",
+     "name": "Residencial media baja densidad",
+     "fos": 0.6,
+     "fot": 1.0,
+     "height_m": 10.5,
+     "edge": null
+    }
+   },
+   "ai": null,
+   "score": 52.0,
+   "components": {
+    "price": {
+     "value": 0.67,
+     "points": 12.0,
+     "max": 18,
+     "why": "USD 165.000 efectivo, 1.486/m²"
+    },
+    "space": {
+     "value": 0.05,
+     "points": 0.8,
+     "max": 14,
+     "why": "111 m² tot, 81 cub, 3 amb"
+    },
+    "location": {
+     "value": 0.72,
+     "points": 10.1,
+     "max": 14,
+     "why": "3 cuadras a Maipú, 2 a est. Aristóbulo del Valle (Belgrano Norte), plaza a 2 cdas (plaza / parque)"
+    },
+    "condition": {
+     "value": 0.7,
+     "points": 7.7,
+     "max": 11,
+     "why": "sin IA; antigüedad 7.0 años"
+    },
+    "patio": {
+     "value": 0.4,
+     "points": 3.6,
+     "max": 9,
+     "why": "menciona patio/jardín"
+    },
+    "investment": {
+     "value": 0.57,
+     "points": 10.2,
+     "max": 18,
+     "why": "terreno implícito USD 620/m² (zona ~USD 894/m²), en 10 años la construcción pierde ~USD 14.386, valor estimado a 10 años ~106% del precio, PH: lote compartido, estimado"
+    },
+    "vertical": {
+     "value": 0.15,
+     "points": 0.6,
+     "max": 4,
+     "why": "heurística: PH"
+    },
+    "credit": {
+     "value": 0.4,
+     "points": 2.4,
+     "max": 6,
+     "why": "no aclara"
+    },
+    "garage": {
+     "value": 1,
+     "points": 3,
+     "max": 3,
+     "why": "1 cochera"
+    },
+    "quiet": {
+     "value": 0.38,
+     "points": 0.8,
+     "max": 2,
+     "why": "cerca de avenida"
+    },
+    "light": {
+     "value": 0.75,
+     "points": 0.8,
+     "max": 1,
+     "why": "luminoso según aviso"
+    }
+   },
+   "discard": [
+    "a 2.8 cuadras de Maipú (muy cerca)",
+    "a 3.5 cuadras de Puente Saavedra",
+    "duplicado de tk-4017333"
+   ],
+   "flags": [
+    "sin análisis IA"
+   ],
+   "duplicate_of": "tk-4017333",
+   "score_calc": 52.0
+  },
+  {
    "id": "zp-60125913",
    "source": "zonaprop",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-venta-departamento-tipo-ph-4-ambientes-95-m-sup2--33-60125913.html",
@@ -233628,12 +233780,12 @@
    "discard": [
     "a 2.8 cuadras de Maipú (muy cerca)",
     "a 3.5 cuadras de Puente Saavedra",
-    "duplicado de zp-60422049"
+    "duplicado de tk-4017333"
    ],
    "flags": [
     "sin análisis IA"
    ],
-   "duplicate_of": "zp-60422049",
+   "duplicate_of": "tk-4017333",
    "score_calc": 51.7
   },
   {
@@ -250733,6 +250885,166 @@
    "score_calc": 50.9
   },
   {
+   "id": "zp-61066448",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-3-ambientes-en-libertador-y-callao-61066448.html",
+   "title": "3 Ambientes en Libertador y Callao",
+   "type": "departamento",
+   "price_usd": 119000,
+   "total_m2": 48.0,
+   "covered_m2": 45.0,
+   "ambientes": 3.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "garage": 0,
+   "age_years": 50.0,
+   "address": "Av. del Libertador  al 1000, Recoleta",
+   "zone": "Recoleta",
+   "address_exact": true,
+   "lat": -34.5861882,
+   "lng": -58.3872575,
+   "description": "Cómodo departamento de 3 ambientes de 45 m², ubicado en un séptimo piso lateral, en una excelente zona de Recoleta. Living-comedor Cocina independiente Lavadero 2 dormitorios con pisos de parquet Baño completo Baulera Calefacción central Encargado con vivienda permanente Seguridad nocturna Su disposición lateral ofrece tranquilidad y buen aislamiento del ruido de Av. Del Libertador. Excelente ubicación, con gran conectividad y cercanía a Plaza Francia, Patio Bullrich, espacios verdes, centros de salud, universidades, comercios y una amplia variedad gastronómica. En cumplimiento con la ley 5115, se informa que el inmueble no es accesible para personas con discapacidad física o movilidad reducida. Corredor interviniente: Milagros Sarachaga cucicba 7799 Paolo Menghi cucicba 9171 cmcpdjlm 1005La tasación, intermediación y la conclusión de las operaciones sobre esta propiedad son actividades exclusivas de este corredor matriculado, conforme las previsiones de la ley 20. 266, la ley caba 2340, la ley provincial 10. 973 y sus modif. Y las normas reglamentarias dictadas por los colegios departamentales. Las medidas, superficies y expensas consignadas en la presente son aproximadas; y al solo efecto orientativo. Los datos definitivos son los que surgirán del título de la propiedad y de los comprobantes respaldatorios.",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512502.jpg?isFirstImage=true",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512499.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512491.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512506.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512519.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512511.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512495.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512524.jpg"
+   ],
+   "tags": {
+    "Disposición": "Lateral",
+    "Orientación": "E",
+    "Superficie total": "48",
+    "Superficie cubierta": "45",
+    "Ambientes": "3",
+    "Dormitorios": "2",
+    "Baño": "1",
+    "Antigüedad": "50"
+   },
+   "credit_pill": true,
+   "publisher": "ZIPCODE SA",
+   "modified": "2026-12-30T14:07:12-0500",
+   "kind": "depto",
+   "features_text": [],
+   "first_seen": "2026-12-31",
+   "price_history": [
+    [
+     "2026-12-31",
+     119000
+    ]
+   ],
+   "pct": 72,
+   "pct_score": 50.9,
+   "pct_n": 5334,
+   "last_seen": "2027-01-02",
+   "active": true,
+   "geo": {
+    "region": "caba",
+    "ref": "subte Callao (D)",
+    "ref_blocks": 15.7,
+    "maipu_blocks": null,
+    "puente_blocks": 97.2,
+    "villa_blocks": null,
+    "station": {
+     "name": "Callao",
+     "line": "Subte D",
+     "blocks": 15.7,
+     "effective_blocks": 15.7
+    },
+    "park": {
+     "name": "Parque Carlos Thays",
+     "m": 61
+    },
+    "zoning": null
+   },
+   "ai": null,
+   "score": 50.9,
+   "components": {
+    "price": {
+     "value": 0.8,
+     "points": 14.4,
+     "max": 18,
+     "why": "USD 119.000 efectivo, 2.644/m² cub."
+    },
+    "investment": {
+     "value": 0.59,
+     "points": 9.4,
+     "max": 16,
+     "why": "USD 2.644/m² cub. contra ~2.703 de la zona (-2%), reventa normal"
+    },
+    "modern": {
+     "value": 0.35,
+     "points": 5.6,
+     "max": 16,
+     "why": "sin IA; antigüedad 50.0 años"
+    },
+    "view": {
+     "value": 0.62,
+     "points": 7.4,
+     "max": 12,
+     "why": "piso 7"
+    },
+    "space": {
+     "value": 0.12,
+     "points": 1.4,
+     "max": 12,
+     "why": "48 m² tot, 45 cub, 3 amb"
+    },
+    "location": {
+     "value": 0.6,
+     "points": 6.0,
+     "max": 10,
+     "why": "plaza a 1 cdas (Parque Carlos Thays), subte D a 16 cdas (Callao)"
+    },
+    "balcony": {
+     "value": 0.3,
+     "points": 1.8,
+     "max": 6,
+     "why": "no menciona balcón"
+    },
+    "garage": {
+     "value": 0.2,
+     "points": 0.8,
+     "max": 4,
+     "why": "no aclara cochera"
+    },
+    "light": {
+     "value": 0.5,
+     "points": 2.0,
+     "max": 4,
+     "why": "sin dato"
+    },
+    "credit": {
+     "value": 1,
+     "points": 2,
+     "max": 2,
+     "why": "apto crédito"
+    }
+   },
+   "discard": [
+    "48 m² (< 80)",
+    "no menciona cochera"
+   ],
+   "flags": [
+    "sin análisis IA",
+    "cochera sin confirmar",
+    "balcón sin confirmar"
+   ],
+   "pcts": {
+    "m2": 3,
+    "ppm2": 44,
+    "build": null,
+    "land": null,
+    "kept": null
+   },
+   "build_m2": null,
+   "land": null,
+   "score_calc": 50.9
+  },
+  {
    "id": "zp-60676555",
    "source": "zonaprop",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-venta-de-3-ambientes-al-contrafrente-60676555.html",
@@ -253644,7 +253956,7 @@
    },
    "credit_pill": false,
    "publisher": "RED SUMA",
-   "modified": "2027-01-01T07:08:19-0500",
+   "modified": "2027-01-01T19:07:42-0500",
    "kind": "depto",
    "features_text": [],
    "first_seen": "2026-12-31",
@@ -253657,7 +253969,7 @@
    "pct": 71,
    "pct_score": 50.7,
    "pct_n": 5315,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -258352,7 +258664,7 @@
     "ppm2": 59,
     "build": null,
     "land": 57,
-    "kept": 48
+    "kept": 47
    },
    "build_m2": null,
    "land": {
@@ -262597,7 +262909,7 @@
    },
    "credit_pill": true,
    "publisher": "CARPANELLI NEGOCIOS INMOBILIARIOS",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T17:48:22-0500",
    "kind": "depto",
    "features_text": [],
    "first_seen": "2026-12-31",
@@ -262610,7 +262922,7 @@
    "pct": 69,
    "pct_score": 50.2,
    "pct_n": 5299,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -267467,7 +267779,7 @@
    "pct": 91,
    "pct_score": 49.9,
    "pct_n": 8415,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -270903,7 +271215,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 47,
     "build": null,
     "land": 79,
@@ -273473,7 +273785,7 @@
    "pct": 91,
    "pct_score": 49.6,
    "pct_n": 8550,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -282484,7 +282796,7 @@
    "pct": 65,
    "pct_score": 49.2,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -284661,166 +284973,6 @@
    "build_m2": null,
    "land": null,
    "score_calc": 49.1
-  },
-  {
-   "id": "zp-61066448",
-   "source": "zonaprop",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-3-ambientes-en-libertador-y-callao-61066448.html",
-   "title": "3 Ambientes en Libertador y Callao",
-   "type": "departamento",
-   "price_usd": 119000,
-   "total_m2": 48.0,
-   "covered_m2": 45.0,
-   "ambientes": 3.0,
-   "bedrooms": 2.0,
-   "bathrooms": 1.0,
-   "garage": 0,
-   "age_years": 50.0,
-   "address": "Av. del Libertador  al 1000, Recoleta",
-   "zone": "Recoleta",
-   "address_exact": true,
-   "lat": -34.5861882,
-   "lng": -58.3872575,
-   "description": "Cómodo departamento de 3 ambientes de 45 m², ubicado en un séptimo piso lateral, en una excelente zona de Recoleta. Living-comedor Cocina independiente Lavadero 2 dormitorios con pisos de parquet Baño completo Baulera Calefacción central Encargado con vivienda permanente Seguridad nocturna Su disposición lateral ofrece tranquilidad y buen aislamiento del ruido de Av. Del Libertador. Excelente ubicación, con gran conectividad y cercanía a Plaza Francia, Patio Bullrich, espacios verdes, centros de salud, universidades, comercios y una amplia variedad gastronómica. En cumplimiento con la ley 5115, se informa que el inmueble no es accesible para personas con discapacidad física o movilidad reducida. Corredor interviniente: Milagros Sarachaga cucicba 7799 Paolo Menghi cucicba 9171 cmcpdjlm 1005La tasación, intermediación y la conclusión de las operaciones sobre esta propiedad son actividades exclusivas de este corredor matriculado, conforme las previsiones de la ley 20. 266, la ley caba 2340, la ley provincial 10. 973 y sus modif. Y las normas reglamentarias dictadas por los colegios departamentales. Las medidas, superficies y expensas consignadas en la presente son aproximadas; y al solo efecto orientativo. Los datos definitivos son los que surgirán del título de la propiedad y de los comprobantes respaldatorios.",
-   "photos": [
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512502.jpg?isFirstImage=true",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512499.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512491.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512506.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512519.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512511.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512495.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/64/48/720x532/2101512524.jpg"
-   ],
-   "tags": {
-    "Disposición": "Lateral",
-    "Orientación": "E",
-    "Superficie total": "48",
-    "Superficie cubierta": "45",
-    "Ambientes": "3",
-    "Dormitorios": "2",
-    "Baño": "1",
-    "Antigüedad": "50"
-   },
-   "credit_pill": false,
-   "publisher": "ZIPCODE SA",
-   "modified": "2026-12-30T14:07:12-0500",
-   "kind": "depto",
-   "features_text": [],
-   "first_seen": "2026-12-31",
-   "price_history": [
-    [
-     "2026-12-31",
-     119000
-    ]
-   ],
-   "pct": 64,
-   "pct_score": 49.0,
-   "pct_n": 5333,
-   "last_seen": "2027-01-01",
-   "active": true,
-   "geo": {
-    "region": "caba",
-    "ref": "subte Callao (D)",
-    "ref_blocks": 15.7,
-    "maipu_blocks": null,
-    "puente_blocks": 97.2,
-    "villa_blocks": null,
-    "station": {
-     "name": "Callao",
-     "line": "Subte D",
-     "blocks": 15.7,
-     "effective_blocks": 15.7
-    },
-    "park": {
-     "name": "Parque Carlos Thays",
-     "m": 61
-    },
-    "zoning": null
-   },
-   "ai": null,
-   "score": 49.0,
-   "components": {
-    "price": {
-     "value": 0.8,
-     "points": 14.4,
-     "max": 18,
-     "why": "USD 119.000 efectivo, 2.644/m² cub."
-    },
-    "investment": {
-     "value": 0.55,
-     "points": 8.7,
-     "max": 16,
-     "why": "USD 2.644/m² cub. contra ~2.703 de la zona (-2%), reventa normal"
-    },
-    "modern": {
-     "value": 0.35,
-     "points": 5.6,
-     "max": 16,
-     "why": "sin IA; antigüedad 50.0 años"
-    },
-    "view": {
-     "value": 0.62,
-     "points": 7.4,
-     "max": 12,
-     "why": "piso 7"
-    },
-    "space": {
-     "value": 0.12,
-     "points": 1.4,
-     "max": 12,
-     "why": "48 m² tot, 45 cub, 3 amb"
-    },
-    "location": {
-     "value": 0.6,
-     "points": 6.0,
-     "max": 10,
-     "why": "plaza a 1 cdas (Parque Carlos Thays), subte D a 16 cdas (Callao)"
-    },
-    "balcony": {
-     "value": 0.3,
-     "points": 1.8,
-     "max": 6,
-     "why": "no menciona balcón"
-    },
-    "garage": {
-     "value": 0.2,
-     "points": 0.8,
-     "max": 4,
-     "why": "no aclara cochera"
-    },
-    "light": {
-     "value": 0.5,
-     "points": 2.0,
-     "max": 4,
-     "why": "sin dato"
-    },
-    "credit": {
-     "value": 0.4,
-     "points": 0.8,
-     "max": 2,
-     "why": "no aclara"
-    }
-   },
-   "discard": [
-    "48 m² (< 80)",
-    "no menciona cochera"
-   ],
-   "flags": [
-    "sin análisis IA",
-    "cochera sin confirmar",
-    "balcón sin confirmar"
-   ],
-   "pcts": {
-    "m2": 3,
-    "ppm2": 44,
-    "build": null,
-    "land": null,
-    "kept": null
-   },
-   "build_m2": null,
-   "land": null,
-   "score_calc": 49.0
   },
   {
    "id": "zp-60687761",
@@ -287188,7 +287340,7 @@
     "m2": 41,
     "ppm2": 60,
     "build": null,
-    "land": 34,
+    "land": 33,
     "kept": 39
    },
    "build_m2": null,
@@ -291393,7 +291545,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 52,
     "build": 0,
     "land": 49,
@@ -293161,7 +293313,7 @@
    "pct": 63,
    "pct_score": 48.8,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -298382,7 +298534,7 @@
    },
    "credit_pill": false,
    "publisher": "Inmobiliaria Colonna",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T17:48:22-0500",
    "kind": "casa",
    "features_text": [
     "121 m² tot.",
@@ -298402,7 +298554,7 @@
    "pct": 89,
    "pct_score": 48.5,
    "pct_n": 8664,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -305342,7 +305494,7 @@
     "m2": 87,
     "ppm2": 68,
     "build": null,
-    "land": 49,
+    "land": 48,
     "kept": 57
    },
    "build_m2": null,
@@ -305573,7 +305725,7 @@
    "pct": 89,
    "pct_score": 48.2,
    "pct_n": 8401,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -306169,7 +306321,7 @@
    "pct": 89,
    "pct_score": 48.2,
    "pct_n": 8612,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -306372,7 +306524,7 @@
    "pct": 60,
    "pct_score": 48.2,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -307151,7 +307303,7 @@
     "m2": 43,
     "ppm2": 98,
     "build": null,
-    "land": 88,
+    "land": 87,
     "kept": 95
    },
    "build_m2": null,
@@ -314901,7 +315053,7 @@
    "pct": 59,
    "pct_score": 47.8,
    "pct_n": 5331,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -333541,7 +333693,7 @@
    "pct": 87,
    "pct_score": 46.9,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -340804,7 +340956,7 @@
    "pct": 54,
    "pct_score": 46.7,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -343645,7 +343797,7 @@
    "pct": 86,
    "pct_score": 46.6,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -345298,7 +345450,7 @@
    "pct": 86,
    "pct_score": 46.5,
    "pct_n": 8663,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -355394,7 +355546,7 @@
    "pct": 86,
    "pct_score": 46.1,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -367732,7 +367884,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 62,
     "build": null,
     "land": 95,
@@ -373939,7 +374091,7 @@
    "pct": 84,
    "pct_score": 45.4,
    "pct_n": 8375,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -388713,7 +388865,7 @@
     "ppm2": 66,
     "build": null,
     "land": 49,
-    "kept": 60
+    "kept": 59
    },
    "build_m2": null,
    "land": {
@@ -390397,7 +390549,7 @@
     "ppm2": 92,
     "build": 92,
     "land": 87,
-    "kept": 49
+    "kept": 48
    },
    "build_m2": 191,
    "land": {
@@ -394435,7 +394587,7 @@
    "pct": 46,
    "pct_score": 44.5,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -420105,7 +420257,7 @@
    },
    "credit_pill": false,
    "publisher": "REMAX Data Gold",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T17:48:22-0500",
    "kind": "depto",
    "features_text": [],
    "first_seen": "2027-01-01",
@@ -420118,7 +420270,7 @@
    "pct": 42,
    "pct_score": 43.6,
    "pct_n": 5328,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -420602,7 +420754,7 @@
     "m2": 24,
     "ppm2": 46,
     "build": null,
-    "land": 35,
+    "land": 34,
     "kept": 47
    },
    "build_m2": null,
@@ -443907,7 +444059,7 @@
    "pct": 77,
    "pct_score": 42.6,
    "pct_n": 8685,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -449524,7 +449676,7 @@
    "pct": 77,
    "pct_score": 42.4,
    "pct_n": 6566,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -459368,7 +459520,7 @@
    "pct": 64,
    "pct_score": 42.0,
    "pct_n": 1950,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -461357,7 +461509,7 @@
    "pct": 76,
    "pct_score": 42.0,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -472878,7 +473030,7 @@
    "pct": 75,
    "pct_score": 41.6,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -473328,7 +473480,7 @@
     "m2": 69,
     "ppm2": 58,
     "build": null,
-    "land": 49,
+    "land": 48,
     "kept": 57
    },
    "build_m2": null,
@@ -488691,7 +488843,7 @@
    "pct": 73,
    "pct_score": 41.0,
    "pct_n": 8440,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -493811,7 +493963,7 @@
    },
    "credit_pill": false,
    "publisher": "RED SUMA",
-   "modified": "2027-01-01T07:08:31-0500",
+   "modified": "2027-01-01T19:07:39-0500",
    "kind": "depto",
    "features_text": [],
    "first_seen": "2027-01-01",
@@ -493824,7 +493976,7 @@
    "pct": 33,
    "pct_score": 40.8,
    "pct_n": 5328,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -496047,7 +496199,7 @@
    "pct": 72,
    "pct_score": 40.7,
    "pct_n": 8473,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -501158,7 +501310,7 @@
    ],
    "flags": [],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 60,
     "build": null,
     "land": 41,
@@ -502663,7 +502815,7 @@
    ],
    "pcts": {
     "m2": 73,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 53,
     "kept": 73
@@ -503688,6 +503840,353 @@
    "score_calc": 40.4
   },
   {
+   "id": "zp-60942407",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-vta.-ph-3-amb-escritorio-al-fte.-vicente-lopez-60942407.html",
+   "title": "Vta. PH 3 Amb + Escritorio Al Fte. Vicente Lopez",
+   "type": "ph",
+   "price_usd": 145000,
+   "total_m2": 91.0,
+   "covered_m2": 76.0,
+   "ambientes": 3.0,
+   "bedrooms": 2.0,
+   "bathrooms": 1.0,
+   "garage": 0,
+   "age_years": 64.0,
+   "address": "Aristóbulo del Valle 1400, Vicente López",
+   "zone": "Vicente López",
+   "address_exact": true,
+   "lat": -34.535816,
+   "lng": -58.4753577,
+   "description": "Corredor Responsable: Maria Eugenia Blanco cucicba 7834 / Juan Ignacio Bottazzini cmcpsi 6276- Contacto: Mirtha Zencovich. Venta ph Tipo Duplex 3 Ambientes más un Escritorio al Frente en Vicente López. Excelente oportunidad en Vicente López! Ph de 3 ambientes tipo dúplex, con entrada totalmente independiente, ideal para quienes buscan comodidad, funcionalidad y la sensación de vivir en una casa. La propiedad ofrece en Planta Baja un luminoso living-comedor con pisos de cerámica, un Toillete. Cocina con Alacenas superiores e inferiores, Calefón, aparato de cocina; desayunador, comedor diario con ventanal a la calle, En el primer Piso encontramos dos amplios dormitorios con pisos de Parquet y Placares empotrados; un ambiente adicional, ideal como escritorio, home office o tercer dormitorio con Placard. Baño Completo con bañera y lugar de guardado. Un pequeño patio con lavadero. Terraza. Su distribución en dos plantas brinda mayor privacidad y un excelente aprovechamiento de los espacios. Ubicado en una zona residencial de Vicente López, a una cuadra de Avenida Maipú con rápido acceso a medios de transporte, comercios, colegios y espacios verdes. Cinco Cuadras de Avenida Libertador, Cuatro cuadras de la Estación Rivadavia del Tren Línea Mitre Ramal Tigre. Dos cuadras de Av. General Paz. Varias líneas de colectivos. Cerca del Parque de los Niños, Costanera de Vicente López. Ideal para familias, parejas o como inversión. Rau S. R. L. No ejerce el corretaje inmobiliario. El presente sitio web es una plataforma en donde cada oficina inmobiliaria independiente que contrata los servicios re/max puede publicar las propiedades a su cargo. Cada oficina es de propiedad y gestión independiente, por lo que rau S. R. L. No interviene en los datos de la publicación, en la operación inmobiliaria, ni en la confección y/o firma del boleto de compraventa y/o escritura y/o contrato de alquiler. En cumplimiento de las leyes vigentes que regulan el corretaje inmobiliario, Ley Nacional 25. 028, Ley 22. 802 de Lealtad Comercial, Ley 24. 240 de Defensa al Consumidor, las normas del Código Civil y Comercial de la Nación y Constitucionales, los agentes/gestores no ejercen el corretaje inmobiliario. Todas las operaciones inmobiliarias son objeto de intermediación y conclusión por parte del corredor público inmobiliario colegiado a cargo de la publicación, cuyos datos se exhiben en la presente. La presente publicación describe las características esenciales del inmueble, debiéndose consultar al corredor público inmobiliario responsable de la operación por la eventual actualización de las medidas, descripciones arquitectónicas y funcionales, valores de expensas, servicios, impuestos, precios y demás información, cuyos valores son aproximados. Comprá la casa que querés! No la que podés. Accedé a un préstamo por hasta el 30% del valor de esta propiedad. Simulá tu cuota en Lendar",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265312.jpg?isFirstImage=true",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265525.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265367.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265533.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265396.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265359.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265554.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265521.jpg"
+   ],
+   "tags": {
+    "Disposición": "Frente",
+    "Luminoso": null,
+    "Superficie total": "91",
+    "Superficie cubierta": "76",
+    "Ambientes": "3",
+    "Dormitorios": "2",
+    "Baño": "1",
+    "Toilette": "1",
+    "Antigüedad": "64"
+   },
+   "credit_pill": true,
+   "publisher": "RE/MAX Advance",
+   "modified": "2026-12-25T04:49:48-0500",
+   "kind": "casa",
+   "features_text": [],
+   "first_seen": "2026-12-13",
+   "price_history": [
+    [
+     "2026-12-13",
+     145000
+    ]
+   ],
+   "pct": 71,
+   "pct_score": 40.4,
+   "pct_n": 8685,
+   "last_seen": "2027-01-02",
+   "active": true,
+   "geo": {
+    "region": "gba",
+    "ref": "Maipú",
+    "ref_blocks": 1.6,
+    "maipu_blocks": 1.6,
+    "puente_blocks": 2.9,
+    "villa_blocks": 40.0,
+    "station": {
+     "name": "Aristóbulo del Valle",
+     "line": "Belgrano Norte",
+     "blocks": 3.1,
+     "effective_blocks": 4.1
+    },
+    "park": {
+     "name": "plaza / parque",
+     "m": 200
+    },
+    "zoning": {
+     "code": "C2",
+     "name": "Comercial local / residencial media alta densidad",
+     "fos": 0.6,
+     "fot": 1.8,
+     "height_m": 12.5,
+     "edge": "R1"
+    }
+   },
+   "ai": null,
+   "score": 40.4,
+   "components": {
+    "price": {
+     "value": 0.74,
+     "points": 13.2,
+     "max": 18,
+     "why": "USD 145.000 efectivo, 1.593/m²"
+    },
+    "space": {
+     "value": 0.02,
+     "points": 0.2,
+     "max": 14,
+     "why": "91 m² tot, 76 cub, 3 amb"
+    },
+    "location": {
+     "value": 0.72,
+     "points": 10.1,
+     "max": 14,
+     "why": "2 cuadras a Maipú, 3 a est. Aristóbulo del Valle (Belgrano Norte), plaza a 2 cdas (plaza / parque)"
+    },
+    "condition": {
+     "value": 0.35,
+     "points": 3.8,
+     "max": 11,
+     "why": "sin IA; antigüedad 64.0 años"
+    },
+    "patio": {
+     "value": 0.4,
+     "points": 3.6,
+     "max": 9,
+     "why": "menciona patio/jardín"
+    },
+    "investment": {
+     "value": 0.07,
+     "points": 1.3,
+     "max": 18,
+     "why": "terreno implícito USD 1.601/m² (zona ~USD 786/m²), en 10 años la construcción pierde ~USD 0, valor estimado a 10 años ~59% del precio, PH: lote compartido, estimado"
+    },
+    "vertical": {
+     "value": 0.15,
+     "points": 0.6,
+     "max": 4,
+     "why": "heurística: PH"
+    },
+    "credit": {
+     "value": 1,
+     "points": 6,
+     "max": 6,
+     "why": "apto crédito"
+    },
+    "garage": {
+     "value": 0,
+     "points": 0,
+     "max": 3,
+     "why": "sin cochera"
+    },
+    "quiet": {
+     "value": 0.38,
+     "points": 0.8,
+     "max": 2,
+     "why": "cerca de avenida"
+    },
+    "light": {
+     "value": 0.75,
+     "points": 0.8,
+     "max": 1,
+     "why": "luminoso según aviso"
+    }
+   },
+   "discard": [
+    "91 m² totales (< 100)",
+    "a 1.6 cuadras de Maipú (muy cerca)",
+    "a 2.9 cuadras de Puente Saavedra"
+   ],
+   "flags": [
+    "sin análisis IA"
+   ],
+   "pcts": {
+    "m2": 43,
+    "ppm2": 45,
+    "build": null,
+    "land": 26,
+    "kept": 25
+   },
+   "build_m2": null,
+   "land": {
+    "land_m2": 73,
+    "implied": 1601,
+    "market": 786,
+    "building": 28120,
+    "building_h": 28120,
+    "value_h": 85462,
+    "kept": 0.589,
+    "age_assumed": false
+   },
+   "score_calc": 40.4
+  },
+  {
+   "id": "zp-60421358",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-4-dorm.-venta-vicente-lopez-vias-maipu-60421358.html",
+   "title": "Casa 4 Dorm. Venta - Vicente Lopez - Vias/maipu",
+   "type": "casa",
+   "price_usd": 176000,
+   "total_m2": 41.0,
+   "covered_m2": 95.0,
+   "ambientes": 6.0,
+   "bedrooms": 4.0,
+   "bathrooms": 1.0,
+   "garage": 0,
+   "age_years": 60.0,
+   "address": "Tapiales  al 1400, Entre Av San Martin y Vergara, Vicente López",
+   "zone": "Vicente López",
+   "address_exact": true,
+   "lat": -34.5206328,
+   "lng": -58.4764298,
+   "description": "Oportunidad en el bajo de vicente lópez! Casa sobre lote propio en ubicación estratégica. Ubicada en la zona más exclusiva y buscada del partido, esta propiedad sobre la calle Tapiales se destaca por su inmejorable cercanía al corredor de Avenida del Libertador y al entorno del Bajo, ofreciendo un estilo de vida rodeado de áreas verdes, polos gastronómicos de primer nivel y la proximidad única al río. La propiedad se desarrolla en tres plantas con una distribución funcional y luminosa: al ingresar, cuenta con un cómodo living comedor, cocina equipada, un toilette de recepción y un versátil dormitorio o escritorio en planta baja, ideal para home-office en una zona de alta demanda profesional. En el primer piso, se encuentran 2 amplios dormitorios con placard, destacándose el principal al frente con balcón propio para disfrutar del entorno residencial. El segundo piso ofrece un cuarto dormitorio adicional con salida a una terraza privada y lavadero independiente, brindando un espacio de aire libre exclusivo en pleno Bajo. Una propiedad con espacios definidos, lote propio y sin expensas, situada en una ubicación privilegiada que garantiza una inversión sólida y la mejor conectividad de Zona Norte. acepta permuta mono ambiente O departamento de ambientes zona ( saavedra, villa pueyrredon, villa urquiza, villa crespo, palermo) ¡Consultanos para visitarla! Código de propiedad: dho<span class='descripcionDatosAnunciante'><button class='btn btn-link js-verDatos' href='#'>Ver datos</button></span>Con más de 40 años de experiencia, en dic Propiedades entendemos el valor de tu búsqueda. Somos una empresa familiar liderada por sus dueños y respaldada por un equipo multidisciplinario de profesionales dedicados a concretar tus objetivos. Nuestros números avalan nuestro compromiso: • 1. 700 propiedades en comercialización. • 137. 000 tasaciones realizadas con precisión• 950. 000 m2 vendidos con éxito. • 35. 000 unidades de pozo comercializadas. Te esperamos de lunes a sábados en nuestras oficinas de caba y Zona Norte. ___ * * * ___________________________________________________________________________________* * ** * * Información Importante y Aviso Legal * * *La presente publicación es de carácter orientativo. Se deja constancia que toda la información, las medidas (totales y parciales), superficies (m²), antigüedad y valores de expensas consignados son aproximados y están sujetos a verificación, ajuste y/o ratificación con la documentación pertinente. El precio del inmueble y su disponibilidad pueden ser modificados sin previo aviso. Inmuebles en Construcción: Los detalles de terminación y fechas de entrega están sujetos a revisión técnica y contractual. Terrenos: La información sobre metros construibles es meramente orientativa; el interesado deberá realizar las consultas pertinentes ante los organismos correspondientes. Documentación: Los gastos expresados (expensas, abl, impuestos) refieren a la última información recabada y deben ser confirmados antes de cualquier operación. Material Gráfico: Las fotografías, planos y renders son de carácter ilustrativo, no vinculante ni contractual. dic propiedades S. A. Actúa exclusivamente en carácter de comercializadora de los inmuebles ofrecidos. La información provista no compromete contractualmente a la empresa. __________________________________________________________________________________Javier Del Coro Igarzabal | cmcpsi Mat. Nº 4499María Amparo Coello | cucicba Mat. Nº 5147dic propiedades S. A. |. ar",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042838.jpg?isFirstImage=true",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042555.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042818.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042792.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042934.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085043011.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085043082.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042654.jpg"
+   ],
+   "tags": {
+    "Luminoso": "Muy luminoso",
+    "Orientación": "E",
+    "Superficie total": "41",
+    "Superficie cubierta": "95",
+    "Ambientes": "6",
+    "Dormitorios": "4",
+    "Baño": "1",
+    "Toilette": "1",
+    "Antigüedad": "60"
+   },
+   "credit_pill": true,
+   "publisher": "DIC PROPIEDADES S.A.",
+   "modified": "2027-01-01T17:48:22-0500",
+   "kind": "casa",
+   "features_text": [],
+   "first_seen": "2026-10-31",
+   "price_history": [
+    [
+     "2026-10-31",
+     176000
+    ]
+   ],
+   "pct": 71,
+   "pct_score": 40.4,
+   "pct_n": 8685,
+   "last_seen": "2027-01-02",
+   "active": true,
+   "geo": {
+    "region": "gba",
+    "ref": "Maipú",
+    "ref_blocks": 7.5,
+    "maipu_blocks": 7.5,
+    "puente_blocks": 19.5,
+    "villa_blocks": 33.8,
+    "station": {
+     "name": "Vicente López",
+     "line": "Mitre",
+     "blocks": 5.7,
+     "effective_blocks": 5.7
+    },
+    "park": {
+     "name": "plaza / parque",
+     "m": 464
+    },
+    "zoning": {
+     "code": "T1",
+     "name": "Torres, residencial alta densidad",
+     "fos": 0.6,
+     "fot": 2.5,
+     "height_m": null,
+     "edge": "R1"
+    }
+   },
+   "ai": null,
+   "score": 40.4,
+   "components": {
+    "price": {
+     "value": 0.4,
+     "points": 7.3,
+     "max": 18,
+     "why": "USD 176.000 efectivo, 4.293/m²"
+    },
+    "space": {
+     "value": 0.27,
+     "points": 3.7,
+     "max": 14,
+     "why": "41 m² tot, 95 cub, 6 amb"
+    },
+    "location": {
+     "value": 0.78,
+     "points": 10.9,
+     "max": 14,
+     "why": "8 cuadras a Maipú, 6 a est. Vicente López (Mitre), plaza a 5 cdas (plaza / parque)"
+    },
+    "condition": {
+     "value": 0.35,
+     "points": 3.8,
+     "max": 11,
+     "why": "sin IA; antigüedad 60.0 años"
+    },
+    "patio": {
+     "value": 0.4,
+     "points": 3.6,
+     "max": 9,
+     "why": "menciona patio/jardín"
+    },
+    "investment": {
+     "value": 0.02,
+     "points": 0.3,
+     "max": 18,
+     "why": "terreno implícito USD 3.332/m² (zona ~USD 1.022/m²), en 10 años la construcción pierde ~USD 4.218, valor estimado a 10 años ~44% del precio, ~8 m² por construir (zona T1, FOT 2.5, en el límite con R1)"
+    },
+    "vertical": {
+     "value": 0.6,
+     "points": 2.4,
+     "max": 4,
+     "why": "heurística: casa, lote propio"
+    },
+    "credit": {
+     "value": 1,
+     "points": 6,
+     "max": 6,
+     "why": "apto crédito"
+    },
+    "garage": {
+     "value": 0,
+     "points": 0,
+     "max": 3,
+     "why": "sin cochera"
+    },
+    "quiet": {
+     "value": 0.8,
+     "points": 1.6,
+     "max": 2,
+     "why": "lejos de Maipú"
+    },
+    "light": {
+     "value": 0.75,
+     "points": 0.8,
+     "max": 1,
+     "why": "luminoso según aviso"
+    }
+   },
+   "discard": [
+    "41 m² totales (< 100)",
+    "USD 4.293/m² (más de 2.000)",
+    "duplicado de tk-8010596"
+   ],
+   "flags": [
+    "sin análisis IA"
+   ],
+   "duplicate_of": "tk-8010596",
+   "score_calc": 40.4
+  },
+  {
    "id": "zp-46162126",
    "source": "zonaprop",
    "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-ph-en-duplex-de-4-ambientes-en-venta-con-patio-y-46162126.html",
@@ -504408,7 +504907,7 @@
    ],
    "pcts": {
     "m2": 47,
-    "ppm2": 53,
+    "ppm2": 52,
     "build": null,
     "land": 34,
     "kept": 32
@@ -505612,7 +506111,7 @@
    ],
    "pcts": {
     "m2": 66,
-    "ppm2": 84,
+    "ppm2": 83,
     "build": null,
     "land": 71,
     "kept": 8
@@ -510576,7 +511075,7 @@
    },
    "credit_pill": false,
    "publisher": "Ruiz Propiedades",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T17:48:22-0500",
    "kind": "casa",
    "features_text": [],
    "first_seen": "2026-12-31",
@@ -510589,7 +511088,7 @@
    "pct": 70,
    "pct_score": 40.2,
    "pct_n": 8645,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -512950,7 +513449,7 @@
    "pct": 70,
    "pct_score": 40.1,
    "pct_n": 8645,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -522944,7 +523443,7 @@
     "m2": 5,
     "ppm2": 45,
     "build": null,
-    "land": 26,
+    "land": 25,
     "kept": 21
    },
    "build_m2": null,
@@ -528228,7 +528727,7 @@
     "m2": 15,
     "ppm2": 50,
     "build": null,
-    "land": 26,
+    "land": 25,
     "kept": 28
    },
    "build_m2": null,
@@ -535937,7 +536436,7 @@
    "pct": 67,
    "pct_score": 39.3,
    "pct_n": 8440,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -543571,7 +544070,7 @@
    ],
    "pcts": {
     "m2": 47,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 87,
     "kept": 83
@@ -545573,7 +546072,7 @@
    "pct": 66,
    "pct_score": 39.0,
    "pct_n": 8550,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -547518,7 +548017,7 @@
     "m2": 0,
     "ppm2": 70,
     "build": null,
-    "land": 34,
+    "land": 33,
     "kept": 18
    },
    "build_m2": null,
@@ -555704,7 +556203,7 @@
     "m2": 23,
     "ppm2": 16,
     "build": null,
-    "land": 29,
+    "land": 28,
     "kept": 54
    },
    "build_m2": null,
@@ -563202,7 +563701,7 @@
     "m2": 13,
     "ppm2": 48,
     "build": null,
-    "land": 37,
+    "land": 36,
     "kept": 48
    },
    "build_m2": null,
@@ -564118,7 +564617,7 @@
    ],
    "pcts": {
     "m2": 21,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 16,
     "kept": 33
@@ -574555,7 +575054,7 @@
    "pct": 62,
    "pct_score": 38.1,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -583549,7 +584048,7 @@
     "ppm2": 18,
     "build": null,
     "land": 43,
-    "kept": 60
+    "kept": 59
    },
    "build_m2": null,
    "land": {
@@ -584741,7 +585240,7 @@
    },
    "credit_pill": false,
    "publisher": "Inmobiliaria Gilges",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T17:48:22-0500",
    "kind": "casa",
    "features_text": [],
    "first_seen": "2026-12-29",
@@ -584754,7 +585253,7 @@
    "pct": 61,
    "pct_score": 37.8,
    "pct_n": 8601,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -587471,7 +587970,7 @@
    "pct": 60,
    "pct_score": 37.7,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -591751,7 +592250,7 @@
    "pct": 23,
    "pct_score": 37.6,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -597631,6 +598130,180 @@
    },
    "build_m2": null,
    "land": null,
+   "score_calc": 37.4
+  },
+  {
+   "id": "zp-61068129",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-venta-duplex-3-ambientes-terraza-y-balcon-villa-61068129.html",
+   "title": "Venta Duplex 3 Ambientes Terraza y Balcón Villa Urquiza",
+   "type": "ph",
+   "price_usd": 199000,
+   "total_m2": 113.0,
+   "covered_m2": 85.0,
+   "ambientes": 3.0,
+   "bedrooms": 2.0,
+   "bathrooms": 2.0,
+   "garage": 0,
+   "age_years": 4.0,
+   "address": "Altolaguirre 3090, Villa Urquiza",
+   "zone": "Villa Urquiza",
+   "address_exact": true,
+   "lat": -34.57147598,
+   "lng": -58.4956131,
+   "description": "Departamento tipo ph de 3 ambientes primer piso por escalera, en duplex. Terraza propia. Bajas expensas. Apto Profesional. En 1° planta: Living comedor con cocina integrada, muebles completos, artefacto de cocina a gas, toilette de recepción con ventana, balcón al frente. En 2° planta: Dos dormitorios al frente con amplio placar (incluye interiores), baño completo. Baulera en bajo escalera. En 3° planta: Lavadero cubierto con termotanque eléctrico de alta recuperación. Salida a terraza propia al frente. Excelente equipamiento: Pisos cerámicos símil madera.",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548730.jpg?isFirstImage=true",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548722.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548695.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548719.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548711.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548699.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548697.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548705.jpg"
+   ],
+   "tags": {
+    "Disposición": "Frente",
+    "Luminoso": "Muy luminoso",
+    "Orientación": "E",
+    "Superficie total": "113",
+    "Superficie cubierta": "85",
+    "Ambientes": "3",
+    "Dormitorios": "2",
+    "Baños": "2",
+    "Toilette": "1",
+    "Antigüedad": "4"
+   },
+   "credit_pill": true,
+   "publisher": "ENRIQUE GARCIA Emprendimientos Inmobiliarios",
+   "modified": "2027-01-01T17:48:22-0500",
+   "kind": "casa",
+   "features_text": [],
+   "first_seen": "2026-12-31",
+   "price_history": [
+    [
+     "2026-12-31",
+     199000
+    ]
+   ],
+   "pct": 59,
+   "pct_score": 37.4,
+   "pct_n": 8685,
+   "last_seen": "2027-01-02",
+   "active": true,
+   "geo": {
+    "region": "caba",
+    "ref": "subte Juan Manuel de Rosas (B)",
+    "ref_blocks": 8.5,
+    "maipu_blocks": null,
+    "puente_blocks": 40.8,
+    "villa_blocks": null,
+    "station": {
+     "name": "Juan Manuel de Rosas",
+     "line": "Subte B",
+     "blocks": 8.5,
+     "effective_blocks": 8.5
+    },
+    "park": {
+     "name": "Plaza Echeverría",
+     "m": 514
+    },
+    "zoning": null
+   },
+   "ai": null,
+   "score": 37.4,
+   "components": {
+    "price": {
+     "value": 0.37,
+     "points": 6.7,
+     "max": 18,
+     "why": "USD 199.000 efectivo, 1.761/m²"
+    },
+    "space": {
+     "value": 0.07,
+     "points": 1.0,
+     "max": 14,
+     "why": "113 m² tot, 85 cub, 3 amb"
+    },
+    "location": {
+     "value": 0.1,
+     "points": 1.4,
+     "max": 14,
+     "why": "8 cuadras al subte (Juan Manuel de Rosas, Subte B), plaza a 5 cdas (Plaza Echeverría)"
+    },
+    "condition": {
+     "value": 0.7,
+     "points": 7.7,
+     "max": 11,
+     "why": "sin IA; antigüedad 4.0 años"
+    },
+    "patio": {
+     "value": 0.4,
+     "points": 3.6,
+     "max": 9,
+     "why": "menciona patio/jardín"
+    },
+    "investment": {
+     "value": 0.44,
+     "points": 8.0,
+     "max": 18,
+     "why": "terreno implícito USD 880/m² (zona ~USD 928/m²), en 10 años la construcción pierde ~USD 15.096, valor estimado a 10 años ~95% del precio, PH: lote compartido, estimado"
+    },
+    "vertical": {
+     "value": 0.15,
+     "points": 0.6,
+     "max": 4,
+     "why": "heurística: PH"
+    },
+    "credit": {
+     "value": 1,
+     "points": 6,
+     "max": 6,
+     "why": "apto crédito"
+    },
+    "garage": {
+     "value": 0,
+     "points": 0,
+     "max": 3,
+     "why": "sin cochera"
+    },
+    "quiet": {
+     "value": 0.8,
+     "points": 1.6,
+     "max": 2,
+     "why": "lejos de la avenida del subte"
+    },
+    "light": {
+     "value": 0.75,
+     "points": 0.8,
+     "max": 1,
+     "why": "luminoso según aviso"
+    }
+   },
+   "discard": [
+    "a 8.5 cuadras de la estación de subte B/D más cercana (muy lejos)"
+   ],
+   "flags": [
+    "sin análisis IA"
+   ],
+   "pcts": {
+    "m2": 53,
+    "ppm2": 34,
+    "build": null,
+    "land": 67,
+    "kept": 76
+   },
+   "build_m2": null,
+   "land": {
+    "land_m2": 90,
+    "implied": 880,
+    "market": 928,
+    "building": 119762,
+    "building_h": 104666,
+    "value_h": 188186,
+    "kept": 0.946,
+    "age_assumed": false
+   },
    "score_calc": 37.4
   },
   {
@@ -609023,7 +609696,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -615330,7 +616003,7 @@
    "pct": 22,
    "pct_score": 36.9,
    "pct_n": 5328,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -615427,353 +616100,6 @@
    ],
    "duplicate_of": "zp-60835111",
    "score_calc": 36.9
-  },
-  {
-   "id": "zp-60942407",
-   "source": "zonaprop",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-vta.-ph-3-amb-escritorio-al-fte.-vicente-lopez-60942407.html",
-   "title": "Vta. PH 3 Amb + Escritorio Al Fte. Vicente Lopez",
-   "type": "ph",
-   "price_usd": 145000,
-   "total_m2": 91.0,
-   "covered_m2": 76.0,
-   "ambientes": 3.0,
-   "bedrooms": 2.0,
-   "bathrooms": 1.0,
-   "garage": 0,
-   "age_years": 64.0,
-   "address": "Aristóbulo del Valle 1400, Vicente López",
-   "zone": "Vicente López",
-   "address_exact": true,
-   "lat": -34.535816,
-   "lng": -58.4753577,
-   "description": "Corredor Responsable: Maria Eugenia Blanco cucicba 7834 / Juan Ignacio Bottazzini cmcpsi 6276- Contacto: Mirtha Zencovich. Venta ph Tipo Duplex 3 Ambientes más un Escritorio al Frente en Vicente López. Excelente oportunidad en Vicente López! Ph de 3 ambientes tipo dúplex, con entrada totalmente independiente, ideal para quienes buscan comodidad, funcionalidad y la sensación de vivir en una casa. La propiedad ofrece en Planta Baja un luminoso living-comedor con pisos de cerámica, un Toillete. Cocina con Alacenas superiores e inferiores, Calefón, aparato de cocina; desayunador, comedor diario con ventanal a la calle, En el primer Piso encontramos dos amplios dormitorios con pisos de Parquet y Placares empotrados; un ambiente adicional, ideal como escritorio, home office o tercer dormitorio con Placard. Baño Completo con bañera y lugar de guardado. Un pequeño patio con lavadero. Terraza. Su distribución en dos plantas brinda mayor privacidad y un excelente aprovechamiento de los espacios. Ubicado en una zona residencial de Vicente López, a una cuadra de Avenida Maipú con rápido acceso a medios de transporte, comercios, colegios y espacios verdes. Cinco Cuadras de Avenida Libertador, Cuatro cuadras de la Estación Rivadavia del Tren Línea Mitre Ramal Tigre. Dos cuadras de Av. General Paz. Varias líneas de colectivos. Cerca del Parque de los Niños, Costanera de Vicente López. Ideal para familias, parejas o como inversión. Rau S. R. L. No ejerce el corretaje inmobiliario. El presente sitio web es una plataforma en donde cada oficina inmobiliaria independiente que contrata los servicios re/max puede publicar las propiedades a su cargo. Cada oficina es de propiedad y gestión independiente, por lo que rau S. R. L. No interviene en los datos de la publicación, en la operación inmobiliaria, ni en la confección y/o firma del boleto de compraventa y/o escritura y/o contrato de alquiler. En cumplimiento de las leyes vigentes que regulan el corretaje inmobiliario, Ley Nacional 25. 028, Ley 22. 802 de Lealtad Comercial, Ley 24. 240 de Defensa al Consumidor, las normas del Código Civil y Comercial de la Nación y Constitucionales, los agentes/gestores no ejercen el corretaje inmobiliario. Todas las operaciones inmobiliarias son objeto de intermediación y conclusión por parte del corredor público inmobiliario colegiado a cargo de la publicación, cuyos datos se exhiben en la presente. La presente publicación describe las características esenciales del inmueble, debiéndose consultar al corredor público inmobiliario responsable de la operación por la eventual actualización de las medidas, descripciones arquitectónicas y funcionales, valores de expensas, servicios, impuestos, precios y demás información, cuyos valores son aproximados. Comprá la casa que querés! No la que podés. Accedé a un préstamo por hasta el 30% del valor de esta propiedad. Simulá tu cuota en Lendar",
-   "photos": [
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265312.jpg?isFirstImage=true",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265525.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265367.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265533.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265396.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265359.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265554.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/94/24/07/720x532/2098265521.jpg"
-   ],
-   "tags": {
-    "Disposición": "Frente",
-    "Luminoso": null,
-    "Superficie total": "91",
-    "Superficie cubierta": "76",
-    "Ambientes": "3",
-    "Dormitorios": "2",
-    "Baño": "1",
-    "Toilette": "1",
-    "Antigüedad": "64"
-   },
-   "credit_pill": false,
-   "publisher": "RE/MAX Advance",
-   "modified": "2026-12-25T04:49:48-0500",
-   "kind": "casa",
-   "features_text": [],
-   "first_seen": "2026-12-13",
-   "price_history": [
-    [
-     "2026-12-13",
-     145000
-    ]
-   ],
-   "pct": 56,
-   "pct_score": 36.8,
-   "pct_n": 8679,
-   "last_seen": "2027-01-01",
-   "active": true,
-   "geo": {
-    "region": "gba",
-    "ref": "Maipú",
-    "ref_blocks": 1.6,
-    "maipu_blocks": 1.6,
-    "puente_blocks": 2.9,
-    "villa_blocks": 40.0,
-    "station": {
-     "name": "Aristóbulo del Valle",
-     "line": "Belgrano Norte",
-     "blocks": 3.1,
-     "effective_blocks": 4.1
-    },
-    "park": {
-     "name": "plaza / parque",
-     "m": 200
-    },
-    "zoning": {
-     "code": "C2",
-     "name": "Comercial local / residencial media alta densidad",
-     "fos": 0.6,
-     "fot": 1.8,
-     "height_m": 12.5,
-     "edge": "R1"
-    }
-   },
-   "ai": null,
-   "score": 36.8,
-   "components": {
-    "price": {
-     "value": 0.74,
-     "points": 13.2,
-     "max": 18,
-     "why": "USD 145.000 efectivo, 1.593/m²"
-    },
-    "space": {
-     "value": 0.02,
-     "points": 0.2,
-     "max": 14,
-     "why": "91 m² tot, 76 cub, 3 amb"
-    },
-    "location": {
-     "value": 0.72,
-     "points": 10.1,
-     "max": 14,
-     "why": "2 cuadras a Maipú, 3 a est. Aristóbulo del Valle (Belgrano Norte), plaza a 2 cdas (plaza / parque)"
-    },
-    "condition": {
-     "value": 0.35,
-     "points": 3.8,
-     "max": 11,
-     "why": "sin IA; antigüedad 64.0 años"
-    },
-    "patio": {
-     "value": 0.4,
-     "points": 3.6,
-     "max": 9,
-     "why": "menciona patio/jardín"
-    },
-    "investment": {
-     "value": 0.07,
-     "points": 1.3,
-     "max": 18,
-     "why": "terreno implícito USD 1.601/m² (zona ~USD 786/m²), en 10 años la construcción pierde ~USD 0, valor estimado a 10 años ~59% del precio, PH: lote compartido, estimado"
-    },
-    "vertical": {
-     "value": 0.15,
-     "points": 0.6,
-     "max": 4,
-     "why": "heurística: PH"
-    },
-    "credit": {
-     "value": 0.4,
-     "points": 2.4,
-     "max": 6,
-     "why": "no aclara"
-    },
-    "garage": {
-     "value": 0,
-     "points": 0,
-     "max": 3,
-     "why": "sin cochera"
-    },
-    "quiet": {
-     "value": 0.38,
-     "points": 0.8,
-     "max": 2,
-     "why": "cerca de avenida"
-    },
-    "light": {
-     "value": 0.75,
-     "points": 0.8,
-     "max": 1,
-     "why": "luminoso según aviso"
-    }
-   },
-   "discard": [
-    "91 m² totales (< 100)",
-    "a 1.6 cuadras de Maipú (muy cerca)",
-    "a 2.9 cuadras de Puente Saavedra"
-   ],
-   "flags": [
-    "sin análisis IA"
-   ],
-   "pcts": {
-    "m2": 43,
-    "ppm2": 45,
-    "build": null,
-    "land": 26,
-    "kept": 25
-   },
-   "build_m2": null,
-   "land": {
-    "land_m2": 73,
-    "implied": 1601,
-    "market": 786,
-    "building": 28120,
-    "building_h": 28120,
-    "value_h": 85462,
-    "kept": 0.589,
-    "age_assumed": false
-   },
-   "score_calc": 36.8
-  },
-  {
-   "id": "zp-60421358",
-   "source": "zonaprop",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-4-dorm.-venta-vicente-lopez-vias-maipu-60421358.html",
-   "title": "Casa 4 Dorm. Venta - Vicente Lopez - Vias/maipu",
-   "type": "casa",
-   "price_usd": 176000,
-   "total_m2": 41.0,
-   "covered_m2": 95.0,
-   "ambientes": 6.0,
-   "bedrooms": 4.0,
-   "bathrooms": 1.0,
-   "garage": 0,
-   "age_years": 60.0,
-   "address": "Tapiales  al 1400, Entre Av San Martin y Vergara, Vicente López",
-   "zone": "Vicente López",
-   "address_exact": true,
-   "lat": -34.5206328,
-   "lng": -58.4764298,
-   "description": "Oportunidad en el bajo de vicente lópez! Casa sobre lote propio en ubicación estratégica. Ubicada en la zona más exclusiva y buscada del partido, esta propiedad sobre la calle Tapiales se destaca por su inmejorable cercanía al corredor de Avenida del Libertador y al entorno del Bajo, ofreciendo un estilo de vida rodeado de áreas verdes, polos gastronómicos de primer nivel y la proximidad única al río. La propiedad se desarrolla en tres plantas con una distribución funcional y luminosa: al ingresar, cuenta con un cómodo living comedor, cocina equipada, un toilette de recepción y un versátil dormitorio o escritorio en planta baja, ideal para home-office en una zona de alta demanda profesional. En el primer piso, se encuentran 2 amplios dormitorios con placard, destacándose el principal al frente con balcón propio para disfrutar del entorno residencial. El segundo piso ofrece un cuarto dormitorio adicional con salida a una terraza privada y lavadero independiente, brindando un espacio de aire libre exclusivo en pleno Bajo. Una propiedad con espacios definidos, lote propio y sin expensas, situada en una ubicación privilegiada que garantiza una inversión sólida y la mejor conectividad de Zona Norte. acepta permuta mono ambiente O departamento de ambientes zona ( saavedra, villa pueyrredon, villa urquiza, villa crespo, palermo) ¡Consultanos para visitarla! Código de propiedad: dho<span class='descripcionDatosAnunciante'><button class='btn btn-link js-verDatos' href='#'>Ver datos</button></span>Con más de 40 años de experiencia, en dic Propiedades entendemos el valor de tu búsqueda. Somos una empresa familiar liderada por sus dueños y respaldada por un equipo multidisciplinario de profesionales dedicados a concretar tus objetivos. Nuestros números avalan nuestro compromiso: • 1. 700 propiedades en comercialización. • 137. 000 tasaciones realizadas con precisión• 950. 000 m2 vendidos con éxito. • 35. 000 unidades de pozo comercializadas. Te esperamos de lunes a sábados en nuestras oficinas de caba y Zona Norte. ___ * * * ___________________________________________________________________________________* * ** * * Información Importante y Aviso Legal * * *La presente publicación es de carácter orientativo. Se deja constancia que toda la información, las medidas (totales y parciales), superficies (m²), antigüedad y valores de expensas consignados son aproximados y están sujetos a verificación, ajuste y/o ratificación con la documentación pertinente. El precio del inmueble y su disponibilidad pueden ser modificados sin previo aviso. Inmuebles en Construcción: Los detalles de terminación y fechas de entrega están sujetos a revisión técnica y contractual. Terrenos: La información sobre metros construibles es meramente orientativa; el interesado deberá realizar las consultas pertinentes ante los organismos correspondientes. Documentación: Los gastos expresados (expensas, abl, impuestos) refieren a la última información recabada y deben ser confirmados antes de cualquier operación. Material Gráfico: Las fotografías, planos y renders son de carácter ilustrativo, no vinculante ni contractual. dic propiedades S. A. Actúa exclusivamente en carácter de comercializadora de los inmuebles ofrecidos. La información provista no compromete contractualmente a la empresa. __________________________________________________________________________________Javier Del Coro Igarzabal | cmcpsi Mat. Nº 4499María Amparo Coello | cucicba Mat. Nº 5147dic propiedades S. A. |. ar",
-   "photos": [
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042838.jpg?isFirstImage=true",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042555.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042818.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042792.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042934.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085043011.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085043082.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/42/13/58/720x532/2085042654.jpg"
-   ],
-   "tags": {
-    "Luminoso": "Muy luminoso",
-    "Orientación": "E",
-    "Superficie total": "41",
-    "Superficie cubierta": "95",
-    "Ambientes": "6",
-    "Dormitorios": "4",
-    "Baño": "1",
-    "Toilette": "1",
-    "Antigüedad": "60"
-   },
-   "credit_pill": false,
-   "publisher": "DIC PROPIEDADES S.A.",
-   "modified": "2027-01-01T11:48:16-0500",
-   "kind": "casa",
-   "features_text": [],
-   "first_seen": "2026-10-31",
-   "price_history": [
-    [
-     "2026-10-31",
-     176000
-    ]
-   ],
-   "pct": 56,
-   "pct_score": 36.8,
-   "pct_n": 8664,
-   "last_seen": "2027-01-01",
-   "active": true,
-   "geo": {
-    "region": "gba",
-    "ref": "Maipú",
-    "ref_blocks": 7.5,
-    "maipu_blocks": 7.5,
-    "puente_blocks": 19.5,
-    "villa_blocks": 33.8,
-    "station": {
-     "name": "Vicente López",
-     "line": "Mitre",
-     "blocks": 5.7,
-     "effective_blocks": 5.7
-    },
-    "park": {
-     "name": "plaza / parque",
-     "m": 464
-    },
-    "zoning": {
-     "code": "T1",
-     "name": "Torres, residencial alta densidad",
-     "fos": 0.6,
-     "fot": 2.5,
-     "height_m": null,
-     "edge": "R1"
-    }
-   },
-   "ai": null,
-   "score": 36.8,
-   "components": {
-    "price": {
-     "value": 0.4,
-     "points": 7.3,
-     "max": 18,
-     "why": "USD 176.000 efectivo, 4.293/m²"
-    },
-    "space": {
-     "value": 0.27,
-     "points": 3.7,
-     "max": 14,
-     "why": "41 m² tot, 95 cub, 6 amb"
-    },
-    "location": {
-     "value": 0.78,
-     "points": 10.9,
-     "max": 14,
-     "why": "8 cuadras a Maipú, 6 a est. Vicente López (Mitre), plaza a 5 cdas (plaza / parque)"
-    },
-    "condition": {
-     "value": 0.35,
-     "points": 3.8,
-     "max": 11,
-     "why": "sin IA; antigüedad 60.0 años"
-    },
-    "patio": {
-     "value": 0.4,
-     "points": 3.6,
-     "max": 9,
-     "why": "menciona patio/jardín"
-    },
-    "investment": {
-     "value": 0.02,
-     "points": 0.3,
-     "max": 18,
-     "why": "terreno implícito USD 3.332/m² (zona ~USD 1.022/m²), en 10 años la construcción pierde ~USD 4.218, valor estimado a 10 años ~44% del precio, ~8 m² por construir (zona T1, FOT 2.5, en el límite con R1)"
-    },
-    "vertical": {
-     "value": 0.6,
-     "points": 2.4,
-     "max": 4,
-     "why": "heurística: casa, lote propio"
-    },
-    "credit": {
-     "value": 0.4,
-     "points": 2.4,
-     "max": 6,
-     "why": "no aclara"
-    },
-    "garage": {
-     "value": 0,
-     "points": 0,
-     "max": 3,
-     "why": "sin cochera"
-    },
-    "quiet": {
-     "value": 0.8,
-     "points": 1.6,
-     "max": 2,
-     "why": "lejos de Maipú"
-    },
-    "light": {
-     "value": 0.75,
-     "points": 0.8,
-     "max": 1,
-     "why": "luminoso según aviso"
-    }
-   },
-   "discard": [
-    "41 m² totales (< 100)",
-    "USD 4.293/m² (más de 2.000)",
-    "duplicado de tk-8010596"
-   ],
-   "flags": [
-    "sin análisis IA"
-   ],
-   "duplicate_of": "tk-8010596",
-   "score_calc": 36.8
   },
   {
    "id": "zp-60630391",
@@ -617669,7 +617995,7 @@
    ],
    "pcts": {
     "m2": 23,
-    "ppm2": 40,
+    "ppm2": 39,
     "build": null,
     "land": 33,
     "kept": 23
@@ -621800,7 +622126,7 @@
    "pct": 55,
    "pct_score": 36.7,
    "pct_n": 8601,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -626060,7 +626386,7 @@
    "pct": 55,
    "pct_score": 36.6,
    "pct_n": 8663,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -628492,7 +628818,7 @@
    "pct": 54,
    "pct_score": 36.5,
    "pct_n": 7436,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -632654,7 +632980,7 @@
    ],
    "pcts": {
     "m2": 55,
-    "ppm2": 18,
+    "ppm2": 17,
     "build": null,
     "land": 11,
     "kept": 7
@@ -638088,7 +638414,7 @@
     "m2": 14,
     "ppm2": 66,
     "build": null,
-    "land": 37,
+    "land": 36,
     "kept": 31
    },
    "build_m2": null,
@@ -638159,7 +638485,7 @@
    "pct": 40,
    "pct_score": 36.1,
    "pct_n": 1950,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -638499,7 +638825,7 @@
    "pct": 40,
    "pct_score": 36.1,
    "pct_n": 1950,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -639970,7 +640296,7 @@
    "pct": 52,
    "pct_score": 36.1,
    "pct_n": 8526,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -643990,7 +644316,7 @@
    "pct": 51,
    "pct_score": 35.9,
    "pct_n": 6178,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -644096,7 +644422,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 58,
     "build": null,
     "land": 69,
@@ -647118,7 +647444,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 30,
     "build": null,
     "land": 39,
@@ -652397,7 +652723,7 @@
    "pct": 38,
    "pct_score": 35.7,
    "pct_n": 1950,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -653948,7 +654274,7 @@
    "pct": 19,
    "pct_score": 35.7,
    "pct_n": 5299,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -654969,7 +655295,7 @@
    "flags": [],
    "pcts": {
     "m2": 47,
-    "ppm2": 36,
+    "ppm2": 35,
     "build": null,
     "land": 16,
     "kept": 16
@@ -663300,7 +663626,7 @@
    ],
    "pcts": {
     "m2": 69,
-    "ppm2": 12,
+    "ppm2": 11,
     "build": null,
     "land": 52,
     "kept": 63
@@ -663533,7 +663859,7 @@
    "pct": 49,
    "pct_score": 35.4,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -674219,260 +674545,6 @@
    "score_calc": 35.0
   },
   {
-   "id": "zp-59478551",
-   "source": "zonaprop",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-gandhi-400-espectacular-ph-4-amb-luminoso-reciclado-59478551.html",
-   "title": "Gandhi 400 - Espectacular PH 4 Amb Luminoso Reciclado Sin Expensas Villa Crespo",
-   "type": "ph",
-   "price_usd": 159000,
-   "total_m2": 112.0,
-   "covered_m2": 105.0,
-   "ambientes": 4.0,
-   "bedrooms": 3.0,
-   "bathrooms": 2.0,
-   "garage": 0,
-   "age_years": 75.0,
-   "address": "Gandhi 400 - Espectacular PH 4 Amb Luminoso Reciclado Sin Expensas Villa Crespo, Almagro",
-   "zone": "Almagro",
-   "address_exact": true,
-   "lat": -34.6046082,
-   "lng": -58.4424063,
-   "description": "Espectacular PH 4 Ambientes - Villa Crespo | Reciclado, Luminoso y Sin ExpensasPresentamos este increíble PH de 4 ambientes distribuido en dos plantas, ubicado en el corazón de Villa Crespo. Una propiedad que combina el encanto de lo clásico con una renovación moderna, destacándose por su luminosidad, amplitud y la ausencia de expensas.\nCaracterísticas Principales\nSuperficie Total: 112 m² (105 m² cubiertos). (Se ganaron m²)\nEstado: Reciclado a nuevo.\nExpensas: $0 (Sin expensas).\nClimatización: Equipos de aire acondicionado frío/calor en todos los ambientes.\nAgua Caliente: Termotanque individual.\nDistribución de la Propiedad\nPlanta Baja:\nRecepción: Hall de entrada que brinda privacidad al resto de la casa.\nÁrea Social: Living cómodo y cocina comedor integrada, ideal para la vida familiar.\nDormitorio Principal: Habitación de generosas dimensiones con placard empotrado.\nBaño: Baño completo con ducha, reciclado con excelente gusto.\nExtras: Práctica baulera para espacio de guardado adicional.\nPlanta Alta:\nDormitorios: Dos habitaciones muy luminosas; la principal de esta planta cuenta con baño en suite completo con ducha.\nHome Office / Playroom: Espacio versátil ideal para escritorio, estudio o sala de juegos.\nLavadero: Sector independiente de lavadero.\nExterior: Terraza propia con parrilla, el lugar perfecto para reuniones y relax al aire libre.\nUbicación Estratégica\nSituado en el dinámico barrio de Villa Crespo, con excelente conectividad y cercanía a zonas comerciales, gastronómicas y medios de transporte, manteniendo la tranquilidad característica de un PH lateral.\nNota Técnica: La propiedad cuenta originalmente por título con una superficie de 88.34 m², habiendo sido ampliada y optimizada hasta alcanzar los 112 m² totales actuales, aprovechando al máximo cada rincón y la luminosidad de su orientación.\n¡Una oportunidad única para quienes buscan metros reales, comodidad y cero costo de mantenimiento mensual!\nMedidas Gandhi:Living comedor/cocina integrada en L: 7,00 x 6.50\nHabitación pb: 3,60 x 3,50\nBaño: 2,00 x 3,00\nPlanta alta: sala de estar (2,15 x 2,30) más pasillo de distribución (2,50 x 1,50)\nLavadero 2,00 x 0,60\n2 habitaciones de : 3,70 x 3,50\nBaño 3,00 x 2,00\nTerraza con parrilla : 3,00 x 2,50\nZarlenga Inmobiliaria - Matricula: 7057 - AVISO LEGAL: Las descripciones arquitectónicas y funcionales, valores de expensas, impuestos y servicios, fotos y medidas de este inmueble son aproximados. Los datos fueron proporcionados por el propietario y pueden no estar actualizados a la hora de la visualización de este aviso por lo cual pueden arrojar inexactitudes y discordancias con las que surgen de las facturas, tí­tulos y planos legales del inmueble. El interesado deberá realizar las verificaciones respectivas previamente a la realización de cualquier operaciÃ³n, requiriendo por sú­ o sus profesionales las copias necesarias de la documentación que corresponda. Venta supeditada al cumplimiento por parte del propietario de los requisitos de la resolución general Nro. 2371 de la AFIP (pedido de COTI).\nLeer descripción completa",
-   "photos": [
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197589.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197626.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197678.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197592.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197645.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197750.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197656.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197603.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197754.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197585.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197773.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197700.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197650.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197718.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197685.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197697.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197669.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197608.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197721.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197734.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197712.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197760.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197746.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197757.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197692.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197740.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197769.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197731.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197597.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197675.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197629.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197664.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197672.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197689.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197705.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197709.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197640.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197634.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197766.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197660.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197726.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197682.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197763.jpg"
-   ],
-   "tags": {
-    "Disposición": "Lateral",
-    "Luminoso": "Muy luminoso",
-    "Superficie total": "112",
-    "Superficie cubierta": "105",
-    "Ambientes": "4",
-    "Dormitorios": "3",
-    "Baños": "2",
-    "Antigüedad": "75"
-   },
-   "credit_pill": false,
-   "publisher": "Zarlenga Inmobiliaria",
-   "modified": "2026-12-11T16:02:52-0500",
-   "kind": "casa",
-   "features_text": [
-    "112 m² tot.",
-    "105 m² cub.",
-    "4 amb.",
-    "2 baños",
-    "3 dorm.",
-    "75 años",
-    "Lateral",
-    "Muy luminoso"
-   ],
-   "first_seen": "2026-11-03",
-   "price_history": [
-    [
-     "2026-11-03",
-     162000
-    ],
-    [
-     "2026-12-12",
-     159000
-    ]
-   ],
-   "enriched": true,
-   "photos_v": 2,
-   "pct": 47,
-   "pct_score": 35.0,
-   "pct_n": 8168,
-   "last_seen": "2027-01-01",
-   "active": true,
-   "geo": {
-    "region": "caba",
-    "ref": "subte Malabia - Osvaldo Pugliese (B)",
-    "ref_blocks": 6.7,
-    "maipu_blocks": null,
-    "puente_blocks": 79.6,
-    "villa_blocks": null,
-    "station": {
-     "name": "Malabia - Osvaldo Pugliese",
-     "line": "Subte B",
-     "blocks": 6.7,
-     "effective_blocks": 6.7
-    },
-    "park": {
-     "name": "Plaza General Benito Nazar",
-     "m": 219
-    },
-    "zoning": null
-   },
-   "ai": {
-    "condition": 4,
-    "reform_usd": 4000,
-    "reform_notes": "Revisión preventiva de instalaciones, pintura general y retoques de terminaciones en cocina.",
-    "patio": "none",
-    "patio_m2_est": null,
-    "patio_seen": false,
-    "terrace": true,
-    "corner": false,
-    "ph_stacked": true,
-    "pasillo_ph": true,
-    "natural_light": 3,
-    "quiet": 4,
-    "vertical_potential": 0,
-    "apto_credito": false,
-    "highlights": [
-     "Sin expensas en buena zona de Villa Crespo",
-     "Reciclado reciente listo para mudarse sin obra grande",
-     "Excelente distribución en 4 ambientes con 3 dormitorios"
-    ],
-    "red_flags": [
-     "NO cumple el requisito de patio propio en planta baja (solo terraza chica de 7.5 m2 en planta alta)",
-     "Metros ampliados no figura en plano ni título (88 m2 en escritura vs 112 m2 reales)",
-     "PH lateral con iluminación y ventilación condicionada por tragaluces y pasillo"
-    ],
-    "summary": "Descartalo para la pareja porque no tiene patio en planta baja y encima tiene más de 20 m² construidos fuera de plano que te traban un crédito.",
-    "photos_key": "c89acddf24ec",
-    "analyst": "gemini:gemini-3.6-flash",
-    "analysed_at": "2026-11-20",
-    "prompt_version": 2,
-    "note_key": "",
-    "ts": "2026-11-20T04:28:36Z"
-   },
-   "score": 35.0,
-   "components": {
-    "price": {
-     "value": 0.71,
-     "points": 12.7,
-     "max": 18,
-     "why": "USD 163.000 efectivo (incl. reforma 4.000), 1.420/m²"
-    },
-    "space": {
-     "value": 0.19,
-     "points": 2.6,
-     "max": 14,
-     "why": "112 m² tot, 105 cub, 4 amb"
-    },
-    "location": {
-     "value": 0.28,
-     "points": 3.9,
-     "max": 14,
-     "why": "7 cuadras al subte (Malabia - Osvaldo Pugliese, Subte B), plaza a 2 cdas (Plaza General Benito Nazar)"
-    },
-    "condition": {
-     "value": 0.88,
-     "points": 9.6,
-     "max": 11,
-     "why": "estado 4/5, reforma ~USD 4.000"
-    },
-    "patio": {
-     "value": 0,
-     "points": 0,
-     "max": 9,
-     "why": "sin patio"
-    },
-    "investment": {
-     "value": 0.21,
-     "points": 3.8,
-     "max": 18,
-     "why": "terreno implícito USD 1.303/m² (zona ~USD 828/m²), en 10 años la construcción pierde ~USD 0, valor estimado a 10 años ~73% del precio, PH: lote compartido, estimado"
-    },
-    "vertical": {
-     "value": 0.0,
-     "points": 0.0,
-     "max": 4,
-     "why": "según IA"
-    },
-    "credit": {
-     "value": 0,
-     "points": 0,
-     "max": 6,
-     "why": "no apto crédito"
-    },
-    "garage": {
-     "value": 0,
-     "points": 0,
-     "max": 3,
-     "why": "sin cochera"
-    },
-    "quiet": {
-     "value": 0.9,
-     "points": 1.8,
-     "max": 2,
-     "why": "lejos de la avenida del subte"
-    },
-    "light": {
-     "value": 0.5,
-     "points": 0.5,
-     "max": 1,
-     "why": "luz 3/5"
-    }
-   },
-   "discard": [
-    "PH en altura / superpuesto",
-    "sin patio ni jardín",
-    "PH por pasillo / muy alargado"
-   ],
-   "flags": [],
-   "pcts": {
-    "m2": 74,
-    "ppm2": 56,
-    "build": null,
-    "land": 40,
-    "kept": 49
-   },
-   "build_m2": null,
-   "land": {
-    "land_m2": 90,
-    "implied": 1303,
-    "market": 828,
-    "building": 41764,
-    "building_h": 41764,
-    "value_h": 116239,
-    "kept": 0.731,
-    "age_assumed": false
-   },
-   "score_calc": 35.0
-  },
-  {
    "id": "ml-MLA2423244503",
    "source": "mercadolibre",
    "url": "https://inmueble.mercadolibre.com.ar/MLA-2423244503-ph-venta-patio-parrilla-impecable-_JM",
@@ -675599,6 +675671,260 @@
     "age_assumed": false
    },
    "score_calc": 35.0
+  },
+  {
+   "id": "zp-59478551",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-gandhi-400-espectacular-ph-4-amb-luminoso-reciclado-59478551.html",
+   "title": "Gandhi 400 - Espectacular PH 4 Amb Luminoso Reciclado Sin Expensas Villa Crespo",
+   "type": "ph",
+   "price_usd": 159000,
+   "total_m2": 112.0,
+   "covered_m2": 105.0,
+   "ambientes": 4.0,
+   "bedrooms": 3.0,
+   "bathrooms": 2.0,
+   "garage": 0,
+   "age_years": 75.0,
+   "address": "Gandhi 400 - Espectacular PH 4 Amb Luminoso Reciclado Sin Expensas Villa Crespo, Almagro",
+   "zone": "Almagro",
+   "address_exact": true,
+   "lat": -34.6046082,
+   "lng": -58.4424063,
+   "description": "Espectacular PH 4 Ambientes - Villa Crespo | Reciclado, Luminoso y Sin ExpensasPresentamos este increíble PH de 4 ambientes distribuido en dos plantas, ubicado en el corazón de Villa Crespo. Una propiedad que combina el encanto de lo clásico con una renovación moderna, destacándose por su luminosidad, amplitud y la ausencia de expensas.\nCaracterísticas Principales\nSuperficie Total: 112 m² (105 m² cubiertos). (Se ganaron m²)\nEstado: Reciclado a nuevo.\nExpensas: $0 (Sin expensas).\nClimatización: Equipos de aire acondicionado frío/calor en todos los ambientes.\nAgua Caliente: Termotanque individual.\nDistribución de la Propiedad\nPlanta Baja:\nRecepción: Hall de entrada que brinda privacidad al resto de la casa.\nÁrea Social: Living cómodo y cocina comedor integrada, ideal para la vida familiar.\nDormitorio Principal: Habitación de generosas dimensiones con placard empotrado.\nBaño: Baño completo con ducha, reciclado con excelente gusto.\nExtras: Práctica baulera para espacio de guardado adicional.\nPlanta Alta:\nDormitorios: Dos habitaciones muy luminosas; la principal de esta planta cuenta con baño en suite completo con ducha.\nHome Office / Playroom: Espacio versátil ideal para escritorio, estudio o sala de juegos.\nLavadero: Sector independiente de lavadero.\nExterior: Terraza propia con parrilla, el lugar perfecto para reuniones y relax al aire libre.\nUbicación Estratégica\nSituado en el dinámico barrio de Villa Crespo, con excelente conectividad y cercanía a zonas comerciales, gastronómicas y medios de transporte, manteniendo la tranquilidad característica de un PH lateral.\nNota Técnica: La propiedad cuenta originalmente por título con una superficie de 88.34 m², habiendo sido ampliada y optimizada hasta alcanzar los 112 m² totales actuales, aprovechando al máximo cada rincón y la luminosidad de su orientación.\n¡Una oportunidad única para quienes buscan metros reales, comodidad y cero costo de mantenimiento mensual!\nMedidas Gandhi:Living comedor/cocina integrada en L: 7,00 x 6.50\nHabitación pb: 3,60 x 3,50\nBaño: 2,00 x 3,00\nPlanta alta: sala de estar (2,15 x 2,30) más pasillo de distribución (2,50 x 1,50)\nLavadero 2,00 x 0,60\n2 habitaciones de : 3,70 x 3,50\nBaño 3,00 x 2,00\nTerraza con parrilla : 3,00 x 2,50\nZarlenga Inmobiliaria - Matricula: 7057 - AVISO LEGAL: Las descripciones arquitectónicas y funcionales, valores de expensas, impuestos y servicios, fotos y medidas de este inmueble son aproximados. Los datos fueron proporcionados por el propietario y pueden no estar actualizados a la hora de la visualización de este aviso por lo cual pueden arrojar inexactitudes y discordancias con las que surgen de las facturas, tí­tulos y planos legales del inmueble. El interesado deberá realizar las verificaciones respectivas previamente a la realización de cualquier operaciÃ³n, requiriendo por sú­ o sus profesionales las copias necesarias de la documentación que corresponda. Venta supeditada al cumplimiento por parte del propietario de los requisitos de la resolución general Nro. 2371 de la AFIP (pedido de COTI).\nLeer descripción completa",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197589.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197626.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197678.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197592.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197645.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197750.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197656.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197603.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197754.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197585.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197773.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197700.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197650.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197718.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197685.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197697.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197669.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197608.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197721.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197734.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197712.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197760.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197746.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197757.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197692.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197740.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197769.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197731.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197597.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197675.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197629.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197664.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197672.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197689.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197705.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197709.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197640.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197634.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197766.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197660.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197726.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197682.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/59/47/85/51/720x532/2062197763.jpg"
+   ],
+   "tags": {
+    "Disposición": "Lateral",
+    "Luminoso": "Muy luminoso",
+    "Superficie total": "112",
+    "Superficie cubierta": "105",
+    "Ambientes": "4",
+    "Dormitorios": "3",
+    "Baños": "2",
+    "Antigüedad": "75"
+   },
+   "credit_pill": false,
+   "publisher": "Zarlenga Inmobiliaria",
+   "modified": "2026-12-11T16:02:52-0500",
+   "kind": "casa",
+   "features_text": [
+    "112 m² tot.",
+    "105 m² cub.",
+    "4 amb.",
+    "2 baños",
+    "3 dorm.",
+    "75 años",
+    "Lateral",
+    "Muy luminoso"
+   ],
+   "first_seen": "2026-11-03",
+   "price_history": [
+    [
+     "2026-11-03",
+     162000
+    ],
+    [
+     "2026-12-12",
+     159000
+    ]
+   ],
+   "enriched": true,
+   "photos_v": 2,
+   "pct": 47,
+   "pct_score": 34.9,
+   "pct_n": 8685,
+   "last_seen": "2027-01-01",
+   "active": true,
+   "geo": {
+    "region": "caba",
+    "ref": "subte Malabia - Osvaldo Pugliese (B)",
+    "ref_blocks": 6.7,
+    "maipu_blocks": null,
+    "puente_blocks": 79.6,
+    "villa_blocks": null,
+    "station": {
+     "name": "Malabia - Osvaldo Pugliese",
+     "line": "Subte B",
+     "blocks": 6.7,
+     "effective_blocks": 6.7
+    },
+    "park": {
+     "name": "Plaza General Benito Nazar",
+     "m": 219
+    },
+    "zoning": null
+   },
+   "ai": {
+    "condition": 4,
+    "reform_usd": 5000,
+    "reform_notes": "Pintura general, revisión de artefactos de gas y algunos detalles menores de terminación.",
+    "patio": "none",
+    "patio_m2_est": null,
+    "patio_seen": false,
+    "terrace": true,
+    "corner": false,
+    "ph_stacked": true,
+    "pasillo_ph": true,
+    "natural_light": 3,
+    "quiet": 4,
+    "vertical_potential": 0,
+    "apto_credito": false,
+    "highlights": [
+     "Reciclado moderno hace pocos años",
+     "Amplia terraza propia con parrilla",
+     "Sin expensas y excelente ubicación en Villa Crespo"
+    ],
+    "red_flags": [
+     "PH al fondo por pasillo largo",
+     "Falta de patio o jardín en planta baja",
+     "Complejo con varias unidades"
+    ],
+    "summary": "Lindo PH reciclado en Villa Crespo con terraza propia, pero no le va a servir a la pareja porque es al fondo por pasillo y no tiene patio a nivel del suelo.",
+    "photos_key": "3bd3956db4c3",
+    "analyst": "gemini:gemini-flash-lite-latest",
+    "analysed_at": "2026-11-10",
+    "prompt_version": 2,
+    "note_key": "",
+    "ts": "2026-11-10T05:13:37Z"
+   },
+   "score": 34.9,
+   "components": {
+    "price": {
+     "value": 0.7,
+     "points": 12.6,
+     "max": 18,
+     "why": "USD 164.000 efectivo (incl. reforma 5.000), 1.420/m²"
+    },
+    "space": {
+     "value": 0.19,
+     "points": 2.6,
+     "max": 14,
+     "why": "112 m² tot, 105 cub, 4 amb"
+    },
+    "location": {
+     "value": 0.28,
+     "points": 3.9,
+     "max": 14,
+     "why": "7 cuadras al subte (Malabia - Osvaldo Pugliese, Subte B), plaza a 2 cdas (Plaza General Benito Nazar)"
+    },
+    "condition": {
+     "value": 0.88,
+     "points": 9.6,
+     "max": 11,
+     "why": "estado 4/5, reforma ~USD 5.000"
+    },
+    "patio": {
+     "value": 0,
+     "points": 0,
+     "max": 9,
+     "why": "sin patio"
+    },
+    "investment": {
+     "value": 0.21,
+     "points": 3.8,
+     "max": 18,
+     "why": "terreno implícito USD 1.303/m² (zona ~USD 828/m²), en 10 años la construcción pierde ~USD 0, valor estimado a 10 años ~73% del precio, PH: lote compartido, estimado"
+    },
+    "vertical": {
+     "value": 0.0,
+     "points": 0.0,
+     "max": 4,
+     "why": "según IA"
+    },
+    "credit": {
+     "value": 0,
+     "points": 0,
+     "max": 6,
+     "why": "no apto crédito"
+    },
+    "garage": {
+     "value": 0,
+     "points": 0,
+     "max": 3,
+     "why": "sin cochera"
+    },
+    "quiet": {
+     "value": 0.9,
+     "points": 1.8,
+     "max": 2,
+     "why": "lejos de la avenida del subte"
+    },
+    "light": {
+     "value": 0.5,
+     "points": 0.5,
+     "max": 1,
+     "why": "luz 3/5"
+    }
+   },
+   "discard": [
+    "PH en altura / superpuesto",
+    "sin patio ni jardín",
+    "PH por pasillo / muy alargado"
+   ],
+   "flags": [],
+   "pcts": {
+    "m2": 74,
+    "ppm2": 56,
+    "build": null,
+    "land": 40,
+    "kept": 48
+   },
+   "build_m2": null,
+   "land": {
+    "land_m2": 90,
+    "implied": 1303,
+    "market": 828,
+    "building": 41764,
+    "building_h": 41764,
+    "value_h": 116239,
+    "kept": 0.731,
+    "age_assumed": false
+   },
+   "score_calc": 34.9
   },
   {
    "id": "zp-60088075",
@@ -690003,7 +690329,7 @@
     "Baño": "1",
     "Antigüedad": "5"
    },
-   "credit_pill": false,
+   "credit_pill": true,
    "publisher": "Daniela Davidovich Propiedades",
    "modified": "2026-12-30T10:40:42-0500",
    "kind": "depto",
@@ -690018,7 +690344,7 @@
    "pct": 17,
    "pct_score": 34.6,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -695611,7 +695937,7 @@
    "pct": 16,
    "pct_score": 34.4,
    "pct_n": 5282,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -703140,7 +703466,7 @@
    "pct": 43,
    "pct_score": 34.2,
    "pct_n": 8485,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -706014,7 +706340,7 @@
    "pct": 42,
    "pct_score": 34.1,
    "pct_n": 8059,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -711479,7 +711805,7 @@
    "pct": 42,
    "pct_score": 34.0,
    "pct_n": 8671,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -714573,7 +714899,7 @@
    "pct": 42,
    "pct_score": 33.9,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -714843,180 +715169,6 @@
     "building_h": 29008,
     "value_h": 93589,
     "kept": 0.554,
-    "age_assumed": false
-   },
-   "score_calc": 33.8
-  },
-  {
-   "id": "zp-61068129",
-   "source": "zonaprop",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-venta-duplex-3-ambientes-terraza-y-balcon-villa-61068129.html",
-   "title": "Venta Duplex 3 Ambientes Terraza y Balcón Villa Urquiza",
-   "type": "ph",
-   "price_usd": 199000,
-   "total_m2": 113.0,
-   "covered_m2": 85.0,
-   "ambientes": 3.0,
-   "bedrooms": 2.0,
-   "bathrooms": 2.0,
-   "garage": 0,
-   "age_years": 4.0,
-   "address": "Altolaguirre 3090, Villa Urquiza",
-   "zone": "Villa Urquiza",
-   "address_exact": true,
-   "lat": -34.57147598,
-   "lng": -58.4956131,
-   "description": "Departamento tipo ph de 3 ambientes primer piso por escalera, en duplex. Terraza propia. Bajas expensas. Apto Profesional. En 1° planta: Living comedor con cocina integrada, muebles completos, artefacto de cocina a gas, toilette de recepción con ventana, balcón al frente. En 2° planta: Dos dormitorios al frente con amplio placar (incluye interiores), baño completo. Baulera en bajo escalera. En 3° planta: Lavadero cubierto con termotanque eléctrico de alta recuperación. Salida a terraza propia al frente. Excelente equipamiento: Pisos cerámicos símil madera.",
-   "photos": [
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548730.jpg?isFirstImage=true",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548722.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548695.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548719.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548711.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548699.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548697.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/81/29/720x532/2101548705.jpg"
-   ],
-   "tags": {
-    "Disposición": "Frente",
-    "Luminoso": "Muy luminoso",
-    "Orientación": "E",
-    "Superficie total": "113",
-    "Superficie cubierta": "85",
-    "Ambientes": "3",
-    "Dormitorios": "2",
-    "Baños": "2",
-    "Toilette": "1",
-    "Antigüedad": "4"
-   },
-   "credit_pill": false,
-   "publisher": "ENRIQUE GARCIA Emprendimientos Inmobiliarios",
-   "modified": "2027-01-01T11:48:16-0500",
-   "kind": "casa",
-   "features_text": [],
-   "first_seen": "2026-12-31",
-   "price_history": [
-    [
-     "2026-12-31",
-     199000
-    ]
-   ],
-   "pct": 41,
-   "pct_score": 33.8,
-   "pct_n": 8685,
-   "last_seen": "2027-01-01",
-   "active": true,
-   "geo": {
-    "region": "caba",
-    "ref": "subte Juan Manuel de Rosas (B)",
-    "ref_blocks": 8.5,
-    "maipu_blocks": null,
-    "puente_blocks": 40.8,
-    "villa_blocks": null,
-    "station": {
-     "name": "Juan Manuel de Rosas",
-     "line": "Subte B",
-     "blocks": 8.5,
-     "effective_blocks": 8.5
-    },
-    "park": {
-     "name": "Plaza Echeverría",
-     "m": 514
-    },
-    "zoning": null
-   },
-   "ai": null,
-   "score": 33.8,
-   "components": {
-    "price": {
-     "value": 0.37,
-     "points": 6.7,
-     "max": 18,
-     "why": "USD 199.000 efectivo, 1.761/m²"
-    },
-    "space": {
-     "value": 0.07,
-     "points": 1.0,
-     "max": 14,
-     "why": "113 m² tot, 85 cub, 3 amb"
-    },
-    "location": {
-     "value": 0.1,
-     "points": 1.4,
-     "max": 14,
-     "why": "8 cuadras al subte (Juan Manuel de Rosas, Subte B), plaza a 5 cdas (Plaza Echeverría)"
-    },
-    "condition": {
-     "value": 0.7,
-     "points": 7.7,
-     "max": 11,
-     "why": "sin IA; antigüedad 4.0 años"
-    },
-    "patio": {
-     "value": 0.4,
-     "points": 3.6,
-     "max": 9,
-     "why": "menciona patio/jardín"
-    },
-    "investment": {
-     "value": 0.44,
-     "points": 8.0,
-     "max": 18,
-     "why": "terreno implícito USD 880/m² (zona ~USD 928/m²), en 10 años la construcción pierde ~USD 15.096, valor estimado a 10 años ~95% del precio, PH: lote compartido, estimado"
-    },
-    "vertical": {
-     "value": 0.15,
-     "points": 0.6,
-     "max": 4,
-     "why": "heurística: PH"
-    },
-    "credit": {
-     "value": 0.4,
-     "points": 2.4,
-     "max": 6,
-     "why": "no aclara"
-    },
-    "garage": {
-     "value": 0,
-     "points": 0,
-     "max": 3,
-     "why": "sin cochera"
-    },
-    "quiet": {
-     "value": 0.8,
-     "points": 1.6,
-     "max": 2,
-     "why": "lejos de la avenida del subte"
-    },
-    "light": {
-     "value": 0.75,
-     "points": 0.8,
-     "max": 1,
-     "why": "luminoso según aviso"
-    }
-   },
-   "discard": [
-    "a 8.5 cuadras de la estación de subte B/D más cercana (muy lejos)"
-   ],
-   "flags": [
-    "sin análisis IA"
-   ],
-   "pcts": {
-    "m2": 53,
-    "ppm2": 34,
-    "build": null,
-    "land": 67,
-    "kept": 76
-   },
-   "build_m2": null,
-   "land": {
-    "land_m2": 90,
-    "implied": 880,
-    "market": 928,
-    "building": 119762,
-    "building_h": 104666,
-    "value_h": 188186,
-    "kept": 0.946,
     "age_assumed": false
    },
    "score_calc": 33.8
@@ -715748,7 +715900,7 @@
    ],
    "pcts": {
     "m2": 24,
-    "ppm2": 34,
+    "ppm2": 33,
     "build": null,
     "land": 45,
     "kept": 22
@@ -717820,7 +717972,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 44,
     "build": 73,
     "land": 63,
@@ -724467,7 +724619,7 @@
    ],
    "pcts": {
     "m2": 43,
-    "ppm2": 26,
+    "ppm2": 25,
     "build": null,
     "land": 11,
     "kept": 14
@@ -729431,7 +729583,7 @@
     "m2": 87,
     "ppm2": 85,
     "build": null,
-    "land": 71,
+    "land": 70,
     "kept": 66
    },
    "build_m2": null,
@@ -730186,7 +730338,7 @@
     "Baños": "2",
     "Antigüedad": "64"
    },
-   "credit_pill": true,
+   "credit_pill": false,
    "publisher": "RE/MAX DATA HOUSE",
    "modified": "2026-12-25T05:07:40-0500",
    "kind": "casa",
@@ -730201,7 +730353,7 @@
    "pct": 39,
    "pct_score": 33.4,
    "pct_n": 8126,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -734975,7 +735127,7 @@
     "ppm2": 5,
     "build": null,
     "land": 20,
-    "kept": 48
+    "kept": 47
    },
    "build_m2": null,
    "land": {
@@ -739032,7 +739184,7 @@
    "pct": 36,
    "pct_score": 33.1,
    "pct_n": 6732,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -739139,7 +739291,7 @@
    ],
    "pcts": {
     "m2": 33,
-    "ppm2": 28,
+    "ppm2": 27,
     "build": null,
     "land": 37,
     "kept": 41
@@ -740683,7 +740835,7 @@
    ],
    "pcts": {
     "m2": 33,
-    "ppm2": 12,
+    "ppm2": 11,
     "build": null,
     "land": 6,
     "kept": 8
@@ -741569,7 +741721,7 @@
    ],
    "pcts": {
     "m2": 23,
-    "ppm2": 43,
+    "ppm2": 42,
     "build": null,
     "land": 40,
     "kept": 37
@@ -741852,7 +742004,7 @@
    "pct": 37,
    "pct_score": 33.1,
    "pct_n": 8440,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -746831,7 +746983,7 @@
    "pct": 37,
    "pct_score": 33.0,
    "pct_n": 8622,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -751787,7 +751939,7 @@
    "pct": 25,
    "pct_score": 32.8,
    "pct_n": 1950,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -762293,7 +762445,7 @@
     "m2": 19,
     "ppm2": 40,
     "build": null,
-    "land": 28,
+    "land": 27,
     "kept": 11
    },
    "build_m2": null,
@@ -768641,7 +768793,7 @@
    "pct": 12,
    "pct_score": 32.4,
    "pct_n": 5328,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -775732,8 +775884,8 @@
    },
    "ai": {
     "condition": 4,
-    "reform_usd": 4000,
-    "reform_notes": "Revisión preventiva de instalaciones, pintura general y retoques de terminaciones en cocina.",
+    "reform_usd": 5000,
+    "reform_notes": "Pintura general, revisión de artefactos de gas y algunos detalles menores de terminación.",
     "patio": "none",
     "patio_m2_est": null,
     "patio_seen": false,
@@ -775746,30 +775898,30 @@
     "vertical_potential": 0,
     "apto_credito": false,
     "highlights": [
-     "Sin expensas en buena zona de Villa Crespo",
-     "Reciclado reciente listo para mudarse sin obra grande",
-     "Excelente distribución en 4 ambientes con 3 dormitorios"
+     "Reciclado moderno hace pocos años",
+     "Amplia terraza propia con parrilla",
+     "Sin expensas y excelente ubicación en Villa Crespo"
     ],
     "red_flags": [
-     "NO cumple el requisito de patio propio en planta baja (solo terraza chica de 7.5 m2 en planta alta)",
-     "Metros ampliados no figura en plano ni título (88 m2 en escritura vs 112 m2 reales)",
-     "PH lateral con iluminación y ventilación condicionada por tragaluces y pasillo"
+     "PH al fondo por pasillo largo",
+     "Falta de patio o jardín en planta baja",
+     "Complejo con varias unidades"
     ],
-    "summary": "Descartalo para la pareja porque no tiene patio en planta baja y encima tiene más de 20 m² construidos fuera de plano que te traban un crédito.",
-    "photos_key": "c89acddf24ec",
-    "analyst": "gemini:gemini-3.6-flash",
-    "analysed_at": "2026-11-20",
+    "summary": "Lindo PH reciclado en Villa Crespo con terraza propia, pero no le va a servir a la pareja porque es al fondo por pasillo y no tiene patio a nivel del suelo.",
+    "photos_key": "3bd3956db4c3",
+    "analyst": "gemini:gemini-flash-lite-latest",
+    "analysed_at": "2026-11-10",
     "prompt_version": 2,
     "note_key": "",
-    "ts": "2026-11-20T04:28:36Z"
+    "ts": "2026-11-10T05:13:37Z"
    },
    "score": 32.1,
    "components": {
     "price": {
-     "value": 0.71,
-     "points": 12.7,
+     "value": 0.7,
+     "points": 12.6,
      "max": 18,
-     "why": "USD 163.000 efectivo (incl. reforma 4.000), 1.420/m²"
+     "why": "USD 164.000 efectivo (incl. reforma 5.000), 1.420/m²"
     },
     "space": {
      "value": 0.19,
@@ -775787,7 +775939,7 @@
      "value": 0.88,
      "points": 9.6,
      "max": 11,
-     "why": "estado 4/5, reforma ~USD 4.000"
+     "why": "estado 4/5, reforma ~USD 5.000"
     },
     "patio": {
      "value": 0,
@@ -783334,7 +783486,7 @@
    ],
    "pcts": {
     "m2": 27,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 31,
     "kept": 46
@@ -785080,7 +785232,7 @@
     "m2": 47,
     "ppm2": 59,
     "build": null,
-    "land": 35,
+    "land": 34,
     "kept": 29
    },
    "build_m2": null,
@@ -799258,7 +799410,7 @@
    ],
    "pcts": {
     "m2": 53,
-    "ppm2": 34,
+    "ppm2": 33,
     "build": 40,
     "land": 53,
     "kept": 40
@@ -802120,7 +802272,7 @@
     "m2": 50,
     "ppm2": 10,
     "build": null,
-    "land": 8,
+    "land": 7,
     "kept": 3
    },
    "build_m2": null,
@@ -804378,7 +804530,7 @@
    "pct": 29,
    "pct_score": 31.3,
    "pct_n": 8612,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -804835,7 +804987,7 @@
     "ppm2": 28,
     "build": null,
     "land": 44,
-    "kept": 60
+    "kept": 59
    },
    "build_m2": null,
    "land": {
@@ -807787,7 +807939,7 @@
    },
    "credit_pill": false,
    "publisher": "RE/MAX Encore",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T17:48:22-0500",
    "kind": "casa",
    "features_text": [],
    "first_seen": "2026-12-30",
@@ -807800,7 +807952,7 @@
    "pct": 29,
    "pct_score": 31.2,
    "pct_n": 8616,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -810590,7 +810742,7 @@
    ],
    "pcts": {
     "m2": 28,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 28,
     "kept": 2
@@ -819508,7 +819660,7 @@
    "pct": 27,
    "pct_score": 30.8,
    "pct_n": 8664,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -823607,7 +823759,7 @@
    "pct": 26,
    "pct_score": 30.6,
    "pct_n": 7564,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -834549,7 +834701,7 @@
     "ppm2": 3,
     "build": null,
     "land": 18,
-    "kept": 40
+    "kept": 39
    },
    "build_m2": null,
    "land": {
@@ -834762,7 +834914,7 @@
    ],
    "flags": [],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 28,
     "build": null,
     "land": 39,
@@ -845556,7 +845708,7 @@
    "pct": 17,
    "pct_score": 29.7,
    "pct_n": 1950,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -846968,7 +847120,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -849744,7 +849896,7 @@
    "pct": 22,
    "pct_score": 29.5,
    "pct_n": 8645,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -849844,7 +849996,7 @@
    ],
    "pcts": {
     "m2": 31,
-    "ppm2": 34,
+    "ppm2": 33,
     "build": null,
     "land": 19,
     "kept": 20
@@ -852053,7 +852205,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 43,
     "build": null,
     "land": 36,
@@ -856020,7 +856172,7 @@
     "m2": 64,
     "ppm2": 24,
     "build": null,
-    "land": 14,
+    "land": 13,
     "kept": 8
    },
    "build_m2": null,
@@ -859747,7 +859899,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -861014,7 +861166,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -871442,7 +871594,7 @@
     "m2": 33,
     "ppm2": 26,
     "build": null,
-    "land": 14,
+    "land": 13,
     "kept": 12
    },
    "build_m2": null,
@@ -877065,7 +877217,7 @@
    "pct": 19,
    "pct_score": 28.5,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -878524,7 +878676,7 @@
    ],
    "pcts": {
     "m2": 21,
-    "ppm2": 34,
+    "ppm2": 33,
     "build": null,
     "land": 37,
     "kept": 31
@@ -881263,7 +881415,7 @@
     "m2": 87,
     "ppm2": 61,
     "build": null,
-    "land": 40,
+    "land": 39,
     "kept": 46
    },
    "build_m2": null,
@@ -887994,7 +888146,7 @@
     "ppm2": 10,
     "build": null,
     "land": 23,
-    "kept": 49
+    "kept": 48
    },
    "build_m2": null,
    "land": {
@@ -891078,7 +891230,7 @@
    ],
    "flags": [],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 42,
     "build": null,
     "land": 38,
@@ -891400,7 +891552,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -896867,7 +897019,7 @@
    "pct": 17,
    "pct_score": 27.6,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -913506,7 +913658,7 @@
    "pct": 14,
    "pct_score": 26.9,
    "pct_n": 8520,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -916340,7 +916492,7 @@
     "ppm2": 27,
     "build": null,
     "land": 41,
-    "kept": 40
+    "kept": 39
    },
    "build_m2": null,
    "land": {
@@ -917849,7 +918001,7 @@
    "pct": 13,
    "pct_score": 26.7,
    "pct_n": 7564,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -923641,7 +923793,7 @@
    "pct": 13,
    "pct_score": 26.4,
    "pct_n": 8440,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -923820,7 +923972,7 @@
    "pct": 13,
    "pct_score": 26.4,
    "pct_n": 8622,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -925780,7 +925932,7 @@
     "posible pasillo"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 15,
     "build": null,
     "land": 6,
@@ -926155,7 +926307,7 @@
    ],
    "pcts": {
     "m2": 15,
-    "ppm2": 18,
+    "ppm2": 17,
     "build": null,
     "land": 5,
     "kept": 12
@@ -926490,7 +926642,7 @@
     "m2": 56,
     "ppm2": 26,
     "build": null,
-    "land": 26,
+    "land": 25,
     "kept": 20
    },
    "build_m2": null,
@@ -926851,7 +927003,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 14,
     "build": null,
     "land": 6,
@@ -927623,6 +927775,171 @@
     "sin análisis IA"
    ],
    "duplicate_of": "zp-59404780",
+   "score_calc": 26.2
+  },
+  {
+   "id": "zp-61062191",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-ph-con-terraza-y-parrilla-61062191.html",
+   "title": "PH con Terraza y Parrilla",
+   "type": "ph",
+   "price_usd": 198000,
+   "total_m2": 80.0,
+   "covered_m2": null,
+   "ambientes": 3.0,
+   "bedrooms": 2.0,
+   "bathrooms": 2.0,
+   "garage": 0,
+   "age_years": 50.0,
+   "address": "Araoz  al 1200, Palermo",
+   "zone": "Palermo",
+   "address_exact": true,
+   "lat": -34.5938437,
+   "lng": -58.4278507,
+   "description": "Araoz y Cabrera, Hermoso ph con patio y terraza. Excelente ubicación y conectividad, a pasos de las Av. Scalabrini Ortiz y Córdoba en pleno Palermo. Divina terraza con parrilla. Excelente estado, lleno de luz. Ambientes: Planta baja: - Patio distribuidor. - Cocina independiente. - Living íntimo o 3 er dormitorio. - Dormitorio. - Baño completo. Planta alta: - Dormitorio. - Baño. - Terraza con parrilla. Instagram: @gruporock. okValor venta expresado en dólares. Nota importante/relevante: Toda la información y las medidas proveídas son sólo estimativas y deberán corroborarse con la documentación oportuna y no compromete contractualmente a nuestra compañía. Los gastos indicados (Expensas y abl), se refieren a la última información obtenida y deberán ratificarse. Las imágenes publicadas son meramente ilustrativas no vinculantes y no contractuales. grupo rockcucicba Mat. Nº 6950cmcsi Mat. Nº 6981",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405637.jpg?isFirstImage=true",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101404839.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405974.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405530.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405855.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101406025.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101404141.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405769.jpg"
+   ],
+   "tags": {
+    "Disposición": "Contrafrente",
+    "Luminoso": "Muy luminoso",
+    "Superficie total": "80",
+    "Ambientes": "3",
+    "Dormitorios": "2",
+    "Baños": "2",
+    "Toilette": "1",
+    "Antigüedad": "50"
+   },
+   "credit_pill": false,
+   "publisher": "Grupo Rock Real Estate",
+   "modified": "2026-12-30T08:10:31-0500",
+   "kind": "casa",
+   "features_text": [],
+   "first_seen": "2026-12-30",
+   "price_history": [
+    [
+     "2026-12-30",
+     198000
+    ]
+   ],
+   "pct": 13,
+   "pct_score": 26.2,
+   "pct_n": 8622,
+   "last_seen": "2027-01-02",
+   "active": true,
+   "geo": {
+    "region": "caba",
+    "ref": "subte Ángel Gallardo (B)",
+    "ref_blocks": 9.7,
+    "maipu_blocks": null,
+    "puente_blocks": 75.7,
+    "villa_blocks": null,
+    "station": {
+     "name": "Ángel Gallardo",
+     "line": "Subte B",
+     "blocks": 9.7,
+     "effective_blocks": 9.7
+    },
+    "park": {
+     "name": "Plaza de la unidad Latinoamericana",
+     "m": 698
+    },
+    "zoning": null
+   },
+   "ai": null,
+   "score": 26.2,
+   "components": {
+    "price": {
+     "value": 0.28,
+     "points": 5.1,
+     "max": 18,
+     "why": "USD 198.000 efectivo, 2.475/m²"
+    },
+    "space": {
+     "value": 0.03,
+     "points": 0.4,
+     "max": 14,
+     "why": "80 m² tot, ? cub, 3 amb"
+    },
+    "location": {
+     "value": 0.06,
+     "points": 0.9,
+     "max": 14,
+     "why": "10 cuadras al subte (Ángel Gallardo, Subte B), plaza a 7 cdas (Plaza de la unidad Latinoamericana)"
+    },
+    "condition": {
+     "value": 0.5,
+     "points": 5.5,
+     "max": 11,
+     "why": "sin IA; antigüedad 50.0 años"
+    },
+    "patio": {
+     "value": 0.4,
+     "points": 3.6,
+     "max": 9,
+     "why": "menciona patio/jardín"
+    },
+    "investment": {
+     "value": 0.3,
+     "points": 5.4,
+     "max": 18,
+     "why": "sin m² cubiertos o de lote para separar terreno y construcción"
+    },
+    "vertical": {
+     "value": 0.15,
+     "points": 0.6,
+     "max": 4,
+     "why": "heurística: PH"
+    },
+    "credit": {
+     "value": 0.4,
+     "points": 2.4,
+     "max": 6,
+     "why": "no aclara"
+    },
+    "garage": {
+     "value": 0,
+     "points": 0,
+     "max": 3,
+     "why": "sin cochera"
+    },
+    "quiet": {
+     "value": 0.8,
+     "points": 1.6,
+     "max": 2,
+     "why": "lejos de la avenida del subte"
+    },
+    "light": {
+     "value": 0.75,
+     "points": 0.8,
+     "max": 1,
+     "why": "luminoso según aviso"
+    }
+   },
+   "discard": [
+    "80 m² totales (< 100)",
+    "USD 2.475/m² (más de 2.000)",
+    "a 9.7 cuadras de la estación de subte B/D más cercana (muy lejos)"
+   ],
+   "flags": [
+    "sin análisis IA"
+   ],
+   "pcts": {
+    "m2": null,
+    "ppm2": 6,
+    "build": null,
+    "land": null,
+    "kept": null
+   },
+   "build_m2": null,
+   "land": null,
    "score_calc": 26.2
   },
   {
@@ -931099,7 +931416,7 @@
    },
    "credit_pill": false,
    "publisher": "RED SUMA",
-   "modified": "2027-01-01T07:08:38-0500",
+   "modified": "2027-01-01T19:07:39-0500",
    "kind": "casa",
    "features_text": [],
    "first_seen": "2026-11-26",
@@ -931112,7 +931429,7 @@
    "pct": 12,
    "pct_score": 25.9,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -935758,7 +936075,7 @@
     "m2": 73,
     "ppm2": 11,
     "build": null,
-    "land": 17,
+    "land": 16,
     "kept": 20
    },
    "build_m2": null,
@@ -938182,7 +938499,7 @@
    ],
    "pcts": {
     "m2": 11,
-    "ppm2": 34,
+    "ppm2": 33,
     "build": null,
     "land": 22,
     "kept": 19
@@ -942083,7 +942400,7 @@
     "m2": 40,
     "ppm2": 17,
     "build": null,
-    "land": 24,
+    "land": 23,
     "kept": 29
    },
    "build_m2": null,
@@ -950514,7 +950831,7 @@
    "pct": 10,
    "pct_score": 24.5,
    "pct_n": 8679,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -951509,7 +951826,7 @@
     "m2": 8,
     "ppm2": 14,
     "build": null,
-    "land": 10,
+    "land": 9,
     "kept": 6
    },
    "build_m2": null,
@@ -955679,7 +955996,8 @@
    "discard": [
     "79 m² totales (< 100)",
     "USD 2.506/m² (más de 2.000)",
-    "a 9.7 cuadras de la estación de subte B/D más cercana (muy lejos)"
+    "a 9.7 cuadras de la estación de subte B/D más cercana (muy lejos)",
+    "duplicado de zp-61062191"
    ],
    "flags": [
     "sin análisis IA"
@@ -955702,7 +956020,8 @@
     "kept": 0.501,
     "age_assumed": true
    },
-   "score_calc": 24.0
+   "score_calc": 24.0,
+   "duplicate_of": "zp-61062191"
   },
   {
    "id": "zp-58787112",
@@ -958947,7 +959266,7 @@
    "pct": 9,
    "pct_score": 23.8,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -963258,7 +963577,7 @@
     "m2": 87,
     "ppm2": 48,
     "build": 0,
-    "land": 57,
+    "land": 56,
     "kept": 18
    },
    "build_m2": 0,
@@ -964364,7 +964683,7 @@
    ],
    "pcts": {
     "m2": 69,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 18,
     "kept": 18
@@ -965564,7 +965883,7 @@
    "pct": 8,
    "pct_score": 23.2,
    "pct_n": 8622,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -969564,7 +969883,7 @@
     "sobre presupuesto (USD 225.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -979223,7 +979542,7 @@
     "sobre presupuesto (USD 225.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 51,
     "build": null,
     "land": 41,
@@ -981691,7 +982010,7 @@
    "pct": 6,
    "pct_score": 22.1,
    "pct_n": 8645,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -982420,189 +982739,6 @@
     "building_h": 44785,
     "value_h": 112603,
     "kept": 0.49,
-    "age_assumed": false
-   },
-   "score_calc": 22.0
-  },
-  {
-   "id": "zp-60646250",
-   "source": "zonaprop",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-ph-en-venta-de-4-ambientes-en-vicente-lopez-con-patio-60646250.html",
-   "title": "PH en Venta de 4 Ambientes en Vicente López con Patio",
-   "type": "ph",
-   "price_usd": 230000,
-   "total_m2": 109.0,
-   "covered_m2": 100.0,
-   "ambientes": 4.0,
-   "bedrooms": 3.0,
-   "bathrooms": 2.0,
-   "garage": 0,
-   "age_years": 40.0,
-   "address": "Agustin Alvarez al 1300, Vicente López",
-   "zone": "Vicente López",
-   "address_exact": true,
-   "lat": -34.5327151,
-   "lng": -58.4765982,
-   "description": "Vicente López – ph al frente reciclado a nuevo en zona Maipú–LibertadorUbicado en una de las zonas más demandadas de Vicente López, entre Av. Maipú y Av. Del Libertador, este ph al frente combina ubicación, comodidad y excelente estado. La propiedad se encuentra totalmente reciclada a nuevo y se desarrolla en dos plantas, con ambientes amplios y funcionales. En planta baja cuenta con un amplio living comedor, cocina comedor, toilette y patio, generando un espacio ideal para el uso diario y reuniones. En la planta alta dispone de tres dormitorios, uno de ellos con vestidor, y un baño compartimentado, aportando mayor comodidad en el uso familiar. Todos los ambientes cuentan con aire acondicionado tipo split, y la propiedad fue reciclada hace aproximadamente 5 años, encontrándose en excelente estado general. Una opción ideal para quienes buscan vivir en una ubicación privilegiada, con la independencia de una casa y sin necesidad de realizar mejoras. Todos los ambientes con split. Las medidas y superficies son aproximadas a título informativo. Nos encontramos en Martínez y Olivos. Nuestro horario de atención es de lunes a viernes de 10: 00hs a 18: 00hs y los sábados de 10: 00hs a 14: 00hs. Código de referencia de la propiedad: mho<span class='descripcionDatosAnunciante'><button class='btn btn-link js-verDatos' href='#'>Ver datos</button></span>Javier Martin cmcpsi 4513martin propiedades. -",
-   "photos": [
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677239.jpg?isFirstImage=true",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677135.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677171.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677196.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677178.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677243.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677157.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677124.jpg"
-   ],
-   "tags": {
-    "Disposición": "Interno",
-    "Luminoso": "Muy luminoso",
-    "Orientación": "N",
-    "Superficie total": "109",
-    "Superficie cubierta": "100",
-    "Ambientes": "4",
-    "Dormitorios": "3",
-    "Baños": "2",
-    "Toilette": "1",
-    "Antigüedad": "40"
-   },
-   "credit_pill": true,
-   "publisher": "MARTIN PROPIEDADES  C.S.I 4513",
-   "modified": "2027-01-01T11:48:16-0500",
-   "kind": "casa",
-   "features_text": [],
-   "first_seen": "2026-11-06",
-   "price_history": [
-    [
-     "2026-11-06",
-     230000
-    ]
-   ],
-   "pct": 6,
-   "pct_score": 22.0,
-   "pct_n": 8685,
-   "last_seen": "2027-01-01",
-   "active": true,
-   "geo": {
-    "region": "gba",
-    "ref": "Maipú",
-    "ref_blocks": 1.9,
-    "maipu_blocks": 1.9,
-    "puente_blocks": 6.2,
-    "villa_blocks": 37.4,
-    "station": {
-     "name": "Aristóbulo del Valle",
-     "line": "Belgrano Norte",
-     "blocks": 5.5,
-     "effective_blocks": 6.5
-    },
-    "park": {
-     "name": "plaza / parque",
-     "m": 469
-    },
-    "zoning": {
-     "code": "R1",
-     "name": "Residencial baja densidad",
-     "fos": 0.5,
-     "fot": 0.8,
-     "height_m": 10.5,
-     "edge": null
-    }
-   },
-   "ai": null,
-   "score": 22.0,
-   "components": {
-    "price": {
-     "value": 0.11,
-     "points": 2.0,
-     "max": 18,
-     "why": "USD 230.000 efectivo, 2.110/m²"
-    },
-    "space": {
-     "value": 0.17,
-     "points": 2.3,
-     "max": 14,
-     "why": "109 m² tot, 100 cub, 4 amb"
-    },
-    "location": {
-     "value": 0.42,
-     "points": 5.8,
-     "max": 14,
-     "why": "2 cuadras a Maipú, 6 a est. Aristóbulo del Valle (Belgrano Norte), plaza a 5 cdas (plaza / parque)"
-    },
-    "condition": {
-     "value": 0.5,
-     "points": 5.5,
-     "max": 11,
-     "why": "sin IA; antigüedad 40.0 años"
-    },
-    "patio": {
-     "value": 0.4,
-     "points": 3.6,
-     "max": 9,
-     "why": "menciona patio/jardín"
-    },
-    "investment": {
-     "value": 0.07,
-     "points": 1.3,
-     "max": 18,
-     "why": "terreno implícito USD 1.759/m² (zona ~USD 759/m²), en 10 años la construcción pierde ~USD 17.760, valor estimado a 10 años ~54% del precio, PH: lote compartido, estimado"
-    },
-    "vertical": {
-     "value": 0.15,
-     "points": 0.6,
-     "max": 4,
-     "why": "heurística: PH"
-    },
-    "credit": {
-     "value": 1,
-     "points": 6,
-     "max": 6,
-     "why": "apto crédito"
-    },
-    "garage": {
-     "value": 0,
-     "points": 0,
-     "max": 3,
-     "why": "sin cochera"
-    },
-    "quiet": {
-     "value": 0.38,
-     "points": 0.8,
-     "max": 2,
-     "why": "cerca de avenida"
-    },
-    "light": {
-     "value": 0.75,
-     "points": 0.8,
-     "max": 1,
-     "why": "luminoso según aviso"
-    }
-   },
-   "discard": [
-    "USD 2.110/m² (más de 2.000)",
-    "a 1.9 cuadras de Maipú (muy cerca)"
-   ],
-   "flags": [
-    "sin análisis IA",
-    "sobre presupuesto (USD 230.000)"
-   ],
-   "pcts": {
-    "m2": 69,
-    "ppm2": 16,
-    "build": null,
-    "land": 19,
-    "kept": 17
-   },
-   "build_m2": null,
-   "land": {
-    "land_m2": 87,
-    "implied": 1759,
-    "market": 759,
-    "building": 76960,
-    "building_h": 59200,
-    "value_h": 125233,
-    "kept": 0.544,
     "age_assumed": false
    },
    "score_calc": 22.0
@@ -983961,7 +984097,7 @@
    "pct": 6,
    "pct_score": 21.8,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -990479,7 +990615,7 @@
    "pct": 5,
    "pct_score": 21.4,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -999911,7 +1000047,7 @@
     "m2": 89,
     "ppm2": 40,
     "build": null,
-    "land": 28,
+    "land": 27,
     "kept": 24
    },
    "build_m2": null,
@@ -1004867,7 +1005003,7 @@
    "pct": 2,
    "pct_score": 19.1,
    "pct_n": 5337,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -1008498,6 +1008634,189 @@
    "score_calc": 18.5
   },
   {
+   "id": "zp-60646250",
+   "source": "zonaprop",
+   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-ph-en-venta-de-4-ambientes-en-vicente-lopez-con-patio-60646250.html",
+   "title": "PH en Venta de 4 Ambientes en Vicente López con Patio",
+   "type": "ph",
+   "price_usd": 230000,
+   "total_m2": 109.0,
+   "covered_m2": 100.0,
+   "ambientes": 4.0,
+   "bedrooms": 3.0,
+   "bathrooms": 2.0,
+   "garage": 0,
+   "age_years": 40.0,
+   "address": "Agustin Alvarez al 1300, Vicente López",
+   "zone": "Vicente López",
+   "address_exact": true,
+   "lat": -34.5327151,
+   "lng": -58.4765982,
+   "description": "Vicente López – ph al frente reciclado a nuevo en zona Maipú–LibertadorUbicado en una de las zonas más demandadas de Vicente López, entre Av. Maipú y Av. Del Libertador, este ph al frente combina ubicación, comodidad y excelente estado. La propiedad se encuentra totalmente reciclada a nuevo y se desarrolla en dos plantas, con ambientes amplios y funcionales. En planta baja cuenta con un amplio living comedor, cocina comedor, toilette y patio, generando un espacio ideal para el uso diario y reuniones. En la planta alta dispone de tres dormitorios, uno de ellos con vestidor, y un baño compartimentado, aportando mayor comodidad en el uso familiar. Todos los ambientes cuentan con aire acondicionado tipo split, y la propiedad fue reciclada hace aproximadamente 5 años, encontrándose en excelente estado general. Una opción ideal para quienes buscan vivir en una ubicación privilegiada, con la independencia de una casa y sin necesidad de realizar mejoras. Todos los ambientes con split. Las medidas y superficies son aproximadas a título informativo. Nos encontramos en Martínez y Olivos. Nuestro horario de atención es de lunes a viernes de 10: 00hs a 18: 00hs y los sábados de 10: 00hs a 14: 00hs. Código de referencia de la propiedad: mho<span class='descripcionDatosAnunciante'><button class='btn btn-link js-verDatos' href='#'>Ver datos</button></span>Javier Martin cmcpsi 4513martin propiedades. -",
+   "photos": [
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677239.jpg?isFirstImage=true",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677135.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677171.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677196.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677178.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677243.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677157.jpg",
+    "https://imgar.zonapropcdn.com/avisos/1/00/60/64/62/50/720x532/2090677124.jpg"
+   ],
+   "tags": {
+    "Disposición": "Interno",
+    "Luminoso": "Muy luminoso",
+    "Orientación": "N",
+    "Superficie total": "109",
+    "Superficie cubierta": "100",
+    "Ambientes": "4",
+    "Dormitorios": "3",
+    "Baños": "2",
+    "Toilette": "1",
+    "Antigüedad": "40"
+   },
+   "credit_pill": false,
+   "publisher": "MARTIN PROPIEDADES  C.S.I 4513",
+   "modified": "2027-01-01T17:48:22-0500",
+   "kind": "casa",
+   "features_text": [],
+   "first_seen": "2026-11-06",
+   "price_history": [
+    [
+     "2026-11-06",
+     230000
+    ]
+   ],
+   "pct": 3,
+   "pct_score": 18.4,
+   "pct_n": 8685,
+   "last_seen": "2027-01-02",
+   "active": true,
+   "geo": {
+    "region": "gba",
+    "ref": "Maipú",
+    "ref_blocks": 1.9,
+    "maipu_blocks": 1.9,
+    "puente_blocks": 6.2,
+    "villa_blocks": 37.4,
+    "station": {
+     "name": "Aristóbulo del Valle",
+     "line": "Belgrano Norte",
+     "blocks": 5.5,
+     "effective_blocks": 6.5
+    },
+    "park": {
+     "name": "plaza / parque",
+     "m": 469
+    },
+    "zoning": {
+     "code": "R1",
+     "name": "Residencial baja densidad",
+     "fos": 0.5,
+     "fot": 0.8,
+     "height_m": 10.5,
+     "edge": null
+    }
+   },
+   "ai": null,
+   "score": 18.4,
+   "components": {
+    "price": {
+     "value": 0.11,
+     "points": 2.0,
+     "max": 18,
+     "why": "USD 230.000 efectivo, 2.110/m²"
+    },
+    "space": {
+     "value": 0.17,
+     "points": 2.3,
+     "max": 14,
+     "why": "109 m² tot, 100 cub, 4 amb"
+    },
+    "location": {
+     "value": 0.42,
+     "points": 5.8,
+     "max": 14,
+     "why": "2 cuadras a Maipú, 6 a est. Aristóbulo del Valle (Belgrano Norte), plaza a 5 cdas (plaza / parque)"
+    },
+    "condition": {
+     "value": 0.5,
+     "points": 5.5,
+     "max": 11,
+     "why": "sin IA; antigüedad 40.0 años"
+    },
+    "patio": {
+     "value": 0.4,
+     "points": 3.6,
+     "max": 9,
+     "why": "menciona patio/jardín"
+    },
+    "investment": {
+     "value": 0.07,
+     "points": 1.3,
+     "max": 18,
+     "why": "terreno implícito USD 1.759/m² (zona ~USD 759/m²), en 10 años la construcción pierde ~USD 17.760, valor estimado a 10 años ~54% del precio, PH: lote compartido, estimado"
+    },
+    "vertical": {
+     "value": 0.15,
+     "points": 0.6,
+     "max": 4,
+     "why": "heurística: PH"
+    },
+    "credit": {
+     "value": 0.4,
+     "points": 2.4,
+     "max": 6,
+     "why": "no aclara"
+    },
+    "garage": {
+     "value": 0,
+     "points": 0,
+     "max": 3,
+     "why": "sin cochera"
+    },
+    "quiet": {
+     "value": 0.38,
+     "points": 0.8,
+     "max": 2,
+     "why": "cerca de avenida"
+    },
+    "light": {
+     "value": 0.75,
+     "points": 0.8,
+     "max": 1,
+     "why": "luminoso según aviso"
+    }
+   },
+   "discard": [
+    "USD 2.110/m² (más de 2.000)",
+    "a 1.9 cuadras de Maipú (muy cerca)"
+   ],
+   "flags": [
+    "sin análisis IA",
+    "sobre presupuesto (USD 230.000)"
+   ],
+   "pcts": {
+    "m2": 69,
+    "ppm2": 16,
+    "build": null,
+    "land": 19,
+    "kept": 17
+   },
+   "build_m2": null,
+   "land": {
+    "land_m2": 87,
+    "implied": 1759,
+    "market": 759,
+    "building": 76960,
+    "building_h": 59200,
+    "value_h": 125233,
+    "kept": 0.544,
+    "age_assumed": false
+   },
+   "score_calc": 18.4
+  },
+  {
    "id": "ml-MLA2054662361",
    "source": "mercadolibre",
    "url": "https://departamento.mercadolibre.com.ar/MLA-2054662361-venta-departamento-3-ambientes-con-balcon-en-palermo-_JM",
@@ -1010223,7 +1010542,7 @@
     "ppm2": 25,
     "build": 28,
     "land": 51,
-    "kept": 49
+    "kept": 48
    },
    "build_m2": 11,
    "land": {
@@ -1020250,7 +1020569,7 @@
    },
    "credit_pill": false,
    "publisher": "MARTIN PROPIEDADES  C.S.I 4513",
-   "modified": "2027-01-01T11:48:16-0500",
+   "modified": "2027-01-01T17:48:22-0500",
    "kind": "casa",
    "features_text": [],
    "first_seen": "2026-12-10",
@@ -1020263,7 +1020582,7 @@
    "pct": 2,
    "pct_score": 16.0,
    "pct_n": 7716,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "gba",
@@ -1029377,7 +1029696,7 @@
    "pct": 0,
    "pct_score": 8.5,
    "pct_n": 8580,
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "active": true,
    "geo": {
     "region": "caba",
@@ -1079203,7 +1079522,7 @@
     "sobre presupuesto (USD 235.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 81,
     "build": 86,
     "land": 72,
@@ -1121477,7 +1121796,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 51,
     "build": null,
     "land": 47,
@@ -1144702,7 +1145021,7 @@
    "score_calc": 44.2,
    "gone_at": "2026-10-27",
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -1182153,7 +1182472,7 @@
     "m2": 84,
     "ppm2": 48,
     "build": null,
-    "land": 71,
+    "land": 70,
     "kept": 65
    },
    "build_m2": null,
@@ -1184272,7 +1184591,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 25,
+    "m2": 26,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -1213591,7 +1213910,7 @@
     "sin ubicación"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 40,
     "build": 28,
     "land": 60,
@@ -1250767,7 +1251086,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -1277958,7 +1278277,7 @@
     "sobre presupuesto (USD 229.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -1286543,7 +1286862,7 @@
     "ppm2": 39,
     "build": 69,
     "land": 35,
-    "kept": 48
+    "kept": 47
    },
    "build_m2": 73,
    "gone_at": "2026-10-31",
@@ -1339165,7 +1339484,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 54,
     "build": null,
     "land": 96,
@@ -1339917,7 +1340236,7 @@
     "m2": 80,
     "ppm2": 90,
     "build": null,
-    "land": 71,
+    "land": 70,
     "kept": 85
    },
    "build_m2": null,
@@ -1341727,7 +1342046,7 @@
     "m2": 94,
     "ppm2": 87,
     "build": 61,
-    "land": 88,
+    "land": 87,
     "kept": 94
    },
    "build_m2": 57,
@@ -1524811,7 +1525130,7 @@
     "m2": 27,
     "ppm2": 82,
     "build": 70,
-    "land": 82,
+    "land": 81,
     "kept": 27
    },
    "build_m2": 74,
@@ -1526704,7 +1527023,7 @@
     "ppm2": 70,
     "build": null,
     "land": 48,
-    "kept": 57
+    "kept": 56
    },
    "build_m2": null,
    "land": {
@@ -1584806,7 +1585125,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -1595594,7 +1595913,7 @@
    "score_calc": 47.1,
    "gone_at": "2026-10-27",
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 39,
     "build": null,
     "land": 87,
@@ -1600276,7 +1600595,7 @@
    "flags": [],
    "score_calc": 46.9,
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 51,
     "build": null,
     "land": 50,
@@ -1638047,7 +1638366,7 @@
     "m2": 33,
     "ppm2": 41,
     "build": null,
-    "land": 37,
+    "land": 36,
     "kept": 31
    },
    "build_m2": null,
@@ -1670636,7 +1670955,7 @@
     "ppm2": 62,
     "build": null,
     "land": 45,
-    "kept": 49
+    "kept": 48
    },
    "build_m2": null,
    "land": {
@@ -1705868,7 +1706187,7 @@
    "flags": [],
    "pcts": {
     "m2": 79,
-    "ppm2": 55,
+    "ppm2": 54,
     "build": null,
     "land": 51,
     "kept": 50
@@ -1707612,7 +1707931,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -1710411,7 +1710730,7 @@
     "ppm2": null,
     "build": 0,
     "land": 53,
-    "kept": 57
+    "kept": 56
    },
    "build_m2": 0,
    "land": {
@@ -1748988,7 +1749307,7 @@
    ],
    "pcts": {
     "m2": 13,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 38,
     "kept": 44
@@ -1808363,7 +1808682,7 @@
    ],
    "pcts": {
     "m2": 66,
-    "ppm2": 84,
+    "ppm2": 83,
     "build": null,
     "land": 71,
     "kept": 8
@@ -1810312,7 +1810631,7 @@
    ],
    "pcts": {
     "m2": 66,
-    "ppm2": 84,
+    "ppm2": 83,
     "build": null,
     "land": 71,
     "kept": 8
@@ -1818578,7 +1818897,7 @@
     "m2": 37,
     "ppm2": 24,
     "build": null,
-    "land": 11,
+    "land": 10,
     "kept": 16
    },
    "build_m2": null,
@@ -1823980,7 +1824299,7 @@
     "ppm2": 54,
     "build": 48,
     "land": 43,
-    "kept": 40
+    "kept": 39
    },
    "build_m2": 36,
    "land": {
@@ -1841337,7 +1841656,7 @@
     "m2": 15,
     "ppm2": 28,
     "build": null,
-    "land": 26,
+    "land": 25,
     "kept": 17
    },
    "build_m2": null,
@@ -1869898,7 +1870217,7 @@
    "gone_at": "2026-10-27",
    "pcts": {
     "m2": 21,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 16,
     "kept": 33
@@ -1871039,7 +1871358,7 @@
     "m2": 23,
     "ppm2": 16,
     "build": null,
-    "land": 29,
+    "land": 28,
     "kept": 54
    },
    "build_m2": null,
@@ -1872816,7 +1873135,7 @@
     "ppm2": 19,
     "build": null,
     "land": 53,
-    "kept": 74
+    "kept": 73
    },
    "build_m2": null,
    "land": {
@@ -1908596,7 +1908915,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -1915320,7 +1915639,7 @@
     "m2": 13,
     "ppm2": 48,
     "build": null,
-    "land": 37,
+    "land": 36,
     "kept": 45
    },
    "build_m2": null,
@@ -1919759,7 +1920078,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 20,
+    "m2": 21,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -1920581,7 +1920900,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 56,
     "build": null,
     "land": 63,
@@ -1921947,7 +1922266,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 56,
     "build": null,
     "land": 63,
@@ -1934936,7 +1935255,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 63,
     "build": null,
     "land": 39,
@@ -1942037,7 +1942356,7 @@
    ],
    "pcts": {
     "m2": 81,
-    "ppm2": 53,
+    "ppm2": 52,
     "build": 33,
     "land": 81,
     "kept": 77
@@ -1947316,7 +1947635,7 @@
    ],
    "pcts": {
     "m2": 23,
-    "ppm2": 40,
+    "ppm2": 39,
     "build": null,
     "land": 33,
     "kept": 23
@@ -1956794,7 +1957113,7 @@
    ],
    "pcts": {
     "m2": 81,
-    "ppm2": 53,
+    "ppm2": 52,
     "build": 33,
     "land": 81,
     "kept": 75
@@ -1968530,7 +1968849,7 @@
    ],
    "pcts": {
     "m2": 55,
-    "ppm2": 18,
+    "ppm2": 17,
     "build": null,
     "land": 11,
     "kept": 7
@@ -1969498,7 +1969817,7 @@
    ],
    "pcts": {
     "m2": 55,
-    "ppm2": 18,
+    "ppm2": 17,
     "build": null,
     "land": 11,
     "kept": 7
@@ -1970225,7 +1970544,7 @@
    ],
    "pcts": {
     "m2": 55,
-    "ppm2": 18,
+    "ppm2": 17,
     "build": null,
     "land": 11,
     "kept": 7
@@ -1975099,7 +1975418,7 @@
    ],
    "flags": [],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -1985725,7 +1986044,7 @@
     "m2": 39,
     "ppm2": 65,
     "build": null,
-    "land": 57,
+    "land": 56,
     "kept": 50
    },
    "build_m2": null,
@@ -2026802,7 +2027121,7 @@
     "ppm2": 56,
     "build": null,
     "land": 40,
-    "kept": 49
+    "kept": 48
    },
    "build_m2": null,
    "land": {
@@ -2033996,7 +2034315,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2034154,7 +2034473,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2036872,7 +2037191,7 @@
     "ppm2": 28,
     "build": null,
     "land": 44,
-    "kept": 60
+    "kept": 59
    },
    "build_m2": null,
    "land": {
@@ -2073953,7 +2074272,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 50,
     "build": null,
     "land": 55,
@@ -2106245,7 +2106564,7 @@
    ],
    "pcts": {
     "m2": 15,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 30,
     "kept": 22
@@ -2106567,7 +2106886,7 @@
     "ppm2": 64,
     "build": null,
     "land": 58,
-    "kept": 48
+    "kept": 47
    },
    "build_m2": null,
    "land": {
@@ -2107404,7 +2107723,7 @@
     "sobre presupuesto (USD 225.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 42,
     "build": null,
     "land": 60,
@@ -2108695,7 +2109014,7 @@
    "score_calc": 33.3,
    "gone_at": "2026-10-28",
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 42,
     "build": null,
     "land": 60,
@@ -2111304,7 +2111623,7 @@
    ],
    "pcts": {
     "m2": 23,
-    "ppm2": 40,
+    "ppm2": 39,
     "build": null,
     "land": 33,
     "kept": 23
@@ -2119865,7 +2120184,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2125931,7 +2126250,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2135415,7 +2135734,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2161705,7 +2162024,7 @@
    ],
    "pcts": {
     "m2": 31,
-    "ppm2": 34,
+    "ppm2": 33,
     "build": null,
     "land": 32,
     "kept": 22
@@ -2173137,7 +2173456,7 @@
     "m2": 81,
     "ppm2": 63,
     "build": null,
-    "land": 57,
+    "land": 56,
     "kept": 46
    },
    "build_m2": null,
@@ -2194443,7 +2194762,7 @@
     "m2": 50,
     "ppm2": 10,
     "build": null,
-    "land": 8,
+    "land": 7,
     "kept": 3
    },
    "build_m2": null,
@@ -2222374,7 +2222693,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2262601,7 +2262920,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2273074,7 +2273393,7 @@
    "score_calc": 28.8,
    "pcts": {
     "m2": 66,
-    "ppm2": 12,
+    "ppm2": 11,
     "build": 28,
     "land": 55,
     "kept": 64
@@ -2273574,7 +2273893,7 @@
     "m2": 31,
     "ppm2": 34,
     "build": null,
-    "land": 28,
+    "land": 27,
     "kept": 18
    },
    "build_m2": null,
@@ -2273731,7 +2274050,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2274071,7 +2274390,7 @@
     "m2": 31,
     "ppm2": 34,
     "build": null,
-    "land": 28,
+    "land": 27,
     "kept": 18
    },
    "build_m2": null,
@@ -2275399,7 +2275718,7 @@
     "m2": 31,
     "ppm2": 34,
     "build": null,
-    "land": 28,
+    "land": 27,
     "kept": 18
    },
    "build_m2": null,
@@ -2279488,7 +2279807,7 @@
     "m2": 6,
     "ppm2": 53,
     "build": null,
-    "land": 28,
+    "land": 27,
     "kept": 19
    },
    "build_m2": null,
@@ -2283468,7 +2283787,7 @@
     "m2": 30,
     "ppm2": 47,
     "build": null,
-    "land": 37,
+    "land": 36,
     "kept": 29
    },
    "build_m2": null,
@@ -2290066,7 +2290385,7 @@
     "datos parciales"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2295523,7 +2295842,7 @@
    ],
    "flags": [],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 42,
     "build": null,
     "land": 38,
@@ -2297559,7 +2297878,7 @@
     "m2": 41,
     "ppm2": 22,
     "build": null,
-    "land": 35,
+    "land": 34,
     "kept": 50
    },
    "build_m2": null,
@@ -2299192,7 +2299511,7 @@
     "sin análisis IA"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 36,
     "build": null,
     "land": 30,
@@ -2306000,7 +2306319,7 @@
     "ppm2": 8,
     "build": null,
     "land": 30,
-    "kept": 57
+    "kept": 56
    },
    "build_m2": null,
    "land": {
@@ -2307215,7 +2307534,7 @@
     "m2": 15,
     "ppm2": 6,
     "build": null,
-    "land": 10,
+    "land": 9,
     "kept": 20
    },
    "build_m2": null,
@@ -2316401,7 +2316720,7 @@
     "sobre presupuesto (USD 230.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2316766,7 +2317085,7 @@
     "m2": 19,
     "ppm2": 7,
     "build": 40,
-    "land": 24,
+    "land": 23,
     "kept": 28
    },
    "build_m2": 27,
@@ -2322447,7 +2322766,7 @@
     "sobre presupuesto (USD 229.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 60,
     "build": null,
     "land": 44,
@@ -2327512,10 +2327831,10 @@
    ],
    "pcts": {
     "m2": 69,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 36,
-    "kept": 48
+    "kept": 47
    },
    "build_m2": null,
    "land": {
@@ -2328984,172 +2329303,6 @@
    "land": null,
    "score_calc": 26.3,
    "gone_at": "2026-11-04"
-  },
-  {
-   "id": "zp-61062191",
-   "source": "zonaprop",
-   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-ph-con-terraza-y-parrilla-61062191.html",
-   "title": "PH con Terraza y Parrilla",
-   "type": "ph",
-   "price_usd": 198000,
-   "total_m2": 80.0,
-   "covered_m2": null,
-   "ambientes": 3.0,
-   "bedrooms": 2.0,
-   "bathrooms": 2.0,
-   "garage": 0,
-   "age_years": 50.0,
-   "address": "Araoz  al 1200, Palermo",
-   "zone": "Palermo",
-   "address_exact": true,
-   "lat": -34.5938437,
-   "lng": -58.4278507,
-   "description": "Araoz y Cabrera, Hermoso ph con patio y terraza. Excelente ubicación y conectividad, a pasos de las Av. Scalabrini Ortiz y Córdoba en pleno Palermo. Divina terraza con parrilla. Excelente estado, lleno de luz. Ambientes: Planta baja: - Patio distribuidor. - Cocina independiente. - Living íntimo o 3 er dormitorio. - Dormitorio. - Baño completo. Planta alta: - Dormitorio. - Baño. - Terraza con parrilla. Instagram: @gruporock. okValor venta expresado en dólares. Nota importante/relevante: Toda la información y las medidas proveídas son sólo estimativas y deberán corroborarse con la documentación oportuna y no compromete contractualmente a nuestra compañía. Los gastos indicados (Expensas y abl), se refieren a la última información obtenida y deberán ratificarse. Las imágenes publicadas son meramente ilustrativas no vinculantes y no contractuales. grupo rockcucicba Mat. Nº 6950cmcsi Mat. Nº 6981",
-   "photos": [
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405637.jpg?isFirstImage=true",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101404839.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405974.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405530.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405855.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101406025.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101404141.jpg",
-    "https://imgar.zonapropcdn.com/avisos/1/00/61/06/21/91/720x532/2101405769.jpg"
-   ],
-   "tags": {
-    "Disposición": "Contrafrente",
-    "Luminoso": "Muy luminoso",
-    "Superficie total": "80",
-    "Ambientes": "3",
-    "Dormitorios": "2",
-    "Baños": "2",
-    "Toilette": "1",
-    "Antigüedad": "50"
-   },
-   "credit_pill": false,
-   "publisher": "Grupo Rock Real Estate",
-   "modified": "2026-12-30T08:10:31-0500",
-   "kind": "casa",
-   "features_text": [],
-   "first_seen": "2026-12-30",
-   "price_history": [
-    [
-     "2026-12-30",
-     198000
-    ]
-   ],
-   "pct": 13,
-   "pct_score": 26.2,
-   "pct_n": 8622,
-   "last_seen": "2027-01-01",
-   "active": false,
-   "geo": {
-    "region": "caba",
-    "ref": "subte Ángel Gallardo (B)",
-    "ref_blocks": 9.7,
-    "maipu_blocks": null,
-    "puente_blocks": 75.7,
-    "villa_blocks": null,
-    "station": {
-     "name": "Ángel Gallardo",
-     "line": "Subte B",
-     "blocks": 9.7,
-     "effective_blocks": 9.7
-    },
-    "park": {
-     "name": "Plaza de la unidad Latinoamericana",
-     "m": 698
-    },
-    "zoning": null
-   },
-   "ai": null,
-   "score": 26.2,
-   "components": {
-    "price": {
-     "value": 0.28,
-     "points": 5.1,
-     "max": 18,
-     "why": "USD 198.000 efectivo, 2.475/m²"
-    },
-    "space": {
-     "value": 0.03,
-     "points": 0.4,
-     "max": 14,
-     "why": "80 m² tot, ? cub, 3 amb"
-    },
-    "location": {
-     "value": 0.06,
-     "points": 0.9,
-     "max": 14,
-     "why": "10 cuadras al subte (Ángel Gallardo, Subte B), plaza a 7 cdas (Plaza de la unidad Latinoamericana)"
-    },
-    "condition": {
-     "value": 0.5,
-     "points": 5.5,
-     "max": 11,
-     "why": "sin IA; antigüedad 50.0 años"
-    },
-    "patio": {
-     "value": 0.4,
-     "points": 3.6,
-     "max": 9,
-     "why": "menciona patio/jardín"
-    },
-    "investment": {
-     "value": 0.3,
-     "points": 5.4,
-     "max": 18,
-     "why": "sin m² cubiertos o de lote para separar terreno y construcción"
-    },
-    "vertical": {
-     "value": 0.15,
-     "points": 0.6,
-     "max": 4,
-     "why": "heurística: PH"
-    },
-    "credit": {
-     "value": 0.4,
-     "points": 2.4,
-     "max": 6,
-     "why": "no aclara"
-    },
-    "garage": {
-     "value": 0,
-     "points": 0,
-     "max": 3,
-     "why": "sin cochera"
-    },
-    "quiet": {
-     "value": 0.8,
-     "points": 1.6,
-     "max": 2,
-     "why": "lejos de la avenida del subte"
-    },
-    "light": {
-     "value": 0.75,
-     "points": 0.8,
-     "max": 1,
-     "why": "luminoso según aviso"
-    }
-   },
-   "discard": [
-    "80 m² totales (< 100)",
-    "USD 2.475/m² (más de 2.000)",
-    "a 9.7 cuadras de la estación de subte B/D más cercana (muy lejos)"
-   ],
-   "flags": [
-    "sin análisis IA"
-   ],
-   "pcts": {
-    "m2": null,
-    "ppm2": 6,
-    "build": null,
-    "land": null,
-    "kept": null
-   },
-   "build_m2": null,
-   "land": null,
-   "score_calc": 26.2,
-   "gone_at": "2027-01-01"
   },
   {
    "id": "ml-MLA4395899378",
@@ -2336141,7 +2336294,7 @@
     "m2": 30,
     "ppm2": 40,
     "build": null,
-    "land": 37,
+    "land": 36,
     "kept": 64
    },
    "build_m2": null,
@@ -2338930,7 +2339083,7 @@
    ],
    "pcts": {
     "m2": 17,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 24,
     "kept": 24
@@ -2343202,7 +2343355,7 @@
     "m2": 40,
     "ppm2": 17,
     "build": null,
-    "land": 24,
+    "land": 23,
     "kept": 29
    },
    "build_m2": null,
@@ -2352437,7 +2352590,7 @@
    ],
    "pcts": {
     "m2": 50,
-    "ppm2": 28,
+    "ppm2": 27,
     "build": null,
     "land": 12,
     "kept": 14
@@ -2359324,7 +2359477,7 @@
     "m2": 66,
     "ppm2": 40,
     "build": null,
-    "land": 31,
+    "land": 30,
     "kept": 25
    },
    "build_m2": null,
@@ -2363216,7 +2363369,7 @@
    ],
    "pcts": {
     "m2": 12,
-    "ppm2": 19,
+    "ppm2": 18,
     "build": null,
     "land": 10,
     "kept": 11
@@ -2367711,7 +2367864,7 @@
     "m2": 87,
     "ppm2": 48,
     "build": 0,
-    "land": 57,
+    "land": 56,
     "kept": 18
    },
    "build_m2": 0,
@@ -2368758,7 +2368911,7 @@
     "sobre presupuesto (USD 229.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2370219,7 +2370372,7 @@
     "sobre presupuesto (USD 225.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": null,
     "build": null,
     "land": null,
@@ -2377854,7 +2378007,7 @@
    ],
    "pcts": {
     "m2": 52,
-    "ppm2": 8,
+    "ppm2": 7,
     "build": null,
     "land": 3,
     "kept": 6
@@ -2378212,7 +2378365,7 @@
    ],
    "pcts": {
     "m2": 52,
-    "ppm2": 8,
+    "ppm2": 7,
     "build": null,
     "land": 3,
     "kept": 6
@@ -2379415,7 +2379568,7 @@
    ],
    "pcts": {
     "m2": 52,
-    "ppm2": 8,
+    "ppm2": 7,
     "build": null,
     "land": 3,
     "kept": 6
@@ -2382018,7 +2382171,7 @@
    ],
    "pcts": {
     "m2": 52,
-    "ppm2": 43,
+    "ppm2": 42,
     "build": null,
     "land": 22,
     "kept": 21
@@ -2396286,7 +2396439,7 @@
     "sobre presupuesto (USD 230.000)"
    ],
    "pcts": {
-    "m2": 64,
+    "m2": 63,
     "ppm2": 6,
     "build": null,
     "land": 10,
@@ -2397196,7 +2397349,7 @@
    ],
    "pcts": {
     "m2": 1,
-    "ppm2": 12,
+    "ppm2": 11,
     "build": null,
     "land": 3,
     "kept": 3
@@ -2399073,7 +2399226,7 @@
    "score_calc": 20.9,
    "pcts": {
     "m2": 12,
-    "ppm2": 19,
+    "ppm2": 18,
     "build": null,
     "land": 10,
     "kept": 11
@@ -2407726,7 +2407879,7 @@
    ],
    "pcts": {
     "m2": 73,
-    "ppm2": 24,
+    "ppm2": 23,
     "build": null,
     "land": 19,
     "kept": 18
@@ -2408864,7 +2409017,7 @@
    ],
    "pcts": {
     "m2": 47,
-    "ppm2": 35,
+    "ppm2": 34,
     "build": null,
     "land": 15,
     "kept": 14
@@ -2423600,8 +2423753,8 @@
     "sobre presupuesto (USD 229.000)"
    ],
    "pcts": {
-    "m2": 64,
-    "ppm2": 27,
+    "m2": 63,
+    "ppm2": 26,
     "build": null,
     "land": 11,
     "kept": 11
@@ -2424906,7 +2425059,7 @@
     "m2": 81,
     "ppm2": 24,
     "build": null,
-    "land": 32,
+    "land": 31,
     "kept": 51
    },
    "build_m2": null,
