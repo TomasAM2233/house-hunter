@@ -43180,5 +43180,38 @@
   "prompt_version": 2,
   "note_key": "",
   "ts": "2027-01-01T00:00:03Z"
+ },
+ "zp-61073092": {
+  "condition": 4,
+  "reform_usd": 3000,
+  "reform_notes": "La unidad está lista para entrar; el gasto sería para aires acondicionados, cortinas y acondicionar la terraza (las primeras fotos son renders).",
+  "patio": "none",
+  "patio_m2_est": null,
+  "patio_seen": false,
+  "terrace": true,
+  "corner": false,
+  "ph_stacked": true,
+  "pasillo_ph": false,
+  "natural_light": 4,
+  "quiet": 3,
+  "vertical_potential": 0,
+  "apto_credito": null,
+  "highlights": [
+   "Terraza propia de 50 m² con potencial",
+   "Reciclado a nuevo listo para habitar",
+   "Excelente ubicación en Las Cañitas"
+  ],
+  "red_flags": [
+   "No tiene patio en planta baja (requisito excluyente)",
+   "Primeras fotos de la terraza son renders comerciales",
+   "Distribución en triplex (escaleras para todo el día a día)"
+  ],
+  "summary": "Descartalo de plano porque es un triplex en pisos altos y no tiene patio propio en planta baja, más allá de que la terraza esté bárbara.",
+  "photos_key": "668e9e2b349f",
+  "analyst": "gemini:gemini-flash-latest",
+  "analysed_at": "2027-01-02",
+  "prompt_version": 2,
+  "note_key": "",
+  "ts": "2027-01-02T03:46:16Z"
  }
 }
